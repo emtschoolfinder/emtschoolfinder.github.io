@@ -891,5 +891,94 @@
     "source_url": "https://www.kilgore.edu/emergency-medical-services-professions/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
     "address": ""
+  },
+  {
+    "slug": "emts-academy",
+    "name": "EMTS Academy (Emergency Management Training and Services)",
+    "city": "Round Rock",
+    "county": "Williamson",
+    "region": "Central Texas",
+    "levels": [
+      "EMT",
+      "AEMT",
+      "Paramedic"
+    ],
+    "schedule": "EMT is offered as day, night and online hybrid classes; the EMT page lists January 2027 starts, including a night class (Tue/Thu 6–10 PM, alternating Saturdays) and a day class (Mon/Wed/Fri 9:30 AM–4:30 PM). The FAQ says spring, summer and fall EMT courses are offered annually and paramedic courses have several start dates a year. Approximate lengths listed: EMT day 3.5 months, night about 4.75 months, online 4 months; AEMT 6–7 months; paramedic 12–17 months depending on format.",
+    "cost": "Course costs page lists EMT tuition of $3,250 payable to EMTS Academy, and paramedic tuition of $13,210 (in-person) or $9,722 (hybrid), plus a $75 application fee and separate costs such as books, uniform, parking and exam fees.",
+    "accreditation": "EMTS Academy and St. David's Round Rock Medical Center Paramedic Program Consortium is accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "(512) 255-3687",
+    "website": "https://emtsacademy.com/",
+    "address": "1555 University Blvd, Avery 418, Round Rock, TX (Texas State University Round Rock Campus)",
+    "dshs_license": "100515",
+    "dshs_rank": "Advanced",
+    "notes": "Office is in the Avery building at Texas State University Round Rock; the Texas State Round Rock Campus directory lists EMTS program staff. EMTS lists Texas State University as a partner and says paramedic training can lead to a bachelor's degree conferred by Texas State University.",
+    "last_checked": "December 2026",
+    "source_url": "https://emtsacademy.com/",
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+  },
+  {
+    "slug": "national-ems-academy-austin",
+    "name": "National EMS Academy – Austin Campus",
+    "city": "Austin",
+    "county": "Travis",
+    "region": "Central Texas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Texas EMT program page says the course can be completed in as few as 12 weeks and lists a class start of January 11, 2027.",
+    "cost": "Texas EMT program page lists tuition of $1,200 for Austin (discounted to $600 for Beaumont). Additional costs may apply for uniforms, materials and exams.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://nationalemsacademy.com/programs/texas/emt-program/",
+    "address": "4100 Ed Bluestein Blvd., Austin, TX 78721",
+    "dshs_license": "600128",
+    "dshs_rank": "Basic",
+    "notes": "Operated by Acadian Companies. National EMS Academy also lists Texas ECA and paramedic programs; confirm with the Austin campus which levels it currently offers.",
+    "last_checked": "December 2026",
+    "source_url": "https://nationalemsacademy.com/programs/texas/emt-program/",
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+  },
+  {
+    "slug": "lifestart-training",
+    "name": "LifeStart Training & Consulting – EMT Program",
+    "city": "Austin",
+    "county": "Travis",
+    "region": "Central Texas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Spring and fall EMT courses meet twice a week: Wednesday in person (4–6 PM or 6–8 PM) and Friday online (4:30–7:30 PM). The summer course meets three days a week. Located near the University of Texas at Austin campus.",
+    "cost": "Costs page lists total LifeStart fees of $2,166.60, including tuition ($1,700), clinical fees, lab fee, CPR certification, textbook and equipment, plus a $50 application fee credited toward tuition.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://lifestart.us/lifestart",
+    "dshs_license": "600096",
+    "dshs_rank": "Basic",
+    "notes": "Also offers corporate Emergency Medical Responder (EMR) courses.",
+    "last_checked": "December 2026",
+    "source_url": "https://lifestart.us/lifestart",
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+  },
+  {
+    "slug": "oak-hill-fire-ems-academy",
+    "name": "Oak Hill Fire Department (Travis County ESD 3) – EMS Academy",
+    "city": "Austin",
+    "county": "Travis",
+    "region": "Central Texas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "The academy page describes the EMT-Basic course as about 15 weeks, meeting Mondays, Tuesdays and Thursdays about 5:30–9:30 PM, plus Saturdays as needed. The posted Class #30 ran September 9 – December 20, 2026; confirm the next class with the department.",
+    "cost": "Listed course cost $1,850, including tuition, textbook, uniform shirt use, CPR course, drug screen, TB testing and some equipment. NREMT, DSHS and fingerprint fees are extra.",
+    "accreditation": "",
+    "phone": "(512) 288-5576 ext. 104",
+    "website": "https://www.oakhillfire.org/?page_id=325",
+    "address": "9211 Circle Drive, Austin, TX 78736",
+    "dshs_license": "600194",
+    "dshs_rank": "Basic",
+    "notes": "The academy page cites Texas DSHS course number 624054 for Class #30.",
+    "last_checked": "December 2026",
+    "source_url": "https://www.oakhillfire.org/?page_id=325",
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
   }
 ]
