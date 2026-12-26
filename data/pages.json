@@ -1,0 +1,101 @@
+[
+  {
+    "path": "/",
+    "title": "EMT & Paramedic Schools in Texas | EMTSchoolFinder",
+    "description": "Find EMT, AEMT and paramedic training programs in Texas. Compare programs by city, county and level, with sources and links to each program.",
+    "content": "content/index.html",
+    "schema": "website",
+    "lastmod": "2026-12-26",
+    "programs": "central"
+  },
+  {
+    "path": "/texas/",
+    "title": "How to Become an EMT or Paramedic in Texas | EMTSchoolFinder",
+    "description": "Texas EMS certification levels explained: EMR/ECA, EMT, AEMT and paramedic, plus how Texas DSHS certification and the National Registry exam work.",
+    "content": "content/texas.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/texas/",
+        "Texas EMS Guide"
+      ]
+    ],
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/texas/programs/",
+    "title": "Texas EMT & Paramedic Programs List | EMTSchoolFinder",
+    "description": "Directory of Texas EMT and paramedic training programs, starting with Central Texas and the major metros. Each listing links to its source and shows when it was last checked.",
+    "content": "content/texas-programs.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/texas/",
+        "Texas EMS Guide"
+      ],
+      [
+        "/texas/programs/",
+        "Texas Programs"
+      ]
+    ],
+    "programs": "all",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/about/",
+    "title": "About EMTSchoolFinder",
+    "description": "EMTSchoolFinder is an independent directory of EMT and paramedic training programs, built by someone who works in fire and EMS training.",
+    "content": "content/about.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/about/",
+        "About"
+      ]
+    ],
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/disclaimer/",
+    "title": "Disclaimer | EMTSchoolFinder",
+    "description": "Program details change. Confirm costs, schedules and requirements directly with the program before enrolling.",
+    "content": "content/disclaimer.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/disclaimer/",
+        "Disclaimer"
+      ]
+    ],
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/affiliate-disclosure/",
+    "title": "Affiliate Disclosure | EMTSchoolFinder",
+    "description": "How EMTSchoolFinder may earn money from affiliate links in the future.",
+    "content": "content/affiliate.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/affiliate-disclosure/",
+        "Affiliate Disclosure"
+      ]
+    ],
+    "lastmod": "2026-12-26"
+  }
+]
