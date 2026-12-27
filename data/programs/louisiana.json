@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "delgado-community-college",
+    "name": "Delgado Community College – EMT-Basic and EMT-Paramedic",
+    "city": "New Orleans",
+    "county": "Orleans",
+    "region": "Greater New Orleans",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The EMT-Basic course (EMTE 112) is one semester.",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "504-671-6201",
+    "website": "https://www.dcc.edu/academics/allied-health/programs/emt-paramedic/default.aspx",
+    "source_url": "https://www.dcc.edu/academics/allied-health/programs/emt-paramedic/default.aspx",
+    "notes": "Students who want to apply for the advanced EMT programs must be licensed EMTs.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "nunez-community-college",
+    "name": "Nunez Community College – EMS Education",
+    "city": "Chalmette",
+    "county": "St. Bernard",
+    "region": "Greater New Orleans",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "504-278-6467",
+    "website": "https://www.nunez.edu/academics/paramedic-program-accreditation-information",
+    "source_url": "https://www.nunez.edu/academics/paramedic-program-accreditation-information",
+    "notes": "Offers a Career and Technical Certificate to become an EMT, a Certificate of Technical Studies in EMT-Paramedic, and an AAS in Emergency Medical Services Paramedic.",
+    "address": "3710 Paris Road, Chalmette, LA 70043",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "northshore-technical-community-college",
+    "name": "Northshore Technical Community College – EMT Basic",
+    "city": "Walker",
+    "county": "Livingston",
+    "region": "Northshore",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "The college catalog lists an anticipated program length of one semester for the EMT-Basic Career and Technical Certificate.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://catalog.northshorecollege.edu/programs/CTC-EMBA",
+    "source_url": "https://catalog.northshorecollege.edu/programs/CTC-EMBA",
+    "notes": "NTCC has campuses in Livingston, St. Helena, St. Tammany, Tangipahoa and Washington parishes. A 2024 college news release announced the EMT program expanding to the Livingston campus in Walker. Confirm current locations with the college.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "louisiana-fire-emergency-training-academy",
+    "name": "Louisiana Fire and Emergency Training Academy (FETA) – EMT",
+    "city": "Baton Rouge",
+    "county": "East Baton Rouge",
+    "region": "Baton Rouge area",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "225-372-6944",
+    "website": "https://feta.la.gov/emergency-medical/emergency-medical-technician-emt",
+    "source_url": "https://feta.la.gov/emergency-medical/emergency-medical-technician-emt",
+    "notes": "FETA describes the course as a 186-hour training program approved by the State Bureau of EMS.",
+    "address": "6868 Nicholson Drive, Baton Rouge, LA 70820",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "national-ems-academy-louisiana",
+    "name": "National EMS Academy (an Acadian company) – Louisiana campuses",
+    "city": "Lafayette",
+    "county": "Lafayette",
+    "region": "Acadiana",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "EMT: 12-week hybrid course, with lecture online and hands-on skills sessions twice a week at a Louisiana campus. Paramedic: classes run one day a week for 12 months, alternating Tuesdays and Thursdays, 8 a.m. to 5 p.m., with hybrid and distance options.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://nationalemsacademy.com/our-company/locations/louisiana/",
+    "source_url": "https://nationalemsacademy.com/programs/louisiana/emt-program/",
+    "notes": "Louisiana campuses: Lafayette (main), Alexandria, Baton Rouge, Covington, Thibodaux, Lake Charles, New Orleans (Elmwood) and Monroe. Paramedic applicants must be nationally registered EMTs and complete anatomy and physiology first. The academy trains in partnership with South Louisiana Community College.",
+    "address": "2916 N. University Ave., Building B, Lafayette, LA 70507",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "south-louisiana-community-college",
+    "name": "South Louisiana Community College – EMT and EMT-Paramedic (with National EMS Academy)",
+    "city": "Lafayette",
+    "county": "Lafayette",
+    "region": "Acadiana",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The EMT course is taught in two parts (EMT I and EMT II) by NEMSA/Acadian Ambulance, with 25 days (100 hours) of online course content.",
+    "cost": "",
+    "accreditation": "SoLAcc, in partnership with the National EMS Academy, is accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "337-521-9000",
+    "website": "https://www.solacc.edu/academics/programs-offered/emergency-medical-technology-paramedic/index",
+    "source_url": "https://www.solacc.edu/continuing-education/emt",
+    "notes": "EMT offered in Alexandria, Baton Rouge, Covington, Lafayette, Lake Charles, Monroe, New Orleans and Thibodaux. Offers an AAS in EMT-Paramedic.",
+    "address": "1101 Bertrand Drive, Lafayette, LA 70506",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "sowela-technical-community-college",
+    "name": "SOWELA Technical Community College – EMS (EMR and EMT)",
+    "city": "Oakdale",
+    "county": "Allen",
+    "region": "Southwest Louisiana",
+    "levels": [
+      "EMR",
+      "EMT"
+    ],
+    "schedule": "Class meets two evenings a week and one Saturday a month, at the Oakdale site.",
+    "cost": "$1,950.00 listed on the program page.",
+    "accreditation": "",
+    "phone": "337-421-6560",
+    "website": "https://www.sowela.edu/programs/workforce/emt/",
+    "source_url": "https://www.sowela.edu/programs/workforce/emt/",
+    "notes": "Students can take EMR, EMT or both, and can also earn Basic Life Support (BLS). SOWELA's main campus is in Lake Charles.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "fletcher-technical-community-college",
+    "name": "Fletcher Technical Community College – Emergency Medical Responder",
+    "city": "Schriever",
+    "county": "Terrebonne",
+    "region": "Bayou region",
+    "levels": [
+      "EMR"
+    ],
+    "schedule": "Weekday and weekend sessions available depending on organizational needs.",
+    "cost": "$800.00",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.fletcher.edu/programs/safety-training/emergency-medical-responder",
+    "source_url": "https://www.fletcher.edu/programs/safety-training/emergency-medical-responder",
+    "notes": "EMR initial training offered through Fletcher's maritime and safety training.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "bossier-parish-community-college",
+    "name": "Bossier Parish Community College – EMT and Paramedic",
+    "city": "Bossier City",
+    "county": "Bossier",
+    "region": "Northwest Louisiana",
+    "levels": [
+      "EMT",
+      "AEMT",
+      "Paramedic"
+    ],
+    "schedule": "EMT is offered every semester. Day cohort meets Monday through Thursday, 9:30 to 11:30 a.m.; hybrid cohort meets Thursdays, 5:30 to 9:30 p.m.; Natchitoches cohort meets Mondays and Tuesdays, 5:30 to 9:30 p.m. Paramedic: one cohort a year, beginning in January; the next hybrid cohort begins January 2027.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.bpcc.edu/academics/nursing-and-allied-health/emergency-medical-technician/index",
+    "source_url": "https://www.bpcc.edu/academics/nursing-and-allied-health/emergency-medical-technician/index",
+    "notes": "The BPCC catalog lists an Advanced Emergency Medical Technician certificate. Paramedic clinical cohorts include day, evening, on-campus and off-campus options.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "louisiana-delta-community-college",
+    "name": "Louisiana Delta Community College – Paramedic",
+    "city": "West Monroe",
+    "county": "Ouachita",
+    "region": "Northeast Louisiana",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "",
+    "website": "https://www.ladelta.edu/academics/school-of-nursing-and-allied-health/paramedic",
+    "source_url": "https://www.ladelta.edu/academics/school-of-nursing-and-allied-health/paramedic",
+    "notes": "Offers a Technical Diploma in EMT-Paramedic and an AAS in Paramedicine. The college catalog lists the EMT Career and Technical Certificate at the West Monroe campus as a credential earned while pursuing the AAS. Students entering the paramedic portion must be nationally registered and licensed. The college says the Louisiana Bureau of EMS has approved its courses.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "ace4ems-louisiana-rural-ambulance-alliance",
+    "name": "ACE4EMS (Louisiana Rural Ambulance Alliance)",
+    "city": "Various rural locations",
+    "county": "",
+    "region": "Rural Louisiana",
+    "levels": [
+      "EMR",
+      "EMT",
+      "AEMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.lraaresponse.org/education",
+    "source_url": "https://www.lraaresponse.org/education",
+    "notes": "The Alliance Center of Education for EMS delivers EMR, EMT and AEMT courses in rural areas of Louisiana. Contact ACE4EMS for current course locations.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  }
+]

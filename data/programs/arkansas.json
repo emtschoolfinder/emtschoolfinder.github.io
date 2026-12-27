@@ -1,0 +1,603 @@
+[
+  {
+    "slug": "ua-pulaski-technical-college",
+    "name": "UA–Pulaski Technical College – Emergency Medical Sciences",
+    "city": "North Little Rock",
+    "county": "Pulaski",
+    "region": "Central Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "501-771-6020",
+    "website": "https://uaptc.edu/ems",
+    "source_url": "https://uaptc.edu/ems",
+    "notes": "The Department of Emergency Medical Sciences moved from UAMS to UA-Pulaski Tech in January 2019.",
+    "address": "3000 W. Scenic Drive, North Little Rock, AR 72118",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "mems-ems-academy",
+    "name": "MEMS EMS Academy",
+    "city": "Little Rock",
+    "county": "Pulaski",
+    "region": "Central Arkansas",
+    "levels": [
+      "EMR",
+      "EMT",
+      "AEMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.metroems.org/training",
+    "source_url": "https://www.metroems.org/training",
+    "notes": "MEMS says its academy is accredited by the Arkansas Division of Higher Education and offers EMR, EMT-Basic and EMT-Advanced programs, plus an in-house paramedic pathway through a partnership with UA–Pulaski Tech. MEMS describes the training as paid training.",
+    "address": "1121 W 7th St, Little Rock, AR 72201",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-state-university-beebe",
+    "name": "Arkansas State University–Beebe – EMS",
+    "city": "Beebe",
+    "county": "White",
+    "region": "Central Arkansas",
+    "levels": [
+      "EMT",
+      "AEMT",
+      "Paramedic"
+    ],
+    "schedule": "Spring EMT day class meets Monday, Wednesday and Friday, 9 a.m. to 3 p.m. Spring EMT night class meets Monday through Thursday, 5 to 10 p.m. The Advanced EMT class meets Wednesdays, 9 a.m. to 4 p.m., in the spring.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "501-882-4541",
+    "website": "https://www.asub.edu/degrees-and-certificates/emergency-medical-services-ems/",
+    "source_url": "https://www.asub.edu/degrees-and-certificates/emergency-medical-services-ems/",
+    "notes": "",
+    "address": "1000 W Iowa St, Beebe, AR 72012",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "northwest-arkansas-community-college",
+    "name": "NorthWest Arkansas Community College – EMS",
+    "city": "Bentonville",
+    "county": "Benton",
+    "region": "Northwest Arkansas",
+    "levels": [
+      "EMR",
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "479-619-4251",
+    "website": "https://www.nwacc.edu/academicdivisions/healthprofessions/emergencymedicalservices/",
+    "source_url": "https://www.nwacc.edu/academicdivisions/healthprofessions/emergencymedicalservices/",
+    "notes": "",
+    "address": "1 College Drive, Bentonville, AR 72712",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "john-brown-university",
+    "name": "John Brown University – EMT-Basic (Community Education)",
+    "city": "Siloam Springs",
+    "county": "Benton",
+    "region": "Northwest Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Mondays 5 to 10 p.m. and Tuesdays 1 to 3:50 p.m.",
+    "cost": "Community Education tuition of $110 per credit hour, plus a $2,055 course fee (supplies, background checks, licensure application and one National Registry testing fee) and a required textbook of about $385.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.jbu.edu/on-campus-undergraduate/community-education/",
+    "source_url": "https://www.jbu.edu/on-campus-undergraduate/community-education/",
+    "notes": "JBU says its EMT program is accredited by the Arkansas Department of Health Section of EMS. Students must be 18.",
+    "address": "2000 W University St, Siloam Springs, AR 72761",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-tech-university-ozark",
+    "name": "Arkansas Tech University–Ozark Campus – Paramedic/EMS",
+    "city": "Ozark",
+    "county": "Franklin",
+    "region": "Northwest Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "479-508-8500",
+    "website": "https://www.atu.edu/ozark/degrees/paramedic-emergency-medical-services.php",
+    "source_url": "https://www.atu.edu/ozark/degrees/paramedic-emergency-medical-services.php",
+    "notes": "Offers a Basic EMT Certificate of Proficiency, a Paramedic/EMS Technical Certificate and a Paramedic/EMS AAS.",
+    "address": "1700 Helberg Lane, Ozark, AR 72949",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "national-park-college",
+    "name": "National Park College – EMT & Paramedic",
+    "city": "Hot Springs",
+    "county": "Garland",
+    "region": "Southwest Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The EMT course is one semester.",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP. The college says its EMS education program is approved by the Arkansas Department of Health.",
+    "phone": "",
+    "website": "https://np.edu/degrees-programs/health-sciences/emt-paramedic",
+    "source_url": "https://np.edu/degrees-programs/health-sciences/emt-paramedic",
+    "notes": "",
+    "address": "101 College Drive, Hot Springs, AR 71913",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "south-arkansas-college",
+    "name": "South Arkansas College – EMS",
+    "city": "El Dorado",
+    "county": "Union",
+    "region": "South Arkansas",
+    "levels": [
+      "EMT",
+      "AEMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4857/Sac/1b609632-8503-4652-9562-1c8a5149d129/SouthArk-Catalog-2026-2027.pdf",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4857/Sac/1b609632-8503-4652-9562-1c8a5149d129/SouthArk-Catalog-2026-2027.pdf",
+    "notes": "The 2026-2027 catalog lists EMT, Advanced EMT, Paramedic (EMT-to-Paramedic) and Community Paramedic programs.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-fire-training-academy",
+    "name": "Arkansas Fire Training Academy (SAU Tech) – EMT",
+    "city": "Camden",
+    "county": "Ouachita",
+    "region": "South Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "The academy lists the EMT course (FS 2026) as offered 5 classes a year.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "870-574-1521",
+    "website": "https://www.sautech.edu/arkansas-fire-training-academy",
+    "source_url": "https://www.sautech.edu/arkansas-fire-training-academy",
+    "notes": "",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "ua-hope-texarkana",
+    "name": "University of Arkansas Hope–Texarkana – EMT and Paramedic",
+    "city": "Hope",
+    "county": "Hempstead",
+    "region": "Southwest Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The paramedic program uses classroom, clinical and online instruction. Paramedic applications are accepted August 1 to December 15 each year.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.uaht.edu/academics/tc-paramedic.php",
+    "source_url": "https://www.uaht.edu/academics/cp-emt.php",
+    "notes": "Offers a Certificate of Proficiency in EMT and a Technical Certificate in Paramedic. Paramedic applicants must be licensed Arkansas EMTs.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "texarkana-college",
+    "name": "Texarkana College – EMT and Paramedic",
+    "city": "Texarkana",
+    "county": "",
+    "region": "Southwest Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The EMT program is an 8-week hybrid course. The paramedic certificate is 12 months, hybrid, with day and night classes.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.texarkanacollege.edu/programs/emergency-medical-technology-emt-paramedic/",
+    "source_url": "https://www.texarkanacollege.edu/programs/emergency-medical-technology-emt-paramedic/",
+    "notes": "Texarkana College is in Texas but is listed by the Arkansas Department of Health as an Arkansas EMS training site. The college says graduates can apply for licensure in Texas and/or Arkansas.",
+    "address": "2500 N Robinson Rd, Texarkana, TX 75599",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "ua-cossatot",
+    "name": "Cossatot Community College of the University of Arkansas – EMT",
+    "city": "De Queen",
+    "county": "Sevier",
+    "region": "Southwest Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "The EMT program is a 150-hour course.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.cccua.edu/programs-of-study/medical-education/index.html",
+    "source_url": "https://www.cccua.edu/programs-of-study/medical-education/index.html",
+    "notes": "",
+    "address": "183 College Drive, De Queen, AR 71832",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "ua-rich-mountain",
+    "name": "UA Rich Mountain – EMT",
+    "city": "Mena",
+    "county": "Polk",
+    "region": "Western Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.uarichmountain.edu/certificates/emt.html",
+    "source_url": "https://www.uarichmountain.edu/certificates/emt.html",
+    "notes": "",
+    "address": "1100 College Drive, Mena, AR 71953",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "north-arkansas-college",
+    "name": "North Arkansas College (UA Northark) – Paramedic",
+    "city": "Harrison",
+    "county": "Boone",
+    "region": "North Arkansas",
+    "levels": [
+      "Paramedic"
+    ],
+    "schedule": "The paramedic technical certificate is a one-year program.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "870-391-3125",
+    "website": "https://www.northark.edu/academic-programs/paramedic/tc/",
+    "source_url": "https://www.northark.edu/academic-programs/paramedic/tc/",
+    "notes": "",
+    "address": "1515 Pioneer Drive, Harrison, AR 72601",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-state-university-mountain-home",
+    "name": "Arkansas State University–Mountain Home – EMS Paramedic Technology",
+    "city": "Mountain Home",
+    "county": "Baxter",
+    "region": "North Arkansas",
+    "levels": [
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "870-508-6365",
+    "website": "https://asumh.edu/degrees-and-programs/technology-and-health-services/degree/41",
+    "source_url": "https://asumh.edu/degrees-and-programs/technology-and-health-services/degree/41",
+    "notes": "",
+    "address": "1600 S College St, Mountain Home, AR 72653",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "ozarka-college",
+    "name": "Ozarka College – EMT",
+    "city": "Melbourne",
+    "county": "Izard",
+    "region": "North Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.ozarka.edu/programs/Emergency-Medical-Technology",
+    "source_url": "https://www.ozarka.edu/programs/Emergency-Medical-Technology",
+    "notes": "",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "black-river-technical-college",
+    "name": "Black River Technical College – EMT",
+    "city": "Pocahontas",
+    "county": "Randolph",
+    "region": "Northeast Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.blackrivertech.edu/workforce-training/workforce-classes/regularly-scheduled-course-list/emt-noncredit",
+    "source_url": "https://www.blackrivertech.edu/workforce-training/workforce-classes/regularly-scheduled-course-list/emt-noncredit",
+    "notes": "Workforce EMT class; students can ask about converting it to college credit.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-northeastern-college",
+    "name": "Arkansas Northeastern College – EMS",
+    "city": "Blytheville",
+    "county": "Mississippi",
+    "region": "Northeast Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The EMT course is one semester, offered at the ANC main campus.",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP. ANC says its EMT course is accredited by the Arkansas Department of Health Section of EMS.",
+    "phone": "",
+    "website": "https://www.anc.edu/allied-health/emergency-medical",
+    "source_url": "https://www.anc.edu/allied-health/emergency-medical",
+    "notes": "",
+    "address": "2501 S Division St, Blytheville, AR 72315",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "nyit-arkansas-ems",
+    "name": "New York Institute of Technology College of Osteopathic Medicine at Arkansas State – EMS Program",
+    "city": "Jonesboro",
+    "county": "Craighead",
+    "region": "Northeast Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "$2,000 flat rate per term (Fall, Spring, Summer) for the 2026-2027 academic year.",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "",
+    "website": "https://www.nyit.edu/medicine/college-of-osteopathic-medicine/arkansas/community-engagement/emergency-medical-services-program/",
+    "source_url": "https://www.nyit.edu/medicine/college-of-osteopathic-medicine/arkansas/community-engagement/emergency-medical-services-program/",
+    "notes": "NYIT took over the EMT and paramedic programs previously run by Arkansas State University in Jonesboro. The state list still names the site \"Arkansas State University - Jonesboro\".",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "medic-one-ace",
+    "name": "Medic One ACE – EMT",
+    "city": "Jonesboro",
+    "county": "Craighead",
+    "region": "Northeast Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Blended program with in-person classes twice a week, online coursework and clinical hours.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://mediconeace.com/programs/",
+    "source_url": "https://mediconeace.com/programs/",
+    "notes": "",
+    "address": "6007 Dalton Farmer Dr, Jonesboro, AR 72404",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-state-university-newport",
+    "name": "Arkansas State University–Newport – EMT",
+    "city": "Newport",
+    "county": "Jackson",
+    "region": "Northeast Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "The EMT Certificate of Proficiency is one semester.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.asun.edu/programs/emergency_medical_technician.php",
+    "source_url": "https://www.asun.edu/programs/emergency_medical_technician.php",
+    "notes": "",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "ua-community-college-batesville",
+    "name": "University of Arkansas Community College at Batesville – EMS",
+    "city": "Batesville",
+    "county": "Independence",
+    "region": "North Central Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.uaccb.edu/ems/",
+    "source_url": "https://www.uaccb.edu/ems/",
+    "notes": "Offers a Certificate of Proficiency in EMT, a Technical Certificate in Paramedic and an AAS in Emergency Medical Technology, Paramedic.",
+    "address": "2221 White Drive, Batesville, AR 72501",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "arkansas-state-university-mid-south",
+    "name": "Arkansas State University Mid-South – EMS",
+    "city": "West Memphis",
+    "county": "Crittenden",
+    "region": "East Arkansas",
+    "levels": [
+      "EMT",
+      "AEMT",
+      "Paramedic"
+    ],
+    "schedule": "Hybrid and on-campus formats, depending on the credential. Completion ranges from one to four semesters.",
+    "cost": "Program cost listed as $1,621 to $10,507, based on in-district tuition and subject to change.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://asumidsouth.edu/program/emergency-medical-services/",
+    "source_url": "https://asumidsouth.edu/program/emergency-medical-services/",
+    "notes": "",
+    "address": "2000 W Broadway, West Memphis, AR 72301",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "east-arkansas-community-college",
+    "name": "UA–East Arkansas Community College – EMT-Paramedic",
+    "city": "Forrest City",
+    "county": "St. Francis",
+    "region": "East Arkansas",
+    "levels": [
+      "Paramedic"
+    ],
+    "schedule": "The AAS in Paramedic is designed to be completed in 18 months and the Technical Certificate in 12 months, full-time, not including breaks. Fall and spring cohorts.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.uaeacc.edu/upages.php?id=281",
+    "source_url": "https://www.uaeacc.edu/upages.php?id=281",
+    "notes": "The paramedic program is intended for currently licensed EMTs in Arkansas or those who qualify through reciprocity.",
+    "address": "1700 Newcastle Rd, Forrest City, AR 72335",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "ua-phillips-community-college",
+    "name": "Phillips Community College of the University of Arkansas – EMT",
+    "city": "Helena",
+    "county": "Phillips",
+    "region": "East Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.pccua.edu/degrees-and-certificates/emergency-medical-technician/cp/",
+    "source_url": "https://www.pccua.edu/degrees-and-certificates/emergency-medical-technician/cp/",
+    "notes": "",
+    "address": "1000 Campus Rd, Helena, AR 72342",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "school-of-ems",
+    "name": "School of EMS",
+    "city": "Brinkley",
+    "county": "Monroe",
+    "region": "East Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "Arkansas EMT and paramedic classes use online coursework with in-person clinical experience. Listed start dates include February 1, 2027 (EMT, Russellville; paramedic, Rogers) and May 24, 2027 (paramedic, Russellville).",
+    "cost": "EMT: $1,700.00 tuition and fees. Paramedic: $8,850.00 tuition and fees.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.schoolofems.org/find-a-class/arkansas/",
+    "source_url": "https://www.schoolofems.org/find-a-class/arkansas/",
+    "notes": "",
+    "address": "1100 N Main St, Brinkley, AR 72021",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "uam-college-of-technology-mcgehee",
+    "name": "UAM College of Technology–McGehee – EMS",
+    "city": "McGehee",
+    "county": "Desha",
+    "region": "Southeast Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.uamont.edu/academics/mcgehee/emergency-medical-technician.html",
+    "source_url": "https://www.uamont.edu/academics/mcgehee/emergency-medical-technician.html",
+    "notes": "A 2026 UAM news release reported the 2025-2026 paramedic cohort.",
+    "address": "1609 E Ash St, McGehee, AR 71654",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "easi-training-academy",
+    "name": "EASI Training Academy",
+    "city": "Pine Bluff",
+    "county": "Jefferson",
+    "region": "Southeast Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "The EMT program is described as a six-week, fast-track program.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://easimedics.com/training-academy/",
+    "source_url": "https://easimedics.com/training-academy/",
+    "notes": "",
+    "address": "514 W 5th St, Pine Bluff, AR 71601",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  },
+  {
+    "slug": "medtech-ems",
+    "name": "MedTech EMS – Division of Education (with UA Community College at Morrilton)",
+    "city": "Morrilton",
+    "county": "Conway",
+    "region": "Central Arkansas",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://medtechems.com/emt-training/",
+    "source_url": "https://medtechems.com/emt-training/",
+    "notes": "MedTech says its EMT classes are offered through a partnership with the University of Arkansas Community College at Morrilton, which is also on the state list.",
+    "address": "10 Medical Services Dr, Morrilton, AR 72110",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+  }
+]

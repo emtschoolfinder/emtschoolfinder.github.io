@@ -1,0 +1,138 @@
+[
+  {
+    "slug": "texas",
+    "name": "Texas",
+    "abbr": "TX",
+    "county_word": "County",
+    "programs_file": "data/texas_programs.json",
+    "office": "Texas Department of State Health Services (DSHS)",
+    "level_options": [
+      [
+        "emr-eca",
+        "EMR/ECA"
+      ],
+      [
+        "emt",
+        "EMT"
+      ],
+      [
+        "aemt",
+        "AEMT"
+      ],
+      [
+        "paramedic",
+        "Paramedic"
+      ]
+    ],
+    "first_region": "Central Texas",
+    "texas_source": true
+  },
+  {
+    "slug": "louisiana",
+    "name": "Louisiana",
+    "abbr": "LA",
+    "county_word": "Parish",
+    "programs_file": "data/programs/louisiana.json",
+    "office": "Louisiana Bureau of EMS",
+    "level_options": [
+      [
+        "emr",
+        "EMR"
+      ],
+      [
+        "emt",
+        "EMT"
+      ],
+      [
+        "aemt",
+        "AEMT"
+      ],
+      [
+        "paramedic",
+        "Paramedic"
+      ]
+    ],
+    "first_region": ""
+  },
+  {
+    "slug": "oklahoma",
+    "name": "Oklahoma",
+    "abbr": "OK",
+    "county_word": "County",
+    "programs_file": "data/programs/oklahoma.json",
+    "office": "Oklahoma State Department of Health EMS Division",
+    "level_options": [
+      [
+        "emr",
+        "EMR"
+      ],
+      [
+        "emt",
+        "EMT"
+      ],
+      [
+        "aemt",
+        "AEMT"
+      ],
+      [
+        "paramedic",
+        "Paramedic"
+      ]
+    ],
+    "first_region": ""
+  },
+  {
+    "slug": "new-mexico",
+    "name": "New Mexico",
+    "abbr": "NM",
+    "county_word": "County",
+    "programs_file": "data/programs/new-mexico.json",
+    "office": "New Mexico EMS Bureau",
+    "level_options": [
+      [
+        "emr",
+        "EMR / First Responder"
+      ],
+      [
+        "emt",
+        "EMT"
+      ],
+      [
+        "aemt",
+        "AEMT / Intermediate"
+      ],
+      [
+        "paramedic",
+        "Paramedic"
+      ]
+    ],
+    "first_region": ""
+  },
+  {
+    "slug": "arkansas",
+    "name": "Arkansas",
+    "abbr": "AR",
+    "county_word": "County",
+    "programs_file": "data/programs/arkansas.json",
+    "office": "Arkansas Department of Health Section of EMS",
+    "level_options": [
+      [
+        "emr",
+        "EMR"
+      ],
+      [
+        "emt",
+        "EMT"
+      ],
+      [
+        "aemt",
+        "AEMT"
+      ],
+      [
+        "paramedic",
+        "Paramedic"
+      ]
+    ],
+    "first_region": ""
+  }
+]

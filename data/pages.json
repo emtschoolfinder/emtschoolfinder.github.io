@@ -1,8 +1,8 @@
 [
   {
     "path": "/",
-    "title": "EMT & Paramedic Schools in Texas | EMTSchoolFinder",
-    "description": "Find EMT, AEMT and paramedic training programs in Texas. Compare programs by city, county and level, with sources and links to each program.",
+    "title": "EMT & Paramedic Schools in TX, LA, OK, NM & AR | EMTSchoolFinder",
+    "description": "Find EMT, AEMT and paramedic training programs in Texas, Louisiana, Oklahoma, New Mexico and Arkansas. Compare programs by location and level, with sources and links to each program.",
     "content": "content/index.html",
     "schema": "website",
     "lastmod": "2026-12-26",
@@ -23,7 +23,8 @@
         "Texas EMS Guide"
       ]
     ],
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-26",
+    "state": "texas"
   },
   {
     "path": "/texas/programs/",
@@ -45,7 +46,8 @@
       ]
     ],
     "programs": "all",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-26",
+    "state": "texas"
   },
   {
     "path": "/about/",
@@ -96,6 +98,170 @@
         "Affiliate Disclosure"
       ]
     ],
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/louisiana/",
+    "title": "How to Become an EMT or Paramedic in Louisiana | EMTSchoolFinder",
+    "description": "Louisiana EMS license levels explained: EMR, EMT, AEMT and paramedic, plus how initial licensure works through the Louisiana Bureau of EMS and the National Registry, and reciprocity notes.",
+    "content": "content/louisiana.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/louisiana/",
+        "Louisiana EMS Guide"
+      ]
+    ],
+    "state": "louisiana",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/louisiana/programs/",
+    "title": "Louisiana EMT & Paramedic Programs List | EMTSchoolFinder",
+    "description": "Directory of Louisiana EMT and paramedic training programs at community colleges, universities, technology centers and other schools. Each listing links to its source and shows when it was last checked.",
+    "content": "content/louisiana-programs.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/louisiana/",
+        "Louisiana EMS Guide"
+      ],
+      [
+        "/louisiana/programs/",
+        "Louisiana Programs"
+      ]
+    ],
+    "programs": "all",
+    "state": "louisiana",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/oklahoma/",
+    "title": "How to Become an EMT or Paramedic in Oklahoma | EMTSchoolFinder",
+    "description": "Oklahoma EMS license levels explained: EMR, EMT, Intermediate, AEMT and paramedic, plus how initial licensure works through the Oklahoma State Department of Health EMS Division and the National Registry, and reciprocity notes.",
+    "content": "content/oklahoma.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/oklahoma/",
+        "Oklahoma EMS Guide"
+      ]
+    ],
+    "state": "oklahoma",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/oklahoma/programs/",
+    "title": "Oklahoma EMT & Paramedic Programs List | EMTSchoolFinder",
+    "description": "Directory of Oklahoma EMT and paramedic training programs at community colleges, universities, technology centers and other schools. Each listing links to its source and shows when it was last checked.",
+    "content": "content/oklahoma-programs.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/oklahoma/",
+        "Oklahoma EMS Guide"
+      ],
+      [
+        "/oklahoma/programs/",
+        "Oklahoma Programs"
+      ]
+    ],
+    "programs": "all",
+    "state": "oklahoma",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/new-mexico/",
+    "title": "How to Become an EMT or Paramedic in New Mexico | EMTSchoolFinder",
+    "description": "New Mexico EMS license levels explained: EMS First Responder, EMT-Basic, EMT-Intermediate and paramedic, plus how initial licensure works through the New Mexico EMS Bureau and the National Registry, and reciprocity notes.",
+    "content": "content/new-mexico.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/new-mexico/",
+        "New Mexico EMS Guide"
+      ]
+    ],
+    "state": "new-mexico",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/new-mexico/programs/",
+    "title": "New Mexico EMT & Paramedic Programs List | EMTSchoolFinder",
+    "description": "Directory of New Mexico EMT and paramedic training programs at community colleges, universities, technology centers and other schools. Each listing links to its source and shows when it was last checked.",
+    "content": "content/new-mexico-programs.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/new-mexico/",
+        "New Mexico EMS Guide"
+      ],
+      [
+        "/new-mexico/programs/",
+        "New Mexico Programs"
+      ]
+    ],
+    "programs": "all",
+    "state": "new-mexico",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/arkansas/",
+    "title": "How to Become an EMT or Paramedic in Arkansas | EMTSchoolFinder",
+    "description": "Arkansas EMS license levels explained: EMR, EMT, AEMT and paramedic, plus how initial licensure works through the Arkansas Department of Health Section of EMS and the National Registry, and reciprocity notes.",
+    "content": "content/arkansas.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/arkansas/",
+        "Arkansas EMS Guide"
+      ]
+    ],
+    "state": "arkansas",
+    "lastmod": "2026-12-26"
+  },
+  {
+    "path": "/arkansas/programs/",
+    "title": "Arkansas EMT & Paramedic Programs List | EMTSchoolFinder",
+    "description": "Directory of Arkansas EMT and paramedic training programs at community colleges, universities, technology centers and other schools. Each listing links to its source and shows when it was last checked.",
+    "content": "content/arkansas-programs.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/arkansas/",
+        "Arkansas EMS Guide"
+      ],
+      [
+        "/arkansas/programs/",
+        "Arkansas Programs"
+      ]
+    ],
+    "programs": "all",
+    "state": "arkansas",
     "lastmod": "2026-12-26"
   }
 ]

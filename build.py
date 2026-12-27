@@ -4,8 +4,9 @@
 Usage:  python3 build.py
 Output: HTML pages, sitemap.xml and robots.txt in the repo root (served by GitHub Pages).
 
-Adding a page: see README.md. Pages are listed in data/pages.json; program
-listings come from data/texas_programs.json.
+Adding a page or program: see README.md. Pages are listed in data/pages.json;
+states are listed in data/states.json; program listings live in
+data/programs/<state>.json (data/texas_programs.json is kept as a copy of the Texas list).
 """
 import html
 import json
@@ -19,8 +20,11 @@ SITE_NAME = "EMTSchoolFinder"
 
 NAV = [
     ("/", "Home"),
-    ("/texas/", "Texas EMS Guide"),
-    ("/texas/programs/", "Texas Programs"),
+    ("/texas/", "Texas"),
+    ("/louisiana/", "Louisiana"),
+    ("/oklahoma/", "Oklahoma"),
+    ("/new-mexico/", "New Mexico"),
+    ("/arkansas/", "Arkansas"),
     ("/about/", "About"),
 ]
 
@@ -34,15 +38,44 @@ def load(path):
         return json.load(f)
 
 
+STATES = []
+PROGRAMS = {}
+
+
+def load_states():
+    global STATES
+    STATES = load("data/states.json")
+    for s in STATES:
+        path = s["programs_file"]
+        if not os.path.exists(os.path.join(ROOT, path)) and s.get("legacy_file"):
+            path = s["legacy_file"]
+        PROGRAMS[s["slug"]] = load(path) if os.path.exists(os.path.join(ROOT, path)) else []
+
+
+def state_by_slug(slug):
+    for s in STATES:
+        if s["slug"] == slug:
+            return s
+    raise KeyError(slug)
+
+
 def layout(page, body, jsonld=None, extra_head="", extra_body=""):
     url = SITE + page["path"]
+    def current(href):
+        if href == "/":
+            return page["path"] == "/"
+        return page["path"].startswith(href)
     nav = "".join(
-        '<li><a href="%s"%s>%s</a></li>' % (href, ' aria-current="page"' if href == page["path"] else "", e(label))
+        '<li><a href="%s"%s>%s</a></li>' % (href, ' aria-current="page"' if current(href) else "", e(label))
         for href, label in NAV
     )
     ld = ""
     if jsonld:
         ld = '<script type="application/ld+json">%s</script>' % json.dumps(jsonld, ensure_ascii=False)
+    state_links = " · ".join(
+        '<a href="/%s/">%s EMS guide</a> · <a href="/%s/programs/">%s programs</a>' % (s["slug"], e(s["name"]), s["slug"], e(s["name"]))
+        for s in STATES
+    )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -70,9 +103,10 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 {body}
 </div></main>
 <footer class="site"><div class="wrap">
-<p><strong>EMTSchoolFinder.com</strong> is an independent directory of EMT and paramedic training programs. It is not affiliated with the Texas Department of State Health Services, the National Registry of EMTs, or any school.</p>
+<p><strong>EMTSchoolFinder.com</strong> is an independent directory of EMT and paramedic training programs in Texas, Louisiana, Oklahoma, New Mexico and Arkansas. It is not affiliated with any state EMS office, the National Registry of EMTs, or any school.</p>
 <p>Program details change. Always confirm costs, schedules, admission requirements and approval status directly with the program before you enroll.</p>
-<p><a href="/about/">About</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/texas/">Texas EMS guide</a> · <a href="/texas/programs/">Texas programs</a></p>
+<p><a href="/about/">About</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
+<p>{state_links}</p>
 </div></footer>
 {extra_body}</body>
 </html>
@@ -97,7 +131,20 @@ def breadcrumb_ld(items):
     }
 
 
-def program_card(p):
+def level_key(label):
+    l = label.lower()
+    if "paramedic" in l:
+        return "paramedic"
+    if "aemt" in l or "advanced" in l or "intermediate" in l:
+        return "aemt"
+    if "emr" in l or "eca" in l or "responder" in l:
+        return "emr-eca" if ("eca" in l) else "emr"
+    if "emt" in l:
+        return "emt"
+    return re.sub(r"[^a-z0-9]+", "-", l).strip("-")
+
+
+def program_card(p, state):
     levels = p.get("levels") or []
     tags = "".join("<li>%s</li>" % e(l) for l in levels) or "<li>Contact program for levels offered</li>"
     rows = []
@@ -116,44 +163,70 @@ def program_card(p):
     dl = "".join("<dt>%s</dt><dd>%s</dd>" % (e(k), v if k == "Program website" else e(v)) for k, v in rows)
     counties = p.get("county", "")
     search = " ".join([p["name"], p["city"], counties, p.get("region", ""), " ".join(levels)]).lower()
-    level_attr = " ".join(l.lower().replace("/", "-") for l in levels)
-    src = (
-        '<p class="src">Source: <a href="%s" rel="noopener">program page</a>. '
-        'Listed by Texas DSHS as an EMS Initial Education Program in its August 2022 program map data (license %s). '
-        'Last checked: %s.</p>' % (e(p["source_url"]), e(p.get("dshs_license", "")), e(p.get("last_checked", "")))
-    )
+    if state.get("texas_source"):
+        level_attr = " ".join(l.lower().replace("/", "-") for l in levels)
+    else:
+        level_attr = " ".join(sorted(set(level_key(l) for l in levels)))
+    if state.get("texas_source"):
+        src = (
+            '<p class="src">Source: <a href="%s" rel="noopener">program page</a>. '
+            'Listed by Texas DSHS as an EMS Initial Education Program in its August 2022 program map data (license %s). '
+            'Last checked: %s.</p>' % (e(p["source_url"]), e(p.get("dshs_license", "")), e(p.get("last_checked", "")))
+        )
+    else:
+        listed = ""
+        if p.get("state_list_note"):
+            listed = e(p["state_list_note"]) + " "
+        src = (
+            '<p class="src">Source: <a href="%s" rel="noopener">program page</a>. '
+            '%sLast checked: %s.</p>' % (e(p["source_url"]), listed, e(p.get("last_checked", "")))
+        )
+    word = state.get("county_word", "County")
+    plural = word[:-1] + "ies" if word.endswith("y") else word + "s"
+    county_txt = ("%s %s · " % (e(counties), plural if "/" in counties else word)) if counties else ""
+    region_txt = e(p.get("region", ""))
+    meta = "%s · %s%s" % (e(p["city"]), county_txt, region_txt)
+    meta = meta.rstrip(" ·")
     return f"""<article class="program" id="{e(p["slug"])}" data-search="{e(search)}" data-levels="{e(level_attr)}" data-region="{e(p.get("region",""))}">
 <h3>{e(p["name"])}</h3>
-<p class="meta">{e(p["city"])} · {e(counties)} {"Counties" if "/" in counties else "County"} · {e(p.get("region",""))}</p>
+<p class="meta">{meta}</p>
 <ul class="tags" aria-label="Levels offered">{tags}</ul>
 <dl class="details">{dl}</dl>
 {src}
 </article>"""
 
 
-def render_programs(programs):
+def region_order(programs, state):
     regions = []
     for p in programs:
-        if p["region"] not in regions:
-            regions.append(p["region"])
-    # Central Texas first, then alphabetical
-    regions = sorted(regions, key=lambda r: (r != "Central Texas", r))
-    opts_region = "".join('<option value="%s">%s</option>' % (e(r), e(r)) for r in regions)
+        if p.get("region", "") not in regions:
+            regions.append(p.get("region", ""))
+    first = state.get("first_region", "")
+    return sorted(regions, key=lambda r: (r != first, r))
+
+
+def render_programs(programs, state):
+    regions = region_order(programs, state)
+    opts_region = "".join('<option value="%s">%s</option>' % (e(r), e(r)) for r in regions if r)
+    opts_level = "".join('<option value="%s">%s</option>' % (e(v), e(l)) for v, l in state["level_options"])
+    placeholder = "School, city or parish" if state.get("county_word") == "Parish" else "School, city or county"
+    region_filter = ('<label>Region<select id="region"><option value="">All regions</option>%s</select></label>' % opts_region) if opts_region else ""
     filters = f"""<form class="filters" role="search" aria-label="Filter programs" onsubmit="return false">
-<label>Search<input type="search" id="q" placeholder="School, city or county"></label>
-<label>Level<select id="level"><option value="">All levels</option><option value="emr-eca">EMR/ECA</option><option value="emt">EMT</option><option value="aemt">AEMT</option><option value="paramedic">Paramedic</option></select></label>
-<label>Region<select id="region"><option value="">All regions</option>{opts_region}</select></label>
+<label>Search<input type="search" id="q" placeholder="{placeholder}"></label>
+<label>Level<select id="level"><option value="">All levels</option>{opts_level}</select></label>
+{region_filter}
 </form>
 <p id="count" class="meta" aria-live="polite"></p>"""
     sections = []
     for r in regions:
-        cards = "".join(program_card(p) for p in programs if p["region"] == r)
-        sections.append('<section class="region" data-region="%s"><h2>%s</h2>%s</section>' % (e(r), e(r), cards))
+        cards = "".join(program_card(p, state) for p in programs if p.get("region", "") == r)
+        head = "<h2>%s</h2>" % e(r) if r else ""
+        sections.append('<section class="region" data-region="%s">%s%s</section>' % (e(r), head, cards))
     script = """<script>
 (function(){
 var q=document.getElementById('q'),lv=document.getElementById('level'),rg=document.getElementById('region'),cnt=document.getElementById('count');
 function apply(){
- var t=(q.value||'').toLowerCase().trim(),l=lv.value,r=rg.value,n=0,total=0;
+ var t=(q.value||'').toLowerCase().trim(),l=lv.value,r=rg?rg.value:'',n=0,total=0;
  document.querySelectorAll('article.program').forEach(function(a){
   total++;
   var ok=(!t||a.dataset.search.indexOf(t)>-1)&&(!l||(' '+a.dataset.levels+' ').indexOf(' '+l+' ')>-1)&&(!r||a.dataset.region===r);
@@ -164,18 +237,18 @@ function apply(){
  });
  cnt.textContent='Showing '+n+' of '+total+' programs';
 }
-[q,lv,rg].forEach(function(el){el.addEventListener('input',apply);el.addEventListener('change',apply);});
+[q,lv,rg].forEach(function(el){if(el){el.addEventListener('input',apply);el.addEventListener('change',apply);}});
 apply();
 })();
 </script>"""
     return filters + "\n".join(sections), script
 
 
-def itemlist_ld(programs, path):
+def itemlist_ld(programs, path, state):
     return {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "Texas EMT and paramedic training programs",
+        "name": "%s EMT and paramedic training programs" % state["name"],
         "url": SITE + path,
         "numberOfItems": len(programs),
         "itemListElement": [
@@ -186,7 +259,7 @@ def itemlist_ld(programs, path):
                     "@type": "EducationalOrganization",
                     "name": p["name"],
                     "url": p["website"],
-                    "address": {"@type": "PostalAddress", "addressLocality": p["city"], "addressRegion": "TX", "addressCountry": "US"},
+                    "address": {"@type": "PostalAddress", "addressLocality": p["city"], "addressRegion": state["abbr"], "addressCountry": "US"},
                 },
             }
             for i, p in enumerate(programs)
@@ -194,17 +267,41 @@ def itemlist_ld(programs, path):
     }
 
 
+def state_picker():
+    cards = []
+    for s in STATES:
+        n = len(PROGRAMS.get(s["slug"], []))
+        cards.append(
+            '<div class="card state"><h3><a href="/%s/programs/">%s</a></h3>'
+            '<p>%d programs listed</p>'
+            '<p><a class="btn" href="/%s/programs/">%s programs</a> <a class="btn alt" href="/%s/">%s certification guide</a></p></div>'
+            % (s["slug"], e(s["name"]), n, s["slug"], e(s["name"]), s["slug"], e(s["name"]))
+        )
+    return '<div class="grid states" id="states">' + "".join(cards) + "</div>"
+
+
 def out_path(path):
     rel = path.strip("/")
     return os.path.join(ROOT, rel, "index.html") if rel else os.path.join(ROOT, "index.html")
 
 
+def fill_counts(body):
+    total = sum(len(v) for v in PROGRAMS.values())
+    body = body.replace("{{TOTAL_COUNT}}", str(total))
+    body = body.replace("{{STATE_PICKER}}", state_picker())
+    for s in STATES:
+        body = body.replace("{{COUNT:%s}}" % s["slug"], str(len(PROGRAMS[s["slug"]])))
+    return body
+
+
 def main():
+    load_states()
     pages = load("data/pages.json")
-    programs = load("data/texas_programs.json")
-    central = [p for p in programs if p["region"] == "Central Texas"]
     written = []
     for page in pages:
+        state = state_by_slug(page.get("state", "texas"))
+        programs = PROGRAMS[state["slug"]]
+        central = [p for p in programs if p.get("region") == "Central Texas"]
         with open(os.path.join(ROOT, page["content"]), encoding="utf-8") as f:
             body = f.read()
         jsonld = []
@@ -213,15 +310,16 @@ def main():
             body = crumbs([tuple(x) for x in page["breadcrumb"]]) + body
             jsonld.append(breadcrumb_ld([tuple(x) for x in page["breadcrumb"]]))
         if page.get("programs") == "all":
-            listing, extra = render_programs(programs)
+            listing, extra = render_programs(programs, state)
             body = body.replace("{{PROGRAM_COUNT}}", str(len(programs))).replace("{{PROGRAM_LIST}}", listing)
-            jsonld.append(itemlist_ld(programs, page["path"]))
+            jsonld.append(itemlist_ld(programs, page["path"], state))
         if page.get("programs") == "central":
-            cards = "".join(program_card(p) for p in central)
+            cards = "".join(program_card(p, state_by_slug("texas")) for p in central)
             body = body.replace("{{CENTRAL_COUNT}}", str(len(central))).replace("{{CENTRAL_LIST}}", cards)
         if page.get("schema") == "website":
             jsonld.append({"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE + "/"})
         body = body.replace("{{PROGRAM_COUNT}}", str(len(programs)))
+        body = fill_counts(body)
         doc = layout(page, body, jsonld if len(jsonld) != 1 else jsonld[0], "", extra)
         dest = out_path(page["path"])
         os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -229,10 +327,9 @@ def main():
             f.write(doc)
         written.append(page["path"])
 
-    # 404
     nf = layout(
         {"path": "/404.html", "title": "Page not found | EMTSchoolFinder", "description": "The page you requested could not be found."},
-        '<h1>Page not found</h1><p>Sorry, that page doesn\'t exist. Try the <a href="/texas/programs/">Texas programs list</a> or the <a href="/">homepage</a>.</p>',
+        '<h1>Page not found</h1><p>Sorry, that page doesn\'t exist. Try the <a href="/">homepage</a> and pick your state.</p>',
     )
     nf = nf.replace('<link rel="canonical" href="https://emtschoolfinder.com/404.html">', '<meta name="robots" content="noindex">')
     with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8") as f:
@@ -248,6 +345,8 @@ def main():
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write("User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
     print("Built %d pages: %s" % (len(written), ", ".join(written)))
+    for s in STATES:
+        print("  %s: %d programs" % (s["name"], len(PROGRAMS[s["slug"]])))
 
 
 if __name__ == "__main__":

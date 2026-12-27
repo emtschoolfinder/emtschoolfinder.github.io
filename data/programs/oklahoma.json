@@ -1,0 +1,386 @@
+[
+  {
+    "slug": "northwest-technology-center-alva",
+    "name": "Northwest Technology Center – EMT (Alva)",
+    "city": "Alva",
+    "county": "Woods",
+    "region": "Northwest Oklahoma",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://nwtech.edu/classes/career-programs/alva-campus-full-time-programs/health-careers-certification-alva-campus/emergency-medical-technician-alva-campus/",
+    "source_url": "https://nwtech.edu/classes/career-programs/alva-campus-full-time-programs/health-careers-certification-alva-campus/emergency-medical-technician-alva-campus/",
+    "notes": "Full-time career program that includes classroom, lab and clinical training. Northwest Tech also has a Fairview campus on the state list.",
+    "address": "1801 S 11th St, Alva, OK 73717",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "oklahoma-panhandle-state-university",
+    "name": "Oklahoma Panhandle State University – EMS",
+    "city": "Guymon",
+    "county": "Texas",
+    "region": "Northwest Oklahoma",
+    "levels": [
+      "EMT",
+      "AEMT"
+    ],
+    "schedule": "The EMT certificate program and the AEMT certificate program are each listed as 16 weeks.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://opsu.edu/degree/emergency-medical-technician-certificate-program/",
+    "source_url": "https://opsu.edu/degree/emergency-medical-technician-certificate-program/",
+    "notes": "Also offers an AAS in Technology with an Emergency Medical Services option.",
+    "address": "304 NW 5th St, Guymon, OK 73942",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "western-technology-center",
+    "name": "Western Technology Center – Paramedic",
+    "city": "Burns Flat",
+    "county": "Washita",
+    "region": "Northwest Oklahoma",
+    "levels": [
+      "Paramedic"
+    ],
+    "schedule": "Paramedic classes meet one day a week, Thursdays 8:30 a.m. to 4:30 p.m. or as scheduled.",
+    "cost": "",
+    "accreditation": "Western Tech is a satellite of the Eastern Oklahoma County Technology Center paramedic program, which is accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "",
+    "website": "https://www.westtech.edu/adult-short-term-classes/paramedic",
+    "source_url": "https://www.westtech.edu/adult-short-term-classes/paramedic",
+    "notes": "Applicants must be Nationally Registered EMTs. Anatomy and physiology is required but can be taken alongside the start of class.",
+    "address": "621 Sooner Rd, Burns Flat, OK 73624",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "pioneer-technology-center",
+    "name": "Pioneer Technology Center – Firefighter/EMT",
+    "city": "Ponca City",
+    "county": "Kay",
+    "region": "Northeast Oklahoma",
+    "levels": [
+      "EMR",
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.pioneertech.edu/page/firefighteremt",
+    "source_url": "https://www.pioneertech.edu/page/firefighteremt",
+    "notes": "The Firefighter/EMT program trains students as Emergency Medical Responders and EMTs, along with firefighter certifications. Pioneer Tech also lists adult EMT and high school EMR courses.",
+    "address": "2101 N Ash, Ponca City, OK 74601",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "tri-county-technology-center",
+    "name": "Tri County Technology Center – EMT",
+    "city": "Bartlesville",
+    "county": "Washington",
+    "region": "Northeast Oklahoma",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tricountytech.edu/program/emt/",
+    "source_url": "https://tricountytech.edu/program/emt/",
+    "notes": "Clinical training through Bartlesville Ambulance and Jane Phillips Medical Center Emergency Room is included.",
+    "address": "6101 SE Nowata Rd, Bartlesville, OK 74006",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "osu-fire-service-training",
+    "name": "Oklahoma State University Fire Service Training – EMS Program",
+    "city": "Stillwater",
+    "county": "Payne",
+    "region": "Northeast Oklahoma",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://sites.google.com/osufst.org/ems-programs",
+    "source_url": "https://sites.google.com/osufst.org/ems-programs",
+    "notes": "OSU-FST offers EMT (EMT-Basic) classes and EMS refresher courses, and runs a large American Heart Association training center.",
+    "address": "1723 W Tyler, Stillwater, OK 74078",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "great-plains-technology-center",
+    "name": "Great Plains Technology Center – EMS",
+    "city": "Lawton",
+    "county": "Comanche",
+    "region": "Southwest Oklahoma",
+    "levels": [
+      "EMT",
+      "AEMT"
+    ],
+    "schedule": "The EMT course is blended, combining online coursework with in-person instruction, skills practice and clinical training.",
+    "cost": "AEMT: $1,599 listed on the program page. EMT: contact program.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.greatplains.edu/emergency-medical-services",
+    "source_url": "https://www.greatplains.edu/emergency-medical-services",
+    "notes": "",
+    "address": "4500 SW Lee Blvd, Lawton, OK 73505",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "southern-oklahoma-technology-center",
+    "name": "Southern Oklahoma Technology Center – EMT",
+    "city": "Ardmore",
+    "county": "Carter",
+    "region": "Southwest Oklahoma",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "216 hours of classroom instruction (Mondays, Wednesdays and one Saturday per month) plus 40 hours of clinical experience, 256 hours total.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.sotech.edu/workforce/trainings/short-term-health",
+    "source_url": "https://www.sotech.edu/workforce/trainings/short-term-health",
+    "notes": "",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "pontotoc-technology-center",
+    "name": "Pontotoc Technology Center – EMS",
+    "city": "Ada",
+    "county": "Pontotoc",
+    "region": "Southwest Oklahoma",
+    "levels": [
+      "AEMT"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.pontotoctech.edu/article/3168190/",
+    "source_url": "https://www.pontotoctech.edu/article/3168190/",
+    "notes": "A Pontotoc Tech news release describes students enrolling in the center's Advanced EMT program. Ask the center about EMT classes.",
+    "address": "601 W 33rd St, Ada, OK 74820",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "indian-capital-technology-center-stilwell",
+    "name": "Indian Capital Technology Center – EMT (Stilwell)",
+    "city": "Stilwell",
+    "county": "Adair",
+    "region": "East Central Oklahoma",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "August 17, 2026 to February 4, 2027, Mondays and Thursdays, 5:00 to 9:00 p.m.",
+    "cost": "$1,500.00",
+    "accreditation": "",
+    "phone": "918-797-8507",
+    "website": "https://ictctech.coursestorm.com/ictctech-stilwell/course/emt-emergency-medical-tech-intro9",
+    "source_url": "https://ictctech.coursestorm.com/ictctech-stilwell/course/emt-emergency-medical-tech-intro9",
+    "notes": "The course listing describes a 252-hour, OSDH/EMS-approved EMS program and says students must submit an application packet before enrolling. ICTC also has a Muskogee campus on the state list.",
+    "address": "",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "kiamichi-technology-centers",
+    "name": "Kiamichi Technology Centers – EMS",
+    "city": "Poteau",
+    "county": "Le Flore",
+    "region": "Southeast Oklahoma",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "",
+    "cost": "$1,109 plus fees",
+    "accreditation": "The Kiamichi Tech EMS program page says it is approved by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "",
+    "website": "https://www.ktc.edu/103925_3",
+    "source_url": "https://www.ktc.edu/103925_3",
+    "notes": "The adult EMT course prepares students for the National Registry EMT exam and an Oklahoma EMT license. Kiamichi says its paramedic program will not be offered during the 2026-2027 school year.",
+    "address": "1509 South McKenna, Poteau, OK 74953",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "gordon-cooper-technology-center",
+    "name": "Gordon Cooper Technology Center – EMS",
+    "city": "Shawnee",
+    "county": "Pottawatomie",
+    "region": "Central Oklahoma",
+    "levels": [],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://gctech.edlioschool.com/apps/pages/ems",
+    "source_url": "https://gctech.edlioschool.com/apps/pages/ems",
+    "notes": "Gordon Cooper has an Emergency Medical Services program page. Contact the center for the levels currently offered.",
+    "address": "One John C Bruton Blvd, Shawnee, OK 74804",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "mid-america-technology-center",
+    "name": "Mid-America Technology Center – EMT",
+    "city": "Wayne",
+    "county": "McClain",
+    "region": "Central Oklahoma",
+    "levels": [
+      "EMR",
+      "EMT"
+    ],
+    "schedule": "Full-time, one-year program.",
+    "cost": "Tuition listed as $2.50 per credit hour x 480 hours = $1,200.",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.matech.edu/apps/pages/emt",
+    "source_url": "https://www.matech.edu/apps/pages/emt",
+    "notes": "The program page lists Emergency Medical Responder among its credentials.",
+    "address": "27438 SH 59, Wayne, OK 73095",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "tulsa-community-college",
+    "name": "Tulsa Community College – Healthcare Specialist/Paramedic",
+    "city": "Tulsa",
+    "county": "Tulsa",
+    "region": "Tulsa area",
+    "levels": [
+      "Paramedic"
+    ],
+    "schedule": "The AAS is listed as 5 semesters full-time.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://www.tulsacc.edu/academics/programs-courses/healthcare-specialist-paramedic",
+    "source_url": "https://www.tulsacc.edu/academics/programs-courses/healthcare-specialist-paramedic",
+    "notes": "",
+    "address": "3727 E Apache St, Tulsa, OK 74147",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "tulsa-technology-center",
+    "name": "Tulsa Technology Center – EMT",
+    "city": "Tulsa",
+    "county": "Tulsa",
+    "region": "Tulsa area",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Evening options are listed on the program page.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://tulsatech.edu/full-time-programs/health-science/emergency-medical-technician/",
+    "source_url": "https://tulsatech.edu/full-time-programs/health-science/emergency-medical-technician/",
+    "notes": "",
+    "address": "3850 N Peoria Ave, Tulsa, OK 74106",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "eastern-oklahoma-county-technology-center",
+    "name": "Eastern Oklahoma County Technology Center – Paramedic",
+    "city": "Choctaw",
+    "county": "Oklahoma",
+    "region": "Oklahoma City area",
+    "levels": [
+      "Paramedic"
+    ],
+    "schedule": "",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "405-390-5351",
+    "website": "https://www.eoctech.edu/paramedic-2/",
+    "source_url": "https://www.eoctech.edu/paramedic-2/",
+    "notes": "Applicants must be Nationally Registered EMTs. Anatomy and physiology is required but can be taken alongside the start of class.",
+    "address": "4601 N Choctaw Rd, Choctaw, OK 73020",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "oklahoma-city-community-college",
+    "name": "Oklahoma City Community College – Emergency Medical Sciences",
+    "city": "Oklahoma City",
+    "county": "Oklahoma",
+    "region": "Oklahoma City area",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "The paramedic AAS is offered in a traditional format and in an online hybrid format.",
+    "cost": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "405-682-7535",
+    "website": "https://www.occc.edu/academics/areas-of-study/emergency-medical-sciences/index.html",
+    "source_url": "https://www.occc.edu/academics/areas-of-study/emergency-medical-sciences/index.html",
+    "notes": "Entry into the paramedic program requires EMS 1019 or equivalent, or National Registry certification as an EMT or AEMT.",
+    "address": "7777 S May Ave, Oklahoma City, OK 73159",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "osu-oklahoma-city",
+    "name": "OSU-OKC – Paramedicine",
+    "city": "Oklahoma City",
+    "county": "Oklahoma",
+    "region": "Oklahoma City area",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "EMT can be completed in 16 weeks in the spring and fall semesters, or 10 weeks in summer. EMT is available in class or in a hybrid/online format.",
+    "cost": "",
+    "accreditation": "Paramedicine program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "",
+    "website": "https://osuokc.edu/academics/schools/health/paramedicine/",
+    "source_url": "https://osuokc.edu/academics/schools/health/paramedicine/emt-course.html",
+    "notes": "Offers an EMT certificate and a Paramedic AAS. EMT students also take an EMS Operations class.",
+    "address": "3501 W Reno, Oklahoma City, OK 73107",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  },
+  {
+    "slug": "rc-health-services",
+    "name": "RC Health Services EMS Academy – EMT Basic",
+    "city": "Oklahoma City",
+    "county": "Oklahoma",
+    "region": "Oklahoma City area",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Online and hybrid: 152 hours of online didactic training, plus at least two skills practice days and one NREMT testing day at the Oklahoma City office.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "",
+    "website": "https://rchealthservices.com/emt-oklahoma-city.html",
+    "source_url": "https://rchealthservices.com/emt-oklahoma-city.html",
+    "notes": "The program describes itself as state-approved.",
+    "address": "3000 United Founders Blvd #212, Oklahoma City, OK 73112",
+    "last_checked": "December 2026",
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+  }
+]
