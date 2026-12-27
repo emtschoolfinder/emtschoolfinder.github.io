@@ -118,7 +118,7 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <footer class="site"><div class="wrap">
 <p><strong>EMTSchoolFinder.com</strong> is an independent directory of EMT and paramedic training programs in Texas, Louisiana, Oklahoma, New Mexico and Arkansas. It is not affiliated with any state EMS office, the National Registry of EMTs, or any school.</p>
 <p>Program details change. Always confirm costs, schedules, admission requirements and approval status directly with the program before you enroll.</p>
-<p><a href="/about/">About</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
+<p><a href="/about/">About</a> · <a href="mailto:info@emtschoolfinder.com">Contact</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
 <p>{state_links}</p>
 </div></footer>
 {extra_body}</body>
