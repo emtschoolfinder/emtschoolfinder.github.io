@@ -82,6 +82,7 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="impact-site-verification" value="381a3df7-7a82-42e9-84e0-f45b6960d878">
 <title>{e(page["title"])}</title>
 <meta name="description" content="{e(page["description"])}">
 {canonical}<meta property="og:title" content="{e(page["title"])}">
