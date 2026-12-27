@@ -105,3 +105,27 @@ The site now covers five states. The list below rotates through Texas, Louisiana
 - Oklahoma: the OSDH training program list we could find is from 2020. Ask the EMS Division for a current list, and verify the technology centers not yet listed (for example Central Tech, Meridian Tech, Northeast Tech, Autry Tech, Moore Norman Tech, Canadian Valley Tech).
 - New Mexico: check whether more colleges offer EMS courses approved through the EMS Bureau or the UNM EMS Academy.
 - Arkansas: verify the remaining training sites on the ADH 2026 list, such as UA Fort Smith, UA Community College at Morrilton, Pafford EMS Academy, LifeNet, ProMed TEC and Saline Memorial Hospital.
+
+## Texas follow-ups from the EMT City comparison (checked December 26, 2026)
+
+Leads came from the EMT City Texas schools directory and were screened against the Texas DSHS EMS Initial Education Program extended roster dated December 1, 2026 (https://www.dshs.texas.gov/dshs-ems-trauma-systems/open-records-requests). Twenty-nine listings were added. These leads are still unverified or need a decision; confirm each on the program's own current website before listing it.
+
+Not verified on the program's own current website:
+- Lee College EMS, Baytown: the DSHS roster shows a public EMT course starting January 26, 2027, but no current EMT page was found on lee.edu (only a 2021 program PDF).
+- Laredo Fire Department EMS training, Laredo: the city page returned 403, and it is unclear whether courses are open to the public.
+- First Responder Training Solution, Valley View: the site has an EMT course page, but current class dates were not confirmed.
+- First In Rescue, Safety and Training (F.I.R.S.T.), Pasadena: the homepage mentions ECA and EMT, but course details were not confirmed.
+- Olton EMS Training Program (Olton Volunteer Ambulance Association), Olton/Plainview: the site posts 2026 EMT-Basic courses, but it is unclear whether they are open to the public.
+- College of Healthcare Professions, San Antonio; EMS University, San Antonio; PCI Health Training Center, Dallas; Compumed Vocational Careers, Dallas; International Academy of Emergency Medical Technology, Brownsville; North Texas Paramedic Education Consortium, Richardson; and other private and EMS agency programs on the DSHS roster that were not checked individually.
+
+Probably not open to the public, or not a public EMT course:
+- Prometheus Foundry, Spring/Tomball: its paramedic program page says it is currently unavailable for enrollment.
+- DRT BLS EMS Education Program, Houston: describes EMT/ECA programs for industrial responders.
+- Archangel Continuing Education, San Antonio: the site shows refresher and continuing education courses.
+- TrainingDivision.com, Crowley: the site is oriented to firefighter and EMT certification and does not clearly show a Texas initial EMT course.
+- AMR Waco: no public EMT course found on amr.net.
+- Rice University, Houston: no public EMT program page found.
+
+Marked "Closed" (closed to the public) on the DSHS December 1, 2026 roster, so skipped: El Paso Fire Department, Abilene Fire Department, Amarillo Fire Department, Austin Fire Department, Fort Worth Fire Department, Brownsville Fire Department, Harlingen Fire Department, McAllen Fire Department, Alton Fire Department, La Salle County Fire Academy, Clear Lake EMS Programs, Coryell Memorial Healthcare System EMS, University Emergency Medical Response, Allegiance Mobile Health, International Alert Academy, Shield Programs, Critical Care Coaching, Southwestern Adventist University, and ISD/high school programs (Austin ISD LBJ Fire Academy, Dallas ISD, Fort Worth ISD, Katy ISD, Harlingen CISD, Lampasas ISD, Lone Oak ISD, Marble Falls ISD, Mesquite ISD, Northside ISD, Richardson Healthcare Career Academy, South Texas ISD Medical Academy, Brazoswood EMT Academy), plus Hidalgo County Sheriff's Office. Pflugerville Fire Department (Travis County ESD 2) is not marked closed on the roster, but its courses on the DSHS course roster are closed to the public and it was previously skipped as in-house.
+
+Not on the current DSHS roster (license not found), so skipped: Lifesaver Education Courses (Amarillo), David Hughes Education Program (Plainview), Medstar Educational Services (Fort Worth).

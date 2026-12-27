@@ -170,8 +170,8 @@ def program_card(p, state):
     if state.get("texas_source"):
         src = (
             '<p class="src">Source: <a href="%s" rel="noopener">program page</a>. '
-            'Listed by Texas DSHS as an EMS Initial Education Program in its August 2022 program map data (license %s). '
-            'Last checked: %s.</p>' % (e(p["source_url"]), e(p.get("dshs_license", "")), e(p.get("last_checked", "")))
+            'Listed by Texas DSHS as an EMS Initial Education Program in its %s (license %s). '
+            'Last checked: %s.</p>' % (e(p["source_url"]), "December 1, 2026 education program roster" if p.get("dshs_list") == "December 2026" else "August 2022 program map data", e(p.get("dshs_license", "")), e(p.get("last_checked", "")))
         )
     else:
         listed = ""
