@@ -11,17 +11,17 @@
       "Paramedic"
     ],
     "schedule": "EMT certificate (Paramedicine Level 1) lasts one semester and is offered every semester. The AEMT certificate lasts one semester and is offered every January. Paramedic programs (16-month certificate or 2-year AAS degree) begin each January.",
-    "cost": "",
+    "cost": "Published tuition: $106/credit hour (McLennan County resident, min. $212), $124/credit hour (out-of-county Texas resident, min. $248), $181/credit hour (out-of-state/international, min. $385), or $55/credit hour (dual credit), plus $10/hr General Services Fee and $6/hr Facilities Fee. Lab and special course fees also apply; confirm total cost with MCC.",
     "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
     "phone": "254-299-6504",
     "website": "https://www.mclennan.edu/ems-paramedicine/",
     "dshs_license": "100423",
     "dshs_rank": "Advanced",
-    "notes": "Paramedic applicants must already hold a current Texas EMT certification.",
+    "notes": "Classes are held at MCC's Emergency Services Education Center (ESEC). Paramedic applicants must hold a current Texas EMT certification and complete or be exempt from TSIA. Students must earn at least a grade of B in all EMSP courses. MCC's 2025 CoAEMSP Annual Report lists a 100% NREMT Paramedic pass rate, 100% positive job placement, and 77.8% retention rate. Advisor: Justin Lawson (jlawson@mclennan.edu).",
     "last_checked": "December 2026",
     "source_url": "https://www.mclennan.edu/ems-paramedicine/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "7601 Steinbeck Bend Dr., Waco, TX 76708"
   },
   {
     "slug": "xtreme-education",
@@ -35,14 +35,14 @@
       "AEMT"
     ],
     "schedule": "Course schedule lists an in-person or online EMT course at West EMS, 411 Meadow Dr, West, running Jan 11, 2027 – Mar 24, 2027 (listed start time 6:00 PM). Hybrid EMR/ECA, EMT and AEMT courses (online lectures plus in-person skills) are listed with up to 6 months to complete.",
-    "cost": "",
+    "cost": "Online/hybrid catalog (online.xtremeeducation.com) lists EMR/ECA Hybrid at $650, EMT Hybrid Course 2027 at $1,165, and Advanced EMT Hybrid Course 2027 at $1,400. In-person West EMS course pricing is not listed on the schedule page; contact program for total cost and what is included.",
     "accreditation": "",
     "phone": "888-84-XTREME",
     "website": "https://www.xtremeeducation.com/courses",
     "address": "411 Meadow Drive, West, TX 76691",
     "dshs_license": "600198",
     "dshs_rank": "Basic",
-    "notes": "",
+    "notes": "Email: training@xtremeeducation.com. Online catalog and registration: online.xtremeeducation.com. Also offers online NREMT refresher and CE recertification courses (separate from initial certification courses).",
     "last_checked": "December 2026",
     "source_url": "https://www.xtremeeducation.com/courses",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"

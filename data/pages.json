@@ -50,6 +50,32 @@
     "state": "texas"
   },
   {
+    "path": "/texas/mclennan-county/",
+    "title": "EMT & Paramedic Programs in McLennan County, TX (Waco & West) | EMTSchoolFinder",
+    "description": "Compare verified EMT, AEMT and paramedic programs in McLennan County, Texas (Waco and West), with formats, published tuition and fees, accreditation, admission steps and sources.",
+    "content": "content/texas-mclennan-county.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/texas/",
+        "Texas EMS Guide"
+      ],
+      [
+        "/texas/programs/",
+        "Texas Programs"
+      ],
+      [
+        "/texas/mclennan-county/",
+        "McLennan County"
+      ]
+    ],
+    "state": "texas",
+    "lastmod": "2026-12-26"
+  },
+  {
     "path": "/about/",
     "title": "About EMTSchoolFinder",
     "description": "EMTSchoolFinder is an independent directory of EMT and paramedic training programs, built by someone who works in fire and EMS training.",

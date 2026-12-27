@@ -6,7 +6,7 @@ The site now covers five states. The list below rotates through Texas, Louisiana
 
 ## Nightly page ideas (rotating across states)
 
-1. [Texas] EMT and paramedic programs in McLennan County (Waco, West)
+1. [DONE 2026-12-26] [Texas] EMT and paramedic programs in McLennan County (Waco, West) — `/texas/mclennan-county/`
 2. [Louisiana] EMT and paramedic programs in New Orleans and Jefferson Parish (Delgado, Nunez, National EMS Academy New Orleans)
 3. [Oklahoma] EMT and paramedic programs in Oklahoma City
 4. [New Mexico] EMT and paramedic programs in Albuquerque
