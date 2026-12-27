@@ -5,7 +5,7 @@
     "description": "Find EMT, AEMT and paramedic training programs in Texas, Louisiana, Oklahoma, New Mexico and Arkansas. Compare programs by location and level, with sources and links to each program.",
     "content": "content/index.html",
     "schema": "website",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "programs": "central"
   },
   {
@@ -23,7 +23,7 @@
         "Texas EMS Guide"
       ]
     ],
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "state": "texas"
   },
   {
@@ -46,7 +46,7 @@
       ]
     ],
     "programs": "all",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "state": "texas"
   },
   {
@@ -73,7 +73,7 @@
       ]
     ],
     "state": "texas",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/about/",
@@ -90,7 +90,7 @@
         "About"
       ]
     ],
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/disclaimer/",
@@ -107,7 +107,7 @@
         "Disclaimer"
       ]
     ],
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/affiliate-disclosure/",
@@ -124,7 +124,41 @@
         "Affiliate Disclosure"
       ]
     ],
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
+  },
+  {
+    "path": "/privacy/",
+    "title": "Privacy Policy | EMTSchoolFinder",
+    "description": "How EMTSchoolFinder.com handles information: a static site with no accounts, forms, cookies, analytics or tracking.",
+    "content": "content/privacy.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/privacy/",
+        "Privacy Policy"
+      ]
+    ],
+    "lastmod": "2026-12-27"
+  },
+  {
+    "path": "/terms/",
+    "title": "Terms of Use | EMTSchoolFinder",
+    "description": "Terms of use for EMTSchoolFinder.com, an independent directory of EMT and paramedic training programs.",
+    "content": "content/terms.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/terms/",
+        "Terms of Use"
+      ]
+    ],
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/louisiana/",
@@ -142,7 +176,7 @@
       ]
     ],
     "state": "louisiana",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/louisiana/programs/",
@@ -165,7 +199,7 @@
     ],
     "programs": "all",
     "state": "louisiana",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/oklahoma/",
@@ -183,7 +217,7 @@
       ]
     ],
     "state": "oklahoma",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/oklahoma/programs/",
@@ -206,7 +240,7 @@
     ],
     "programs": "all",
     "state": "oklahoma",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/new-mexico/",
@@ -224,7 +258,7 @@
       ]
     ],
     "state": "new-mexico",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/new-mexico/programs/",
@@ -247,7 +281,7 @@
     ],
     "programs": "all",
     "state": "new-mexico",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/arkansas/",
@@ -265,7 +299,7 @@
       ]
     ],
     "state": "arkansas",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   },
   {
     "path": "/arkansas/programs/",
@@ -288,6 +322,6 @@
     ],
     "programs": "all",
     "state": "arkansas",
-    "lastmod": "2026-12-26"
+    "lastmod": "2026-12-27"
   }
 ]

@@ -61,6 +61,7 @@ def state_by_slug(slug):
 
 def layout(page, body, jsonld=None, extra_head="", extra_body=""):
     url = SITE + page["path"]
+    canonical = "" if page.get("no_canonical") else '<link rel="canonical" href="%s">\n' % e(url)
     def current(href):
         if href == "/":
             return page["path"] == "/"
@@ -83,13 +84,25 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(page["title"])}</title>
 <meta name="description" content="{e(page["description"])}">
-<link rel="canonical" href="{e(url)}">
-<meta property="og:title" content="{e(page["title"])}">
+{canonical}<meta property="og:title" content="{e(page["title"])}">
 <meta property="og:description" content="{e(page["description"])}">
 <meta property="og:url" content="{e(url)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EMTSchoolFinder: Find EMT &amp; Paramedic Schools in Texas, Louisiana, Oklahoma, New Mexico and Arkansas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(page["title"])}">
+<meta name="twitter:description" content="{e(page["description"])}">
+<meta name="twitter:image" content="{SITE}/assets/og-image.png">
+<meta name="twitter:image:alt" content="EMTSchoolFinder: Find EMT &amp; Paramedic Schools in Texas, Louisiana, Oklahoma, New Mexico and Arkansas">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css">
 {extra_head}{ld}
 </head>
@@ -105,7 +118,7 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <footer class="site"><div class="wrap">
 <p><strong>EMTSchoolFinder.com</strong> is an independent directory of EMT and paramedic training programs in Texas, Louisiana, Oklahoma, New Mexico and Arkansas. It is not affiliated with any state EMS office, the National Registry of EMTs, or any school.</p>
 <p>Program details change. Always confirm costs, schedules, admission requirements and approval status directly with the program before you enroll.</p>
-<p><a href="/about/">About</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
+<p><a href="/about/">About</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
 <p>{state_links}</p>
 </div></footer>
 {extra_body}</body>
@@ -161,6 +174,7 @@ def program_card(p, state):
     if p.get("notes"):
         rows.append(("Notes", p["notes"]))
     dl = "".join("<dt>%s</dt><dd>%s</dd>" % (e(k), v if k == "Program website" else e(v)) for k, v in rows)
+    cta = '<p class="cta"><a class="btn" href="%s" rel="noopener">Visit program website<span class="vh">: %s</span></a></p>' % (e(p["website"]), e(p["name"]))
     counties = p.get("county", "")
     search = " ".join([p["name"], p["city"], counties, p.get("region", ""), " ".join(levels)]).lower()
     if state.get("texas_source"):
@@ -192,6 +206,7 @@ def program_card(p, state):
 <p class="meta">{meta}</p>
 <ul class="tags" aria-label="Levels offered">{tags}</ul>
 <dl class="details">{dl}</dl>
+{cta}
 {src}
 </article>"""
 
@@ -328,10 +343,9 @@ def main():
         written.append(page["path"])
 
     nf = layout(
-        {"path": "/404.html", "title": "Page not found | EMTSchoolFinder", "description": "The page you requested could not be found."},
+        {"path": "/404.html", "title": "Page not found | EMTSchoolFinder", "description": "The page you requested could not be found.", "no_canonical": True},
         '<h1>Page not found</h1><p>Sorry, that page doesn\'t exist. Try the <a href="/">homepage</a> and pick your state.</p>',
     )
-    nf = nf.replace('<link rel="canonical" href="https://emtschoolfinder.com/404.html">', '<meta name="robots" content="noindex">')
     with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8") as f:
         f.write(nf)
 

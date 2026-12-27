@@ -91,5 +91,5 @@ Rules: never invent costs, schedules or details. Only list a program after confi
 - Louisiana Bureau of EMS, EMS Education: https://ldh.la.gov/bureau-of-emergency-medical-services/ems-education
 - Oklahoma State Department of Health, "Oklahoma Licensed EMS Training Programs" (PDF last modified October 2020): https://oklahoma.gov/content/dam/ok/en/health/health2/documents/training-program-listing.pdf
 - New Mexico 7.27.11.9 NMAC, Approved Training Programs: https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-7.27.11.9
-- Arkansas Department of Health, 2026 Arkansas EMS Education Programs: https://healthy.arkansas.gov/wp-content/uploads/2026-AR-EMS-Education-Programs-51226.pdf
+- Arkansas Department of Health, 2026 Arkansas EMS Education Programs: https://healthy.arkansas.gov/wp-content/uploads/EMS-Education-Programs-9.23.26.pdf
 - Individual program websites (linked on each listing).
