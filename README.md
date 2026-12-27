@@ -54,6 +54,7 @@ Publish: commit and push to `main`. GitHub Pages redeploys automatically within 
    - `{{COUNT:<state-slug>}}`: number of programs in a given state, for example `{{COUNT:oklahoma}}`.
    - `{{TOTAL_COUNT}}`: programs across all states.
    - `{{STATE_PICKER}}`: the homepage state picker cards.
+   - `{{GEAR_SECTION}}`: the "Gear for EMT students" section from `gear_section()` in `build.py`, with the Medical Gear Outfitters affiliate link and its disclosure. Nightly pages may include this gear snippet where relevant, once per page and near the end of the guide. Do not add it to program listings or individual program cards.
    - To show program cards, add `"programs": "central"` to list Central Texas programs, or `"programs": "all"` to show the full filterable listing for the page's state. For a county, parish, city or level page, add the matching cards by hand or extend `build.py` with a filter so the cards stay in sync with the state's program file.
 4. Link the new page from a related page (for example that state's programs page or guide) so visitors and search engines can find it.
 5. Run `python3 build.py`, check the page locally, then commit and push.

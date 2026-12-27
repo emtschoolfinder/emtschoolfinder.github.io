@@ -4,6 +4,10 @@ Each page should add something useful that the main listing doesn't: local conte
 
 The site now covers five states. The list below rotates through Texas, Louisiana, Oklahoma, New Mexico and Arkansas, one page per state in turn, so publishing moves forward in every state. The state for each idea is shown in brackets. Put new pages under that state's URL, for example `/louisiana/lafayette/`, and set `"state"` in `data/pages.json` (see README.md).
 
+## Gear section
+
+Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECTION}}` to the page's content file. This inserts the "Gear for EMT students" section from `build.py`, with the Medical Gear Outfitters affiliate link and its disclosure. Use it at most once per page, near the end of the guide, and do not add it to program listings or individual program cards.
+
 ## Nightly page ideas (rotating across states)
 
 1. [DONE 2026-12-26] [Texas] EMT and paramedic programs in McLennan County (Waco, West) — `/texas/mclennan-county/`

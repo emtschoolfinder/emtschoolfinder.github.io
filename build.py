@@ -300,7 +300,21 @@ def out_path(path):
     return os.path.join(ROOT, rel, "index.html") if rel else os.path.join(ROOT, "index.html")
 
 
+MGO_AFFILIATE_URL = "https://medicalgearoutfitters.com?aff=512"
+
+
+def gear_section():
+    """Optional gear section for guides. Include with {{GEAR_SECTION}} in a content file."""
+    return """<section class="gear" aria-labelledby="gear-for-emt-students">
+<h2 id="gear-for-emt-students">Gear for EMT students</h2>
+<p>EMT students often need a stethoscope, trauma shears, a penlight and a blood pressure cuff. Check your program's supply list before buying anything.</p>
+<p>Medical Gear Outfitters is a small, paramedic-owned, family-operated business that sells first aid and trauma kits, trauma shears and EMS bags. <a href="%s" rel="sponsored noopener">Visit Medical Gear Outfitters</a>.</p>
+<p class="affiliate-note">This is an affiliate link: we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+</section>""" % e(MGO_AFFILIATE_URL)
+
 def fill_counts(body):
+    if "{{GEAR_SECTION}}" in body:
+        body = body.replace("{{GEAR_SECTION}}", gear_section())
     total = sum(len(v) for v in PROGRAMS.values())
     body = body.replace("{{TOTAL_COUNT}}", str(total))
     body = body.replace("{{STATE_PICKER}}", state_picker())
