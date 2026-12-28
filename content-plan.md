@@ -11,7 +11,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 ## Nightly page ideas (rotating across states)
 
 1. [DONE 2026-12-26] [Texas] EMT and paramedic programs in McLennan County (Waco, West) — `/texas/mclennan-county/`
-2. [Louisiana] EMT and paramedic programs in New Orleans and Jefferson Parish (Delgado, Nunez, National EMS Academy New Orleans)
+2. [DONE 2026-12-27] [Louisiana] EMT and paramedic programs in New Orleans and Jefferson Parish (Delgado, Nunez, National EMS Academy New Orleans) — `/louisiana/new-orleans/`
 3. [Oklahoma] EMT and paramedic programs in Oklahoma City
 4. [New Mexico] EMT and paramedic programs in Albuquerque
 5. [Arkansas] EMT and paramedic programs in Little Rock and North Little Rock

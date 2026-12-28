@@ -7,17 +7,18 @@
     "region": "Greater New Orleans",
     "levels": [
       "EMT",
+      "AEMT",
       "Paramedic"
     ],
-    "schedule": "The EMT-Basic course (EMTE 112) is one semester.",
-    "cost": "",
+    "schedule": "The EMT-Basic course (EMTE 112) is one semester. The 2026–2027 catalog describes the paramedic certificate as 16 consecutive months, full time, with one class per year.",
+    "cost": "Tuition $138.96 per credit hour. The 8-credit EMT course is listed at $1,607.68 with standard fees, plus semester flat fees and course-specific fees.",
     "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
     "phone": "504-671-6201",
     "website": "https://www.dcc.edu/academics/allied-health/programs/emt-paramedic/default.aspx",
     "source_url": "https://www.dcc.edu/academics/allied-health/programs/emt-paramedic/default.aspx",
-    "notes": "Students who want to apply for the advanced EMT programs must be licensed EMTs.",
+    "notes": "The 2026–2027 catalog lists EMT-Basic and Advanced EMT certificates and an EMT-Paramedic certificate. Students who want to apply for the advanced EMT programs must be licensed EMTs. Delgado's pages list different paramedic application deadlines; confirm the current deadline with the Allied Health Admission Office.",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "December 27, 2026",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
   },
   {
@@ -28,17 +29,39 @@
     "region": "Greater New Orleans",
     "levels": [
       "EMT",
+      "AEMT",
       "Paramedic"
     ],
-    "schedule": "",
-    "cost": "",
+    "schedule": "Limited admissions; consult EMS faculty before enrolling. The 2026–2027 catalog lists 9 credits for the EMT certificate, 9 for the Advanced EMT certificate and 37 for the paramedic certificate. Class times: Contact program.",
+    "cost": "Tuition $138.96 per credit hour (Fall 2026–Spring 2027). Nine credit hours total $1,608.64 with general fees, plus a $41.06 per credit hour bookstore access fee and course-specific fees.",
     "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
     "phone": "504-278-6467",
     "website": "https://www.nunez.edu/academics/paramedic-program-accreditation-information",
     "source_url": "https://www.nunez.edu/academics/paramedic-program-accreditation-information",
-    "notes": "Offers a Career and Technical Certificate to become an EMT, a Certificate of Technical Studies in EMT-Paramedic, and an AAS in Emergency Medical Services Paramedic.",
+    "notes": "Offers Career and Technical Certificates in EMT-Basic and EMT-Advanced, a Certificate of Technical Studies in EMT-Paramedic, and an AAS in Emergency Medical Services Paramedic.",
     "address": "3710 Paris Road, Chalmette, LA 70043",
-    "last_checked": "December 2026",
+    "last_checked": "December 27, 2026",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "new-orleans-ems-recruit-academy",
+    "name": "New Orleans EMS – Recruit Academy",
+    "city": "New Orleans",
+    "county": "Orleans",
+    "region": "Greater New Orleans",
+    "levels": [
+      "EMR",
+      "EMT"
+    ],
+    "schedule": "Six-month recruit academy, obtaining EMR and then EMT certification before field training. Recruit Academy 3 is projected to begin July 5, 2027; applications are due April 30, 2027.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "504-658-2929",
+    "website": "https://joinnoems.org/recruit-hiring",
+    "source_url": "https://joinnoems.org/recruit-hiring",
+    "notes": "Employment pathway only: candidates apply to be hired by New Orleans EMS through Civil Service and complete a selection process. Not an open-enrollment class. The agency also provides in-house Advanced EMT training to its employees.",
+    "address": "2929 Earhart Blvd, New Orleans, LA 70125",
+    "last_checked": "December 27, 2026",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
   },
   {
@@ -91,15 +114,15 @@
       "EMT",
       "Paramedic"
     ],
-    "schedule": "EMT: 12-week hybrid course, with lecture online and hands-on skills sessions twice a week at a Louisiana campus. Paramedic: classes run one day a week for 12 months, alternating Tuesdays and Thursdays, 8 a.m. to 5 p.m., with hybrid and distance options.",
-    "cost": "",
-    "accreditation": "",
-    "phone": "",
+    "schedule": "EMT: 12-week hybrid course, with lecture online and two 4-hour hands-on skills sessions weekly at a Louisiana campus. Paramedic: classes run one day a week for 12 months, alternating Tuesdays and Thursdays, 8 a.m. to 5 p.m., with hybrid and distance options.",
+    "cost": "Louisiana EMT and paramedic tuition typically costs $1,900; may vary by program, location, discounts or agreements.",
+    "accreditation": "The academy states that it is nationally accredited by CAAHEP.",
+    "phone": "1-866-459-3500",
     "website": "https://nationalemsacademy.com/our-company/locations/louisiana/",
     "source_url": "https://nationalemsacademy.com/programs/louisiana/emt-program/",
-    "notes": "Louisiana campuses: Lafayette (main), Alexandria, Baton Rouge, Covington, Thibodaux, Lake Charles, New Orleans (Elmwood) and Monroe. Paramedic applicants must be nationally registered EMTs and complete anatomy and physiology first. The academy trains in partnership with South Louisiana Community College.",
+    "notes": "Louisiana campuses: Lafayette (main), Alexandria, Baton Rouge, Covington, Thibodaux, Lake Charles, New Orleans (Elmwood) and Monroe. Paramedic applicants must be nationally registered EMTs and complete anatomy and physiology first. The academy trains in partnership with South Louisiana Community College. The New Orleans campus is at 5749 Susitna Drive, Suite B, Elmwood, LA 70123.",
     "address": "2916 N. University Ave., Building B, Lafayette, LA 70507",
-    "last_checked": "December 2026",
+    "last_checked": "December 27, 2026",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
   },
   {
