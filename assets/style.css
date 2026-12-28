@@ -50,3 +50,31 @@ footer.site p{margin:.35rem 0}
 @media (max-width:600px){h1{font-size:1.6rem}dl.details{grid-template-columns:1fr}dl.details dd{margin-bottom:.35rem}body{font-size:16px}}
 .cta{margin:.7rem 0 .2rem}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Hamburger quick-links menu */
+header.site .wrap{position:relative}
+.menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;padding:0;margin-left:auto;background:transparent;border:2px solid rgba(255,255,255,.75);border-radius:8px;color:#fff;cursor:pointer;flex:none}
+.menu-toggle:hover,.menu-toggle[aria-expanded=true]{background:var(--navy2);border-color:#fff}
+.menu-toggle:focus-visible,nav.quick a:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+.menu-bars,.menu-bars::before,.menu-bars::after{display:block;width:22px;height:3px;border-radius:2px;background:#fff}
+.menu-bars{position:relative}
+.menu-bars::before,.menu-bars::after{content:"";position:absolute;left:0}
+.menu-bars::before{top:-7px}
+.menu-bars::after{top:7px}
+.menu-toggle[aria-expanded=true] .menu-bars{background:transparent}
+.menu-toggle[aria-expanded=true] .menu-bars::before{top:0;transform:rotate(45deg)}
+.menu-toggle[aria-expanded=true] .menu-bars::after{top:0;transform:rotate(-45deg)}
+nav.quick{position:absolute;top:100%;right:1rem;z-index:50;width:min(320px,calc(100vw - 2rem));max-height:calc(100vh - 80px);overflow-y:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:0 0 10px 10px;box-shadow:0 10px 24px rgba(15,47,74,.25);padding:.4rem .5rem .6rem}
+nav.quick ul{list-style:none;margin:0;padding:0}
+nav.quick a{display:block;padding:.6rem .75rem;color:var(--navy);text-decoration:none;font-weight:600;border-radius:6px;min-height:44px}
+nav.quick a:hover{background:var(--tag);color:var(--red)}
+nav.quick a[aria-current=page]{background:var(--tag);text-decoration:underline}
+nav.quick>ul>li+li{border-top:1px solid var(--line)}
+nav.quick .menu-state-name{display:block;padding:.55rem .75rem .1rem;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+nav.quick .menu-state ul{display:grid;grid-template-columns:1fr 1fr;gap:.25rem;padding-bottom:.35rem}
+nav.quick .menu-state ul a{font-weight:500;background:var(--bg);border:1px solid var(--line)}
+@media (max-width:860px){
+html.js nav.main{display:none}
+html.js header.site .wrap{flex-wrap:nowrap}
+}
+

@@ -34,6 +34,8 @@
 <header class="site"><div class="wrap">
 <a class="brand" href="/"><span class="mark" aria-hidden="true">+</span>EMTSchoolFinder</a>
 <nav class="main" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/texas/">Texas</a></li><li><a href="/louisiana/" aria-current="page">Louisiana</a></li><li><a href="/oklahoma/">Oklahoma</a></li><li><a href="/new-mexico/">New Mexico</a></li><li><a href="/arkansas/">Arkansas</a></li><li><a href="/about/">About</a></li></ul></nav>
+<button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="quick-menu" hidden><span class="menu-bars" aria-hidden="true"></span></button>
+<nav class="quick" id="quick-menu" aria-label="Quick links" hidden><ul><li><a href="/">Home</a></li><li class="menu-state"><span class="menu-state-name">Texas</span><ul><li><a href="/texas/" aria-label="Texas guide">Guide</a></li><li><a href="/texas/programs/" aria-label="Texas programs">Programs</a></li></ul></li><li class="menu-state"><span class="menu-state-name">Louisiana</span><ul><li><a href="/louisiana/" aria-label="Louisiana guide">Guide</a></li><li><a href="/louisiana/programs/" aria-label="Louisiana programs" aria-current="page">Programs</a></li></ul></li><li class="menu-state"><span class="menu-state-name">Oklahoma</span><ul><li><a href="/oklahoma/" aria-label="Oklahoma guide">Guide</a></li><li><a href="/oklahoma/programs/" aria-label="Oklahoma programs">Programs</a></li></ul></li><li class="menu-state"><span class="menu-state-name">New Mexico</span><ul><li><a href="/new-mexico/" aria-label="New Mexico guide">Guide</a></li><li><a href="/new-mexico/programs/" aria-label="New Mexico programs">Programs</a></li></ul></li><li class="menu-state"><span class="menu-state-name">Arkansas</span><ul><li><a href="/arkansas/" aria-label="Arkansas guide">Guide</a></li><li><a href="/arkansas/programs/" aria-label="Arkansas programs">Programs</a></li></ul></li><li><a href="/about/">About</a></li></ul></nav>
 </div></header>
 <main id="main"><div class="wrap">
 <p class="crumbs"><a href="/">Home</a> › <a href="/louisiana/">Louisiana EMS Guide</a> › <a href="/louisiana/programs/">Louisiana Programs</a></p><h1>Louisiana EMT and paramedic training programs</h1>
@@ -167,5 +169,20 @@ function apply(){
 [q,lv,rg].forEach(function(el){if(el){el.addEventListener('input',apply);el.addEventListener('change',apply);}});
 apply();
 })();
-</script></body>
+</script><script>
+(function(){
+var b=document.querySelector('.menu-toggle'),m=document.getElementById('quick-menu');
+if(!b||!m)return;
+var h=b.closest('header');
+document.documentElement.classList.add('js');
+b.hidden=false;
+function setOpen(o){b.setAttribute('aria-expanded',o?'true':'false');m.hidden=!o;h.classList.toggle('menu-open',o);}
+function isOpen(){return b.getAttribute('aria-expanded')==='true';}
+b.addEventListener('click',function(){setOpen(!isOpen());});
+m.addEventListener('click',function(ev){if(ev.target.closest('a'))setOpen(false);});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&isOpen()){setOpen(false);b.focus();}});
+document.addEventListener('click',function(ev){if(isOpen()&&!h.contains(ev.target))setOpen(false);});
+})();
+</script>
+</body>
 </html>

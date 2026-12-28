@@ -18,15 +18,52 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://emtschoolfinder.com"
 SITE_NAME = "EMTSchoolFinder"
 
-NAV = [
-    ("/", "Home"),
-    ("/texas/", "Texas"),
-    ("/louisiana/", "Louisiana"),
-    ("/oklahoma/", "Oklahoma"),
-    ("/new-mexico/", "New Mexico"),
-    ("/arkansas/", "Arkansas"),
-    ("/about/", "About"),
-]
+def nav_items():
+    """Top nav links: Home, every state in data/states.json, About. New states appear automatically."""
+    return [("/", "Home")] + [("/%s/" % st["slug"], st["name"]) for st in STATES] + [("/about/", "About")]
+
+
+def menu_html(page):
+    """Hamburger quick-links panel: Home, each state's guide + programs, About. Built from data/states.json."""
+    path = page["path"]
+
+    def link(href, label, current, name=None):
+        aria = ' aria-label="%s"' % e(name) if name else ""
+        return '<a href="%s"%s%s>%s</a>' % (href, aria, ' aria-current="page"' if current else "", e(label))
+
+    items = ['<li>%s</li>' % link("/", "Home", path == "/")]
+    for st in STATES:
+        slug, name = st["slug"], st["name"]
+        guide, progs = "/%s/" % slug, "/%s/programs/" % slug
+        items.append(
+            '<li class="menu-state"><span class="menu-state-name">%s</span><ul>'
+            '<li>%s</li><li>%s</li></ul></li>'
+            % (e(name), link(guide, "Guide", path == guide, "%s guide" % name), link(progs, "Programs", path == progs, "%s programs" % name))
+        )
+    items.append('<li>%s</li>' % link("/about/", "About", path == "/about/"))
+    return (
+        '<button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="quick-menu" hidden>'
+        '<span class="menu-bars" aria-hidden="true"></span></button>\n'
+        '<nav class="quick" id="quick-menu" aria-label="Quick links" hidden><ul>%s</ul></nav>' % "".join(items)
+    )
+
+
+MENU_JS = """<script>
+(function(){
+var b=document.querySelector('.menu-toggle'),m=document.getElementById('quick-menu');
+if(!b||!m)return;
+var h=b.closest('header');
+document.documentElement.classList.add('js');
+b.hidden=false;
+function setOpen(o){b.setAttribute('aria-expanded',o?'true':'false');m.hidden=!o;h.classList.toggle('menu-open',o);}
+function isOpen(){return b.getAttribute('aria-expanded')==='true';}
+b.addEventListener('click',function(){setOpen(!isOpen());});
+m.addEventListener('click',function(ev){if(ev.target.closest('a'))setOpen(false);});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&isOpen()){setOpen(false);b.focus();}});
+document.addEventListener('click',function(ev){if(isOpen()&&!h.contains(ev.target))setOpen(false);});
+})();
+</script>
+"""
 
 
 def e(s):
@@ -68,8 +105,9 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
         return page["path"].startswith(href)
     nav = "".join(
         '<li><a href="%s"%s>%s</a></li>' % (href, ' aria-current="page"' if current(href) else "", e(label))
-        for href, label in NAV
+        for href, label in nav_items()
     )
+    menu = menu_html(page)
     ld = ""
     if jsonld:
         ld = '<script type="application/ld+json">%s</script>' % json.dumps(jsonld, ensure_ascii=False)
@@ -112,6 +150,7 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <header class="site"><div class="wrap">
 <a class="brand" href="/"><span class="mark" aria-hidden="true">+</span>EMTSchoolFinder</a>
 <nav class="main" aria-label="Main"><ul>{nav}</ul></nav>
+{menu}
 </div></header>
 <main id="main"><div class="wrap">
 {body}
@@ -122,7 +161,7 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <p><a href="/about/">About</a> · <a href="mailto:info@emtschoolfinder.com">Contact</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a></p>
 <p>{state_links}</p>
 </div></footer>
-{extra_body}</body>
+{extra_body}{MENU_JS}</body>
 </html>
 """
 
