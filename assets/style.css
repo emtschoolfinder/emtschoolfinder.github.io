@@ -9,7 +9,7 @@ a:hover{color:var(--red)}
 header.site{background:var(--navy);color:#fff}
 header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.5rem;padding:.8rem 1rem}
 .brand{display:flex;align-items:center;gap:.55rem;color:#fff;text-decoration:none;font-weight:700;font-size:1.2rem}
-.brand .mark{display:inline-flex;width:30px;height:30px;border-radius:6px;background:#fff;color:var(--red);align-items:center;justify-content:center;font-weight:900;font-size:1.3rem;line-height:1}
+.brand .mark{display:block;width:32px;height:32px;border-radius:7px;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
 nav.main ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
 nav.main a{color:#fff;text-decoration:none;font-size:.98rem}
 nav.main a:hover,nav.main a[aria-current=page]{text-decoration:underline}

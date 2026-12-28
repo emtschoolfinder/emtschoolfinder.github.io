@@ -138,17 +138,19 @@ def layout(page, body, jsonld=None, extra_head="", extra_body=""):
 <meta name="twitter:description" content="{e(page["description"])}">
 <meta name="twitter:image" content="{SITE}/assets/og-image.png">
 <meta name="twitter:image:alt" content="EMTSchoolFinder: Find EMT &amp; Paramedic Schools in Texas, Louisiana, Oklahoma, New Mexico and Arkansas">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0f2f4a">
 <link rel="stylesheet" href="/assets/style.css">
 {extra_head}{ld}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="/"><span class="mark" aria-hidden="true">+</span>EMTSchoolFinder</a>
+<a class="brand" href="/"><img class="mark" src="/favicon.svg" alt="" width="32" height="32">EMTSchoolFinder</a>
 <nav class="main" aria-label="Main"><ul>{nav}</ul></nav>
 {menu}
 </div></header>
