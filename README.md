@@ -94,3 +94,17 @@ Rules: never invent costs, schedules or details. Only list a program after confi
 - New Mexico 7.27.11.9 NMAC, Approved Training Programs: https://www.law.cornell.edu/regulations/new-mexico/N-M-Admin-Code-SS-7.27.11.9
 - Arkansas Department of Health, 2026 Arkansas EMS Education Programs: https://healthy.arkansas.gov/wp-content/uploads/EMS-Education-Programs-9.23.26.pdf
 - Individual program websites (linked on each listing).
+
+## Template snippets & interactive maps
+
+- `{{GEAR_CALLOUT}}` renders the prominent Medical Gear Outfitters affiliate callout (with disclosure and `rel="sponsored noopener"`). Include it near the top of every new local page after the lead paragraph. (`{{GEAR_CALLOUT_COMPACT}}` is the compact homepage variant; `{{GEAR_SECTION}}` is the longer lower section on state guides.)
+- `{{HERO_PHOTO:<slug>}}` / `{{HERO_PHOTO_EAGER:<slug>}}` renders a self-hosted responsive WebP photo from `assets/img/`.
+- `{{STATE_MAP}}` renders the self-hosted inline SVG program map for the page's `state`, using state outlines in `data/state_maps.json` and each program's `lat` / `lng` fields.
+
+### Adding coordinates for new programs
+
+Each entry in `data/texas_programs.json` or `data/programs/<state>.json` can include numeric `"lat"` and `"lng"` fields (WGS84 decimal degrees for the program's city or campus, e.g. `"lat": 31.5493, "lng": -97.1467`).
+
+- Programs sharing the same `lat`/`lng` are grouped automatically into a single numbered dot on the state map.
+- Programs without `lat`/`lng` (such as mobile or multi-location rural programs) are simply left off the map while still appearing in the searchable program directory.
+- Run `python3 build.py` after editing any program JSON to regenerate the state maps and pages.

@@ -21,7 +21,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.mclennan.edu/ems-paramedicine/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": "7601 Steinbeck Bend Dr., Waco, TX 76708"
+    "address": "7601 Steinbeck Bend Dr., Waco, TX 76708",
+    "lat": 31.558,
+    "lng": -97.1898
   },
   {
     "slug": "xtreme-education",
@@ -45,7 +47,9 @@
     "notes": "Email: training@xtremeeducation.com. Online catalog and registration: online.xtremeeducation.com. Also offers online NREMT refresher and CE recertification courses (separate from initial certification courses).",
     "last_checked": "December 2026",
     "source_url": "https://www.xtremeeducation.com/courses",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 31.8031,
+    "lng": -97.0946
   },
   {
     "slug": "temple-college",
@@ -69,7 +73,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.templecollege.edu/programs/health-professions/emergency-medical-services/index.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 31.1034,
+    "lng": -97.3911
   },
   {
     "slug": "central-texas-college",
@@ -93,7 +99,9 @@
     "last_checked": "December 2026",
     "source_url": "https://catalog.ctcd.edu/emsp-paramedicine-n",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 31.0777,
+    "lng": -97.732
   },
   {
     "slug": "hill-college",
@@ -117,7 +125,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.hillcollege.edu/Courses%20and%20Programs/HealthPublicSvc/EMS.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.355,
+    "lng": -97.4116
   },
   {
     "slug": "austin-community-college",
@@ -140,7 +150,9 @@
     "last_checked": "December 2026",
     "source_url": "https://programs.austincc.edu/school-of-health-sciences/emergency-medical-services-ems-professions/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 30.2986,
+    "lng": -97.7541
   },
   {
     "slug": "navarro-college",
@@ -163,7 +175,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.navarrocollege.edu/attachments/emt-paramedic/emt-program-schedule-2026.pdf",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.4025,
+    "lng": -96.8445
   },
   {
     "slug": "dallas-college",
@@ -186,7 +200,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.dallascollege.edu/campaigns/academic-programs/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.7933,
+    "lng": -96.7665
   },
   {
     "slug": "tarrant-county-college",
@@ -209,7 +225,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.tccd.edu/academics/courses-and-programs/programs-a-z/credit/emergency-medical-services-paramedic/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.8366,
+    "lng": -97.1806
   },
   {
     "slug": "collin-college",
@@ -232,7 +250,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.collin.edu/department/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 33.2011,
+    "lng": -96.6642
   },
   {
     "slug": "weatherford-college",
@@ -255,7 +275,9 @@
     "last_checked": "December 2026",
     "source_url": "https://wc.edu/programs/all-programs/emt/index.php",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.7532,
+    "lng": -97.7719
   },
   {
     "slug": "houston-city-college",
@@ -279,7 +301,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.hccs.edu/news/2026/august/houston-city-college-ems-program-prepares-students-for-high-demand-emergency-response-careers/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.7857,
+    "lng": -95.3888
   },
   {
     "slug": "lone-star-college",
@@ -302,7 +326,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.lonestar.edu/programs-of-study/ems-aas.htm",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.7857,
+    "lng": -95.3888
   },
   {
     "slug": "san-jacinto-college",
@@ -325,7 +351,9 @@
     "last_checked": "December 2026",
     "source_url": "https://publications.sanjac.edu/areas-study/health-sciences/emergency-medical-services-aas/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.7857,
+    "lng": -95.3888
   },
   {
     "slug": "alvin-college",
@@ -349,7 +377,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.alvincollege.edu/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.4248,
+    "lng": -95.2244
   },
   {
     "slug": "brazosport-college",
@@ -373,7 +403,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.brazosport.edu/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.0509,
+    "lng": -95.4512
   },
   {
     "slug": "college-of-the-mainland",
@@ -397,7 +429,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.com.edu/academics/areas-of-study/public-safety/emergency-medical-services/index.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.4337,
+    "lng": -94.8927
   },
   {
     "slug": "galveston-college",
@@ -421,7 +455,9 @@
     "last_checked": "December 2026",
     "source_url": "https://gc.edu/academic-career-programs/allied-health-health-sciences/ems.php",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.1863,
+    "lng": -94.9658
   },
   {
     "slug": "wharton-county-junior-college",
@@ -445,7 +481,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.wcjc.edu/programs/areas-of-interest/health_personal_care/emergency-medical-services/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.3176,
+    "lng": -96.1023
   },
   {
     "slug": "blinn-college",
@@ -468,7 +506,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.blinn.edu/emergency-medical-services/index.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 30.666,
+    "lng": -96.381
   },
   {
     "slug": "teex",
@@ -490,7 +530,9 @@
     "last_checked": "December 2026",
     "source_url": "https://teex.org/class/par100/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 30.5852,
+    "lng": -96.2964
   },
   {
     "slug": "san-antonio-college",
@@ -513,7 +555,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.alamo.edu/sac/academics/program-index/law-enforcement-academy/emergency-medical-technician--paramedic/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 29.4628,
+    "lng": -98.5246
   },
   {
     "slug": "el-paso-community-college",
@@ -537,7 +581,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.epcc.edu/Academics/Health/ems",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 31.8478,
+    "lng": -106.4311
   },
   {
     "slug": "south-texas-college",
@@ -561,7 +607,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.southtexascollege.edu/academics/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 26.225,
+    "lng": -98.2461
   },
   {
     "slug": "texas-southmost-college",
@@ -585,7 +633,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.tsc.edu/academics-and-career-programs/health-professions/emergency-medical-science/emergency-medical-science-associate-of-applied-science/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 25.9957,
+    "lng": -97.4508
   },
   {
     "slug": "del-mar-college",
@@ -610,7 +660,9 @@
     "last_checked": "December 2026",
     "source_url": "https://delmar.edu/degrees/emergency-medical-technician/index.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 27.7543,
+    "lng": -97.1734
   },
   {
     "slug": "laredo-college",
@@ -635,7 +687,9 @@
     "last_checked": "December 2026",
     "source_url": "https://catalog.laredo.edu/degree-programs-certificates/health-sciences/emergency-medical-services/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 27.5604,
+    "lng": -99.4892
   },
   {
     "slug": "midland-college",
@@ -658,7 +712,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.midland.edu/academics/degrees/public-service/ems.php",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.0246,
+    "lng": -102.1135
   },
   {
     "slug": "odessa-college",
@@ -678,7 +734,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.odessa.edu/programs/ce/healthcareers/ems.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 31.8805,
+    "lng": -102.3453
   },
   {
     "slug": "amarillo-college",
@@ -702,7 +760,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.actx.edu/emsp/about-our-program",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 35.1981,
+    "lng": -101.8331
   },
   {
     "slug": "south-plains-college",
@@ -726,7 +786,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.southplainscollege.edu/exploreprograms/healthoccupations/alliedhealth/posems.php",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 33.5619,
+    "lng": -101.8889
   },
   {
     "slug": "howard-college",
@@ -749,7 +811,9 @@
     "last_checked": "December 2026",
     "source_url": "https://howardcollege.edu/academics/health-professions-programs/health-professions-big-spring/emt.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 31.4411,
+    "lng": -100.4505
   },
   {
     "slug": "north-central-texas-college",
@@ -772,7 +836,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.nctc.edu/programs/health-science/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 33.1447,
+    "lng": -97.0708
   },
   {
     "slug": "grayson-college",
@@ -795,7 +861,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.grayson.edu/pathways/EMS/about.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 33.7669,
+    "lng": -96.5807
   },
   {
     "slug": "paris-junior-college",
@@ -819,7 +887,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.parisjc.edu/pathways/health-careers/ems.php",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 33.6689,
+    "lng": -95.5466
   },
   {
     "slug": "tyler-junior-college",
@@ -843,7 +913,9 @@
     "last_checked": "December 2026",
     "source_url": "https://tjc.edu/programs/emergency-medical-service-professions/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.3173,
+    "lng": -95.3059
   },
   {
     "slug": "angelina-college",
@@ -867,7 +939,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.angelina.edu/ems/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 31.3229,
+    "lng": -94.729
   },
   {
     "slug": "kilgore-college",
@@ -890,7 +964,9 @@
     "last_checked": "December 2026",
     "source_url": "https://www.kilgore.edu/emergency-medical-services-professions/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": ""
+    "address": "",
+    "lat": 32.5193,
+    "lng": -94.7646
   },
   {
     "slug": "emts-academy",
@@ -914,7 +990,9 @@
     "notes": "Office is in the Avery building at Texas State University Round Rock; the Texas State Round Rock Campus directory lists EMTS program staff. EMTS lists Texas State University as a partner and says paramedic training can lead to a bachelor's degree conferred by Texas State University.",
     "last_checked": "December 2026",
     "source_url": "https://emtsacademy.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.5268,
+    "lng": -97.6601
   },
   {
     "slug": "national-ems-academy-austin",
@@ -936,7 +1014,9 @@
     "notes": "Operated by Acadian Companies. National EMS Academy also lists Texas ECA and paramedic programs; confirm with the Austin campus which levels it currently offers.",
     "last_checked": "December 2026",
     "source_url": "https://nationalemsacademy.com/programs/texas/emt-program/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.2986,
+    "lng": -97.7541
   },
   {
     "slug": "lifestart-training",
@@ -957,7 +1037,9 @@
     "notes": "Also offers corporate Emergency Medical Responder (EMR) courses.",
     "last_checked": "December 2026",
     "source_url": "https://lifestart.us/lifestart",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.2986,
+    "lng": -97.7541
   },
   {
     "slug": "oak-hill-fire-ems-academy",
@@ -979,7 +1061,9 @@
     "notes": "The academy page cites Texas DSHS course number 624054 for Class #30.",
     "last_checked": "December 2026",
     "source_url": "https://www.oakhillfire.org/?page_id=325",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.2986,
+    "lng": -97.7541
   },
   {
     "slug": "lamar-institute-of-technology",
@@ -1002,7 +1086,9 @@
     "notes": "LIT's Public Service and Safety department lists an EMT certificate, a paramedic certificate and an EMT paramedic AAS. Paramedic students must already be certified as an EMT or AEMT. LIT describes its EMS program as offering both academic and workforce (continuing education) training.",
     "last_checked": "December 2026",
     "source_url": "https://www.lit.edu/programs/public-service-and-safety/emergency-medical-services/certificate",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.0849,
+    "lng": -94.1453
   },
   {
     "slug": "northeast-texas-community-college",
@@ -1025,7 +1111,9 @@
     "notes": "NTCC lists an EMT-Basic certificate, a paramedic certificate and an EMS AAS, and says an Emergency Medical Responder course is coming soon. The page says new classes start often.",
     "last_checked": "December 2026",
     "source_url": "https://ntcc.edu/ems",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 33.1579,
+    "lng": -94.9732
   },
   {
     "slug": "panola-college",
@@ -1048,7 +1136,9 @@
     "notes": "Offers an EMT-Basic certificate, a paramedic certificate and a paramedic AAS. All EMS students must make an advising appointment with the EMS department chair.",
     "last_checked": "December 2026",
     "source_url": "https://www.panola.edu/ems",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.152,
+    "lng": -94.3371
   },
   {
     "slug": "southwest-texas-college",
@@ -1071,7 +1161,9 @@
     "notes": "Southwest Texas College (formerly Southwest Texas Junior College) lists an EMT-Basic Level 1 certificate (one semester), a paramedic Level 1 certificate (one year, three semesters) and a paramedic AAS. Program staff are listed in Eagle Pass and Uvalde. Paramedic students must keep a current EMT certification.",
     "last_checked": "December 2026",
     "source_url": "https://www.swtxc.edu/academics/programs-and-degrees/technical-programs/emergency-medical-services.html",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 28.7128,
+    "lng": -100.4848
   },
   {
     "slug": "texarkana-college",
@@ -1094,7 +1186,9 @@
     "notes": "Offers an 8-week hybrid EMT program and a 12-month hybrid paramedic certificate, plus an AAS in Emergency Medical Technology. Graduates can apply to be licensed in Texas or Arkansas. Paramedic students must already hold an EMT license.",
     "last_checked": "December 2026",
     "source_url": "https://www.texarkanacollege.edu/programs/emergency-medical-technology-emt-paramedic/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 33.4511,
+    "lng": -94.0901
   },
   {
     "slug": "tstc-harlingen",
@@ -1118,7 +1212,9 @@
     "notes": "TSTC lists its Emergency Medical Services program at the Harlingen, Abilene and Brownwood campuses, with EMT, Advanced EMT and paramedic options and associate degree or certificate awards.",
     "last_checked": "December 2026",
     "source_url": "https://www.tstc.edu/programs/EmergencyMedicalServices/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 26.1912,
+    "lng": -97.6974
   },
   {
     "slug": "tstc-west-texas",
@@ -1142,7 +1238,9 @@
     "notes": "TSTC lists its Emergency Medical Services program at the Abilene and Brownwood campuses, with EMT, Advanced EMT and paramedic options and associate degree or certificate awards. TSTC also offers the program in Harlingen.",
     "last_checked": "December 2026",
     "source_url": "https://www.tstc.edu/programs/EmergencyMedicalServices/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.4545,
+    "lng": -99.7381
   },
   {
     "slug": "victoria-college",
@@ -1167,7 +1265,9 @@
     "notes": "Degree and certificate options listed: EMS AAS, paramedic certificate and Advanced EMT certificate. The Workforce & Continuing Education department offers courses leading to Emergency Care Attendant and EMT-Basic certification. The course dates posted on the program page are from 2024, so confirm current start dates with the college.",
     "last_checked": "December 2026",
     "source_url": "https://www.victoriacollege.edu/Explore/ProgramsCourses/PublicService/emergency-medical-services",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 28.8285,
+    "lng": -96.986
   },
   {
     "slug": "ut-health-san-antonio",
@@ -1190,7 +1290,9 @@
     "notes": "The paramedic program is described as typically offered to the general public, fire departments, EMS agencies and the military, and requires EMT-Basic certification. The department also offers an EMT-Basic certification program: https://uthscsa.edu/health-professions/programs/emt-certification",
     "last_checked": "December 2026",
     "source_url": "https://uthscsa.edu/health-professions/programs/paramedic-certification",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 29.4628,
+    "lng": -98.5246
   },
   {
     "slug": "life-ems-academy",
@@ -1214,7 +1316,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://www.life-emsacademy.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 31.8478,
+    "lng": -106.4311
   },
   {
     "slug": "school-of-ems",
@@ -1239,7 +1343,9 @@
     "notes": "School of EMS offers EMR, EMT, AEMT and paramedic programs and lists Texas class locations including Tyler, Farmers Branch and San Antonio.",
     "last_checked": "December 2026",
     "source_url": "https://www.schoolofems.org/find-a-class/texas/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.3173,
+    "lng": -95.3059
   },
   {
     "slug": "wilson-county-esd3-academy",
@@ -1264,7 +1370,9 @@
     "notes": "Approved for VA education benefits, according to the academy.",
     "last_checked": "December 2026",
     "source_url": "https://wcesd3academy.org/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 29.3531,
+    "lng": -98.1258
   },
   {
     "slug": "axon-education",
@@ -1288,7 +1396,9 @@
     "notes": "Axon Education does business as Texas EMS School and is the host member and administrator of the Axon Education Consortium, whose paramedic program has a CoAEMSP Letter of Review.",
     "last_checked": "December 2026",
     "source_url": "https://axoneducation.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.4545,
+    "lng": -99.7381
   },
   {
     "slug": "percom-online",
@@ -1312,7 +1422,9 @@
     "notes": "Online/hybrid EMS school with main offices in Abilene and clinical networks across the US; PERCOM describes an open-enrollment policy.",
     "last_checked": "December 2026",
     "source_url": "https://www.percomcourses.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.4545,
+    "lng": -99.7381
   },
   {
     "slug": "lamar-state-college-orange",
@@ -1335,7 +1447,9 @@
     "notes": "Workforce and Continuing Education offers non-credit EMT Basic and EMT-Advanced certificates, each described as one semester. The EMT Beginner page said \"No upcoming courses\" when checked and asks students to email workforce@lsco.edu to request a class.",
     "last_checked": "December 2026",
     "source_url": "https://www.lsco.edu/programs/community-workforce-education/emergency-medical-services/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.1235,
+    "lng": -93.7545
   },
   {
     "slug": "trinity-valley-community-college",
@@ -1357,7 +1471,9 @@
     "notes": "The catalog says students who complete the EMT Basic courses (EMSP-1501 and EMSP-1160) are eligible to take the NREMT exam for EMT certification, and describes an Emergency Medical Technology AAS. Confirm which levels and campuses are currently offered.",
     "last_checked": "December 2026",
     "source_url": "https://catalog.tvcc.edu/pages/department-1c561e0a-bc0b-4190-b639-9bf0830cc7e0",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.7353,
+    "lng": -96.2864
   },
   {
     "slug": "vernon-college",
@@ -1380,7 +1496,9 @@
     "notes": "The catalog lists EMS certificates including a Level 1 A-EMT certificate. Students must attend a mandatory counseling session with the EMS program coordinator before enrolling.",
     "last_checked": "December 2026",
     "source_url": "https://vernoncollege.smartcatalogiq.com/en/2025-2026/general-catalog/career-and-technical-education-programs/emergency-medical-services",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 33.9067,
+    "lng": -98.5258
   },
   {
     "slug": "ranger-college",
@@ -1402,7 +1520,9 @@
     "notes": "Offers an EMT-Basic certificate through workforce/continuing education (described as a twenty-week course) and a dual credit/adult credit EMT-Basic option, at the Erath County Campus in Stephenville.",
     "last_checked": "December 2026",
     "source_url": "https://www.rangercollege.edu/academics/allied-health/ems.php",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.2145,
+    "lng": -98.2199
   },
   {
     "slug": "rio-grande-valley-college",
@@ -1424,7 +1544,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://www.rgvcollege.edu/emt-basic",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 26.1678,
+    "lng": -98.1902
   },
   {
     "slug": "elite-medical-training-solutions",
@@ -1447,7 +1569,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://emt-school.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 26.2041,
+    "lng": -98.3252
   },
   {
     "slug": "elite-emt-academy",
@@ -1470,7 +1594,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://eliteemtacademy.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 32.8577,
+    "lng": -96.97
   },
   {
     "slug": "roxell-emt",
@@ -1493,7 +1619,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://roxellemt.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 29.7909,
+    "lng": -95.8407
   },
   {
     "slug": "texas-rescue-med",
@@ -1518,7 +1646,9 @@
     "last_checked": "December 2026",
     "source_url": "https://texasrescuemed.com/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "dshs_list": "December 2026"
+    "dshs_list": "December 2026",
+    "lat": 29.8724,
+    "lng": -97.936
   },
   {
     "slug": "texas-public-safety-training-academy",
@@ -1542,7 +1672,9 @@
     "notes": "A 501(c)(3) nonprofit that describes its focus as affordable training for rural and volunteer departments; the site says it is now enrolling and offers scholarships or tuition assistance to those who qualify.",
     "last_checked": "December 2026",
     "source_url": "https://tpsta.org/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.1111,
+    "lng": -97.3182
   },
   {
     "slug": "emsec",
@@ -1564,7 +1696,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://www.emseconline.net/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 30.0951,
+    "lng": -95.6197
   },
   {
     "slug": "texas-ems-academy-corpus-christi",
@@ -1587,7 +1721,9 @@
     "notes": "Texas EMS Academy says it has partnered with School of EMS to offer a paramedic pathway for its students.",
     "last_checked": "December 2026",
     "source_url": "https://texasemsacademy.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 27.7543,
+    "lng": -97.1734
   },
   {
     "slug": "southwest-ems-academy",
@@ -1611,7 +1747,9 @@
     "last_checked": "December 2026",
     "source_url": "https://southwestemsacademy.com/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "dshs_list": "December 2026"
+    "dshs_list": "December 2026",
+    "lat": 30.6661,
+    "lng": -98.454
   },
   {
     "slug": "fire-in-texas",
@@ -1633,7 +1771,9 @@
     "notes": "",
     "last_checked": "December 2026",
     "source_url": "https://fireintexas.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 33.1431,
+    "lng": -95.6147
   },
   {
     "slug": "rc-health-services",
@@ -1656,6 +1796,8 @@
     "notes": "RC Health Services lists Texas locations in Pearland, Spring, Austin, Irving, Richardson, Fort Worth and San Antonio.",
     "last_checked": "December 2026",
     "source_url": "https://rchealthservices.com/",
-    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14"
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 29.5557,
+    "lng": -95.323
   }
 ]

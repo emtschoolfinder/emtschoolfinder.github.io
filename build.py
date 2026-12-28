@@ -77,11 +77,14 @@ def load(path):
 
 STATES = []
 PROGRAMS = {}
+STATE_MAPS = {}
 
 
 def load_states():
-    global STATES
+    global STATES, STATE_MAPS
     STATES = load("data/states.json")
+    maps_path = os.path.join(ROOT, "data/state_maps.json")
+    STATE_MAPS = load("data/state_maps.json") if os.path.exists(maps_path) else {}
     for s in STATES:
         path = s["programs_file"]
         if not os.path.exists(os.path.join(ROOT, path)) and s.get("legacy_file"):
@@ -354,9 +357,231 @@ def gear_section():
 <p class="affiliate-note">This is an affiliate link: we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
 </section>""" % e(MGO_AFFILIATE_URL)
 
+PHOTOS = {
+    "ems-paramedic-radio": {
+        "alt": "Paramedic in uniform communicating on an ambulance radio during an emergency medical exercise",
+        "caption": "Paramedic coordinating by radio inside an ambulance during a National Disaster Medical Systems exercise (U.S. Air Force photo, public domain).",
+    },
+    "ems-ambulance-crew": {
+        "alt": "Two emergency medical technicians preparing a stretcher inside the back of an ambulance during a training exercise",
+        "caption": "Emergency medical technicians preparing an ambulance stretcher during a training exercise (U.S. Air Force photo, public domain).",
+    },
+    "ems-simulation-lab": {
+        "alt": "EMT students practicing airway assessment with a penlight and stethoscope on a training mannequin inside an ambulance simulator",
+        "caption": "EMT students practicing patient assessment in an ambulance simulation lab (COD Newsroom, CC BY 2.0).",
+    },
+    "ems-trauma-training": {
+        "alt": "Emergency medical technician in blue gloves checking a simulated patient wearing a cervical collar and oxygen mask during a training drill",
+        "caption": "EMT practicing trauma stabilization during a simulated vehicle-accident training drill (U.S. Air Force photo, public domain).",
+    },
+}
+
+
+def hero_photo(slug, eager=False, in_hero=False):
+    meta = PHOTOS.get(slug)
+    if not meta:
+        return ""
+    load_attr = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+    cls = "page-photo hero-photo" if in_hero else "page-photo"
+    return (
+        f'<figure class="{cls}">'
+        f'<img src="/assets/img/{slug}.webp" '
+        f'srcset="/assets/img/{slug}-600.webp 600w, /assets/img/{slug}.webp 1000w" '
+        f'sizes="(max-width: 640px) 100vw, 1000px" '
+        f'alt="{e(meta["alt"])}" width="1000" height="563" {load_attr} decoding="async">'
+        f'</figure>'
+    )
+
+
+def gear_callout(compact=False):
+    """Prominent EMT student gear affiliate callout. Use {{GEAR_CALLOUT}} or {{GEAR_CALLOUT_COMPACT}}."""
+    if compact:
+        return (
+            '<aside class="gear-callout compact" aria-label="EMT student gear">'
+            '<div class="gear-callout-body">'
+            '<p class="gear-callout-title"><strong>Need EMT school gear?</strong> Shop stethoscopes, trauma shears, penlights &amp; kits at Medical Gear Outfitters.</p>'
+            '<p class="affiliate-note">Affiliate link — we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">Disclosure</a>.</p>'
+            '</div>'
+            '<a class="btn gear-btn" href="%s" rel="sponsored noopener" target="_blank">Shop EMT gear</a>'
+            '</aside>' % e(MGO_AFFILIATE_URL)
+        )
+    return (
+        '<aside class="gear-callout" aria-label="EMT student gear">'
+        '<div class="gear-callout-body">'
+        '<p class="gear-callout-title"><strong>Starting EMT school?</strong> Get your stethoscope, trauma shears, penlight &amp; BP cuff from Medical Gear Outfitters (paramedic-owned).</p>'
+        '<p class="affiliate-note">Affiliate link — we may earn a commission at no extra cost to you. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>'
+        '</div>'
+        '<a class="btn gear-btn" href="%s" rel="sponsored noopener" target="_blank">Shop EMT student gear</a>'
+        '</aside>' % e(MGO_AFFILIATE_URL)
+    )
+
+
+def render_state_map(state, programs, same_page=False):
+    """Inline self-hosted SVG program map for a state, grouped by city coordinates."""
+    m = STATE_MAPS.get(state["slug"])
+    if not m:
+        return "", ""
+    # Group programs with lat/lng by rounded coordinate pair
+    groups = {}
+    plotted = 0
+    for p in programs:
+        lat, lng = p.get("lat"), p.get("lng")
+        if lat is None or lng is None:
+            continue
+        plotted += 1
+        key = (round(float(lat), 4), round(float(lng), 4))
+        groups.setdefault(key, []).append(p)
+    if not groups:
+        return "", ""
+
+    w, h = m["width"], m["height"]
+    min_lng, max_lat = m["min_lng"], m["max_lat"]
+    cos_lat, scale, pad = m["cos_lat"], m["scale"], m["pad"]
+
+    def proj(lng, lat):
+        x = round(pad + (lng - min_lng) * cos_lat * scale, 1)
+        y = round(pad + (max_lat - lat) * scale, 1)
+        return x, y
+
+    clusters = []
+    # Sort so larger clusters render on top (later in SVG DOM)
+    sorted_groups = sorted(groups.items(), key=lambda kv: (len(kv[1]), kv[1][0].get("city", "")))
+    dots_svg = []
+    base_href = "" if same_page else ("/%s/programs/" % state["slug"])
+    for idx, ((lat, lng), plist) in enumerate(sorted_groups):
+        x, y = proj(lng, lat)
+        city = plist[0].get("city", "")
+        count = len(plist)
+        r = 6.5 if count == 1 else (9.5 if count < 10 else 11.0)
+        names_preview = ", ".join(p["name"] for p in plist[:2])
+        if count > 2:
+            names_preview += " (+%d more)" % (count - 2)
+        aria = "%s, %s: %d %s (%s). Activate for details." % (
+            city, state["abbr"], count, "program" if count == 1 else "programs", names_preview
+        )
+        cls = "map-dot multi" if count > 1 else "map-dot"
+        label_svg = ('<text class="map-dot-count" x="%s" y="%s" text-anchor="middle" dominant-baseline="central" aria-hidden="true">%d</text>' % (x, y, count)) if count > 1 else ""
+        dots_svg.append(
+            '<g class="%s" tabindex="0" role="button" aria-label="%s" data-idx="%d" data-x="%s" data-y="%s">'
+            '<circle class="map-dot-hit" cx="%s" cy="%s" r="14"/>'
+            '<circle class="map-dot-circle" cx="%s" cy="%s" r="%s"/>%s</g>'
+            % (cls, e(aria), idx, x, y, x, y, x, y, r, label_svg)
+        )
+        clusters.append({
+            "city": city,
+            "state": state["abbr"],
+            "x": x,
+            "y": y,
+            "programs": [
+                {
+                    "name": p["name"],
+                    "levels": ", ".join(p.get("levels") or []),
+                    "href": "%s#%s" % (base_href, p["slug"]),
+                    "website": p.get("website") or "",
+                }
+                for p in plist
+            ],
+        })
+
+    map_id = "state-map-%s" % state["slug"]
+    data_json = json.dumps(clusters, ensure_ascii=False).replace("</", "<\\/")
+    unmapped = len(programs) - plotted
+    note_extra = (" (%d without a fixed city %s listed in the directory)" % (unmapped, "is" if unmapped == 1 else "are")) if unmapped else ""
+    if same_page:
+        fallback = 'Showing %d of %d %s programs on the map%s. Tap or click any dot to jump to its listing below.' % (plotted, len(programs), e(state["name"]), note_extra)
+    else:
+        fallback = 'Showing %d of %d %s programs on the map%s. Prefer a searchable list? <a href="/%s/programs/">Browse all %s programs</a>.' % (plotted, len(programs), e(state["name"]), note_extra, state["slug"], e(state["name"]))
+
+    markup = f"""<section class="state-map" id="{map_id}" aria-labelledby="{map_id}-title">
+<div class="state-map-head">
+<h2 id="{map_id}-title">{e(state["name"])} EMT &amp; paramedic program map</h2>
+<p class="map-hint">Hover over a dot on desktop to preview, or click/tap a dot to open program links.</p>
+</div>
+<div class="state-map-stage">
+<svg class="state-map-svg" viewBox="0 0 {w} {h}" role="img" aria-label="Interactive map of {plotted} EMT and paramedic programs in {e(state["name"])}">
+<path class="map-land" d="{m["path"]}"/>
+{"".join(dots_svg)}
+</svg>
+<div class="map-tooltip" role="tooltip" hidden></div>
+</div>
+<div class="map-popup" role="region" aria-live="polite" hidden></div>
+<div class="map-legend" aria-hidden="true">
+<span><i class="leg-dot single"></i> 1 program</span>
+<span><i class="leg-dot multi"></i> 2+ programs in same city</span>
+</div>
+<p class="map-fallback">{fallback}</p>
+<script type="application/json" class="map-data">{data_json}</script>
+</section>"""
+    return markup, MAP_JS
+
+
+MAP_JS = """<script>
+(function(){
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+document.querySelectorAll('.state-map').forEach(function(root){
+ var dataEl=root.querySelector('.map-data'),svg=root.querySelector('.state-map-svg'),tip=root.querySelector('.map-tooltip'),pop=root.querySelector('.map-popup');
+ if(!dataEl||!svg||!tip||!pop)return;
+ var clusters=JSON.parse(dataEl.textContent||'[]'),activeIdx=-1,vb=svg.viewBox.baseVal;
+ function showTip(dot,idx){
+  var c=clusters[idx]; if(!c)return;
+  var n=c.programs.length;
+  var preview=n===1?esc(c.programs[0].name):n+' programs: '+esc(c.programs[0].name)+(n>1?' + '+(n-1)+' more':'');
+  tip.innerHTML='<strong>'+esc(c.city)+', '+esc(c.state)+'</strong><span>'+preview+'</span>';
+  tip.hidden=false;
+  var px=(c.x/vb.width)*100, py=(c.y/vb.height)*100;
+  tip.style.left=Math.min(82,Math.max(18,px))+'%';
+  tip.style.top=Math.max(8,py)+'%';
+ }
+ function hideTip(){tip.hidden=true;}
+ function openPop(idx){
+  var c=clusters[idx]; if(!c)return;
+  activeIdx=idx;
+  root.querySelectorAll('.map-dot.is-active').forEach(function(d){d.classList.remove('is-active');});
+  var dot=root.querySelector('.map-dot[data-idx="'+idx+'"]');
+  if(dot)dot.classList.add('is-active');
+  var n=c.programs.length;
+  var items=c.programs.map(function(p){
+   var lv=p.levels?'<span class="map-pop-levels">'+esc(p.levels)+'</span>':'';
+   var ext=p.website?' <a class="map-pop-ext" href="'+esc(p.website)+'" rel="noopener" target="_blank">Official site</a>':'';
+   return '<li><a class="map-pop-link" href="'+esc(p.href)+'">'+esc(p.name)+'</a>'+lv+'<div class="map-pop-actions"><a href="'+esc(p.href)+'">View listing</a>'+ext+'</div></li>';
+  }).join('');
+  pop.innerHTML='<div class="map-popup-head"><h3>'+esc(c.city)+', '+esc(c.state)+' <span>('+n+' '+(n===1?'program':'programs')+')</span></h3><button type="button" class="map-popup-close" aria-label="Close program popup">&times;</button></div><ul class="map-popup-list">'+items+'</ul>';
+  pop.hidden=false;
+  hideTip();
+  var closeBtn=pop.querySelector('.map-popup-close');
+  if(closeBtn)closeBtn.addEventListener('click',function(){closePop(true);});
+ }
+ function closePop(refocus){
+  var prev=activeIdx; activeIdx=-1;
+  pop.hidden=true;
+  root.querySelectorAll('.map-dot.is-active').forEach(function(d){d.classList.remove('is-active');});
+  if(refocus&&prev>=0){var d=root.querySelector('.map-dot[data-idx="'+prev+'"]');if(d)d.focus();}
+ }
+ root.querySelectorAll('.map-dot').forEach(function(dot){
+  var idx=parseInt(dot.getAttribute('data-idx'),10);
+  dot.addEventListener('mouseenter',function(){showTip(dot,idx);});
+  dot.addEventListener('mouseleave',hideTip);
+  dot.addEventListener('focus',function(){showTip(dot,idx);});
+  dot.addEventListener('blur',hideTip);
+  dot.addEventListener('click',function(ev){ev.stopPropagation();openPop(idx);});
+  dot.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openPop(idx);}});
+ });
+ document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&activeIdx>=0)closePop(true);});
+});
+})();
+</script>
+"""
+
 def fill_counts(body):
     if "{{GEAR_SECTION}}" in body:
         body = body.replace("{{GEAR_SECTION}}", gear_section())
+    if "{{GEAR_CALLOUT}}" in body:
+        body = body.replace("{{GEAR_CALLOUT}}", gear_callout(compact=False))
+    if "{{GEAR_CALLOUT_COMPACT}}" in body:
+        body = body.replace("{{GEAR_CALLOUT_COMPACT}}", gear_callout(compact=True))
+    body = re.sub(r"\{\{HERO_PHOTO_INLINE:([a-z0-9-]+)\}\}", lambda m: hero_photo(m.group(1), eager=True, in_hero=True), body)
+    body = re.sub(r"\{\{HERO_PHOTO_EAGER:([a-z0-9-]+)\}\}", lambda m: hero_photo(m.group(1), eager=True, in_hero=False), body)
+    body = re.sub(r"\{\{HERO_PHOTO:([a-z0-9-]+)\}\}", lambda m: hero_photo(m.group(1), eager=False, in_hero=False), body)
     total = sum(len(v) for v in PROGRAMS.values())
     body = body.replace("{{TOTAL_COUNT}}", str(total))
     body = body.replace("{{STATE_PICKER}}", state_picker())
@@ -390,6 +615,12 @@ def main():
         if page.get("schema") == "website":
             jsonld.append({"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE + "/"})
         body = body.replace("{{PROGRAM_COUNT}}", str(len(programs)))
+        if "{{STATE_MAP}}" in body:
+            same_page = (page.get("programs") == "all")
+            map_html, map_js = render_state_map(state, programs, same_page=same_page)
+            body = body.replace("{{STATE_MAP}}", map_html)
+            if map_js and map_js not in extra:
+                extra += map_js
         body = fill_counts(body)
         doc = layout(page, body, jsonld if len(jsonld) != 1 else jsonld[0], "", extra)
         dest = out_path(page["path"])

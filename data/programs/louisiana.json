@@ -19,7 +19,9 @@
     "notes": "The 2026–2027 catalog lists EMT-Basic and Advanced EMT certificates and an EMT-Paramedic certificate. Students who want to apply for the advanced EMT programs must be licensed EMTs. Delgado's pages list different paramedic application deadlines; confirm the current deadline with the Allied Health Admission Office.",
     "address": "",
     "last_checked": "December 27, 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.0534,
+    "lng": -89.9345
   },
   {
     "slug": "nunez-community-college",
@@ -41,7 +43,9 @@
     "notes": "Offers Career and Technical Certificates in EMT-Basic and EMT-Advanced, a Certificate of Technical Studies in EMT-Paramedic, and an AAS in Emergency Medical Services Paramedic.",
     "address": "3710 Paris Road, Chalmette, LA 70043",
     "last_checked": "December 27, 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 29.944,
+    "lng": -89.966
   },
   {
     "slug": "new-orleans-ems-recruit-academy",
@@ -62,7 +66,9 @@
     "notes": "Employment pathway only: candidates apply to be hired by New Orleans EMS through Civil Service and complete a selection process. Not an open-enrollment class. The agency also provides in-house Advanced EMT training to its employees.",
     "address": "2929 Earhart Blvd, New Orleans, LA 70125",
     "last_checked": "December 27, 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.0534,
+    "lng": -89.9345
   },
   {
     "slug": "northshore-technical-community-college",
@@ -82,7 +88,9 @@
     "notes": "NTCC has campuses in Livingston, St. Helena, St. Tammany, Tangipahoa and Washington parishes. A 2024 college news release announced the EMT program expanding to the Livingston campus in Walker. Confirm current locations with the college.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.4864,
+    "lng": -90.8656
   },
   {
     "slug": "louisiana-fire-emergency-training-academy",
@@ -102,7 +110,9 @@
     "notes": "FETA describes the course as a 186-hour training program approved by the State Bureau of EMS.",
     "address": "6868 Nicholson Drive, Baton Rouge, LA 70820",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.4404,
+    "lng": -91.1332
   },
   {
     "slug": "national-ems-academy-louisiana",
@@ -123,7 +133,9 @@
     "notes": "Louisiana campuses: Lafayette (main), Alexandria, Baton Rouge, Covington, Thibodaux, Lake Charles, New Orleans (Elmwood) and Monroe. Paramedic applicants must be nationally registered EMTs and complete anatomy and physiology first. The academy trains in partnership with South Louisiana Community College. The New Orleans campus is at 5749 Susitna Drive, Suite B, Elmwood, LA 70123.",
     "address": "2916 N. University Ave., Building B, Lafayette, LA 70507",
     "last_checked": "December 27, 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.2056,
+    "lng": -92.0281
   },
   {
     "slug": "south-louisiana-community-college",
@@ -144,7 +156,9 @@
     "notes": "EMT offered in Alexandria, Baton Rouge, Covington, Lafayette, Lake Charles, Monroe, New Orleans and Thibodaux. Offers an AAS in EMT-Paramedic.",
     "address": "1101 Bertrand Drive, Lafayette, LA 70506",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.2056,
+    "lng": -92.0281
   },
   {
     "slug": "sowela-technical-community-college",
@@ -165,7 +179,9 @@
     "notes": "Students can take EMR, EMT or both, and can also earn Basic Life Support (BLS). SOWELA's main campus is in Lake Charles.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 30.8164,
+    "lng": -92.6559
   },
   {
     "slug": "fletcher-technical-community-college",
@@ -185,7 +201,9 @@
     "notes": "EMR initial training offered through Fletcher's maritime and safety training.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 29.7287,
+    "lng": -90.8354
   },
   {
     "slug": "bossier-parish-community-college",
@@ -207,7 +225,9 @@
     "notes": "The BPCC catalog lists an Advanced Emergency Medical Technician certificate. Paramedic clinical cohorts include day, evening, on-campus and off-campus options.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 32.5237,
+    "lng": -93.6554
   },
   {
     "slug": "louisiana-delta-community-college",
@@ -228,7 +248,9 @@
     "notes": "Offers a Technical Diploma in EMT-Paramedic and an AAS in Paramedicine. The college catalog lists the EMT Career and Technical Certificate at the West Monroe campus as a credential earned while pursuing the AAS. Students entering the paramedic portion must be nationally registered and licensed. The college says the Louisiana Bureau of EMS has approved its courses.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 32.5123,
+    "lng": -92.1511
   },
   {
     "slug": "ace4ems-louisiana-rural-ambulance-alliance",

@@ -18,7 +18,9 @@
     "notes": "The Department of Emergency Medical Sciences moved from UAMS to UA-Pulaski Tech in January 2019.",
     "address": "3000 W. Scenic Drive, North Little Rock, AR 72118",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.7818,
+    "lng": -92.2351
   },
   {
     "slug": "mems-ems-academy",
@@ -40,7 +42,9 @@
     "notes": "MEMS says its academy is accredited by the Arkansas Division of Higher Education and offers EMR, EMT-Basic and EMT-Advanced programs, plus an in-house paramedic pathway through a partnership with UA–Pulaski Tech. MEMS describes the training as paid training.",
     "address": "1121 W 7th St, Little Rock, AR 72201",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.7254,
+    "lng": -92.3586
   },
   {
     "slug": "arkansas-state-university-beebe",
@@ -62,7 +66,9 @@
     "notes": "",
     "address": "1000 W Iowa St, Beebe, AR 72012",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.0724,
+    "lng": -91.9011
   },
   {
     "slug": "northwest-arkansas-community-college",
@@ -84,7 +90,9 @@
     "notes": "",
     "address": "1 College Drive, Bentonville, AR 72712",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 36.3527,
+    "lng": -94.2312
   },
   {
     "slug": "john-brown-university",
@@ -104,7 +112,9 @@
     "notes": "JBU says its EMT program is accredited by the Arkansas Department of Health Section of EMS. Students must be 18.",
     "address": "2000 W University St, Siloam Springs, AR 72761",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 36.1846,
+    "lng": -94.5315
   },
   {
     "slug": "arkansas-tech-university-ozark",
@@ -125,7 +135,9 @@
     "notes": "Offers a Basic EMT Certificate of Proficiency, a Paramedic/EMS Technical Certificate and a Paramedic/EMS AAS.",
     "address": "1700 Helberg Lane, Ozark, AR 72949",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.5019,
+    "lng": -93.8484
   },
   {
     "slug": "national-park-college",
@@ -146,7 +158,9 @@
     "notes": "",
     "address": "101 College Drive, Hot Springs, AR 71913",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.4894,
+    "lng": -93.0503
   },
   {
     "slug": "south-arkansas-college",
@@ -168,7 +182,9 @@
     "notes": "The 2026-2027 catalog lists EMT, Advanced EMT, Paramedic (EMT-to-Paramedic) and Community Paramedic programs.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 33.219,
+    "lng": -92.6641
   },
   {
     "slug": "arkansas-fire-training-academy",
@@ -188,7 +204,9 @@
     "notes": "",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 33.5677,
+    "lng": -92.8491
   },
   {
     "slug": "ua-hope-texarkana",
@@ -209,7 +227,9 @@
     "notes": "Offers a Certificate of Proficiency in EMT and a Technical Certificate in Paramedic. Paramedic applicants must be licensed Arkansas EMTs.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 33.6682,
+    "lng": -93.5889
   },
   {
     "slug": "texarkana-college",
@@ -230,7 +250,9 @@
     "notes": "Texarkana College is in Texas but is listed by the Arkansas Department of Health as an Arkansas EMS training site. The college says graduates can apply for licensure in Texas and/or Arkansas.",
     "address": "2500 N Robinson Rd, Texarkana, TX 75599",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 33.4363,
+    "lng": -93.9871
   },
   {
     "slug": "ua-cossatot",
@@ -250,7 +272,9 @@
     "notes": "",
     "address": "183 College Drive, De Queen, AR 71832",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.0422,
+    "lng": -94.3421
   },
   {
     "slug": "ua-rich-mountain",
@@ -270,7 +294,9 @@
     "notes": "",
     "address": "1100 College Drive, Mena, AR 71953",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.5808,
+    "lng": -94.2371
   },
   {
     "slug": "north-arkansas-college",
@@ -290,7 +316,9 @@
     "notes": "",
     "address": "1515 Pioneer Drive, Harrison, AR 72601",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 36.2426,
+    "lng": -93.1176
   },
   {
     "slug": "arkansas-state-university-mountain-home",
@@ -310,7 +338,9 @@
     "notes": "",
     "address": "1600 S College St, Mountain Home, AR 72653",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 36.3351,
+    "lng": -92.384
   },
   {
     "slug": "ozarka-college",
@@ -330,7 +360,9 @@
     "notes": "",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 36.064,
+    "lng": -91.8815
   },
   {
     "slug": "black-river-technical-college",
@@ -350,7 +382,9 @@
     "notes": "Workforce EMT class; students can ask about converting it to college credit.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 36.2634,
+    "lng": -90.9712
   },
   {
     "slug": "arkansas-northeastern-college",
@@ -371,7 +405,9 @@
     "notes": "",
     "address": "2501 S Division St, Blytheville, AR 72315",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.9341,
+    "lng": -89.9051
   },
   {
     "slug": "nyit-arkansas-ems",
@@ -392,7 +428,9 @@
     "notes": "NYIT took over the EMT and paramedic programs previously run by Arkansas State University in Jonesboro. The state list still names the site \"Arkansas State University - Jonesboro\".",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.8198,
+    "lng": -90.679
   },
   {
     "slug": "medic-one-ace",
@@ -412,7 +450,9 @@
     "notes": "",
     "address": "6007 Dalton Farmer Dr, Jonesboro, AR 72404",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.8198,
+    "lng": -90.679
   },
   {
     "slug": "arkansas-state-university-newport",
@@ -432,7 +472,9 @@
     "notes": "",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.6238,
+    "lng": -91.2317
   },
   {
     "slug": "ua-community-college-batesville",
@@ -453,7 +495,9 @@
     "notes": "Offers a Certificate of Proficiency in EMT, a Technical Certificate in Paramedic and an AAS in Emergency Medical Technology, Paramedic.",
     "address": "2221 White Drive, Batesville, AR 72501",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.7686,
+    "lng": -91.6227
   },
   {
     "slug": "arkansas-state-university-mid-south",
@@ -475,7 +519,9 @@
     "notes": "",
     "address": "2000 W Broadway, West Memphis, AR 72301",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.1496,
+    "lng": -90.1993
   },
   {
     "slug": "east-arkansas-community-college",
@@ -495,7 +541,9 @@
     "notes": "The paramedic program is intended for currently licensed EMTs in Arkansas or those who qualify through reciprocity.",
     "address": "1700 Newcastle Rd, Forrest City, AR 72335",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.0136,
+    "lng": -90.7932
   },
   {
     "slug": "ua-phillips-community-college",
@@ -515,7 +563,9 @@
     "notes": "",
     "address": "1000 Campus Rd, Helena, AR 72342",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.5314,
+    "lng": -90.6201
   },
   {
     "slug": "school-of-ems",
@@ -536,7 +586,9 @@
     "notes": "",
     "address": "1100 N Main St, Brinkley, AR 72021",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.8898,
+    "lng": -91.1898
   },
   {
     "slug": "uam-college-of-technology-mcgehee",
@@ -557,7 +609,9 @@
     "notes": "A 2026 UAM news release reported the 2025-2026 paramedic cohort.",
     "address": "1609 E Ash St, McGehee, AR 71654",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 33.6278,
+    "lng": -91.395
   },
   {
     "slug": "easi-training-academy",
@@ -577,7 +631,9 @@
     "notes": "",
     "address": "514 W 5th St, Pine Bluff, AR 71601",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 34.2116,
+    "lng": -92.0176
   },
   {
     "slug": "medtech-ems",
@@ -598,6 +654,8 @@
     "notes": "MedTech says its EMT classes are offered through a partnership with the University of Arkansas Community College at Morrilton, which is also on the state list.",
     "address": "10 Medical Services Dr, Morrilton, AR 72110",
     "last_checked": "December 2026",
-    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list."
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.1555,
+    "lng": -92.7389
   }
 ]

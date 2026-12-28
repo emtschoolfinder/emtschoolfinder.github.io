@@ -17,7 +17,9 @@
     "notes": "Full-time career program that includes classroom, lab and clinical training. Northwest Tech also has a Fairview campus on the state list.",
     "address": "1801 S 11th St, Alva, OK 73717",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.7896,
+    "lng": -98.6649
   },
   {
     "slug": "oklahoma-panhandle-state-university",
@@ -38,7 +40,9 @@
     "notes": "Also offers an AAS in Technology with an Emergency Medical Services option.",
     "address": "304 NW 5th St, Guymon, OK 73942",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.6901,
+    "lng": -101.477
   },
   {
     "slug": "western-technology-center",
@@ -58,7 +62,9 @@
     "notes": "Applicants must be Nationally Registered EMTs. Anatomy and physiology is required but can be taken alongside the start of class.",
     "address": "621 Sooner Rd, Burns Flat, OK 73624",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.3547,
+    "lng": -99.175
   },
   {
     "slug": "pioneer-technology-center",
@@ -79,7 +85,9 @@
     "notes": "The Firefighter/EMT program trains students as Emergency Medical Responders and EMTs, along with firefighter certifications. Pioneer Tech also lists adult EMT and high school EMR courses.",
     "address": "2101 N Ash, Ponca City, OK 74601",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.721,
+    "lng": -97.0684
   },
   {
     "slug": "tri-county-technology-center",
@@ -99,7 +107,9 @@
     "notes": "Clinical training through Bartlesville Ambulance and Jane Phillips Medical Center Emergency Room is included.",
     "address": "6101 SE Nowata Rd, Bartlesville, OK 74006",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.7377,
+    "lng": -95.9485
   },
   {
     "slug": "osu-fire-service-training",
@@ -119,7 +129,9 @@
     "notes": "OSU-FST offers EMT (EMT-Basic) classes and EMS refresher courses, and runs a large American Heart Association training center.",
     "address": "1723 W Tyler, Stillwater, OK 74078",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.1315,
+    "lng": -97.0745
   },
   {
     "slug": "great-plains-technology-center",
@@ -140,7 +152,9 @@
     "notes": "",
     "address": "4500 SW Lee Blvd, Lawton, OK 73505",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 34.6192,
+    "lng": -98.4211
   },
   {
     "slug": "southern-oklahoma-technology-center",
@@ -160,7 +174,9 @@
     "notes": "",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 34.1965,
+    "lng": -97.1318
   },
   {
     "slug": "pontotoc-technology-center",
@@ -180,7 +196,9 @@
     "notes": "A Pontotoc Tech news release describes students enrolling in the center's Advanced EMT program. Ask the center about EMT classes.",
     "address": "601 W 33rd St, Ada, OK 74820",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 34.7679,
+    "lng": -96.6691
   },
   {
     "slug": "indian-capital-technology-center-stilwell",
@@ -200,7 +218,9 @@
     "notes": "The course listing describes a 252-hour, OSDH/EMS-approved EMS program and says students must submit an application packet before enrolling. ICTC also has a Muskogee campus on the state list.",
     "address": "",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.8147,
+    "lng": -94.6316
   },
   {
     "slug": "kiamichi-technology-centers",
@@ -220,7 +240,9 @@
     "notes": "The adult EMT course prepares students for the National Registry EMT exam and an Oklahoma EMT license. Kiamichi says its paramedic program will not be offered during the 2026-2027 school year.",
     "address": "1509 South McKenna, Poteau, OK 74953",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.0667,
+    "lng": -94.6103
   },
   {
     "slug": "gordon-cooper-technology-center",
@@ -238,7 +260,9 @@
     "notes": "Gordon Cooper has an Emergency Medical Services program page. Contact the center for the levels currently offered.",
     "address": "One John C Bruton Blvd, Shawnee, OK 74804",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.3694,
+    "lng": -96.9564
   },
   {
     "slug": "mid-america-technology-center",
@@ -259,7 +283,9 @@
     "notes": "The program page lists Emergency Medical Responder among its credentials.",
     "address": "27438 SH 59, Wayne, OK 73095",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 34.9169,
+    "lng": -97.3165
   },
   {
     "slug": "tulsa-community-college",
@@ -279,7 +305,9 @@
     "notes": "",
     "address": "3727 E Apache St, Tulsa, OK 74147",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.1279,
+    "lng": -95.9023
   },
   {
     "slug": "tulsa-technology-center",
@@ -299,7 +327,9 @@
     "notes": "",
     "address": "3850 N Peoria Ave, Tulsa, OK 74106",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 36.1279,
+    "lng": -95.9023
   },
   {
     "slug": "eastern-oklahoma-county-technology-center",
@@ -319,7 +349,9 @@
     "notes": "Applicants must be Nationally Registered EMTs. Anatomy and physiology is required but can be taken alongside the start of class.",
     "address": "4601 N Choctaw Rd, Choctaw, OK 73020",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.485,
+    "lng": -97.2699
   },
   {
     "slug": "oklahoma-city-community-college",
@@ -340,7 +372,9 @@
     "notes": "Entry into the paramedic program requires EMS 1019 or equivalent, or National Registry certification as an EMT or AEMT.",
     "address": "7777 S May Ave, Oklahoma City, OK 73159",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.4671,
+    "lng": -97.5137
   },
   {
     "slug": "osu-oklahoma-city",
@@ -361,7 +395,9 @@
     "notes": "Offers an EMT certificate and a Paramedic AAS. EMT students also take an EMS Operations class.",
     "address": "3501 W Reno, Oklahoma City, OK 73107",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.4671,
+    "lng": -97.5137
   },
   {
     "slug": "rc-health-services",
@@ -381,6 +417,8 @@
     "notes": "The program describes itself as state-approved.",
     "address": "3000 United Founders Blvd #212, Oklahoma City, OK 73112",
     "last_checked": "December 2026",
-    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020)."
+    "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
+    "lat": 35.4671,
+    "lng": -97.5137
   }
 ]

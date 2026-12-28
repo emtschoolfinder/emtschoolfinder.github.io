@@ -19,7 +19,9 @@
     "notes": "The state rule designates the EMS Academy as the lead training agency for EMS providers in New Mexico and lists EMS first responder, EMT-basic, EMT-intermediate and EMT-paramedic courses. EMT-Basic classes are held at the academy, UNM branch campuses, partner colleges and communities throughout the state. Paramedic is offered as a certificate or for credit through the Bachelor of Science in EMS.",
     "address": "700 Camino de Salud NE, Albuquerque, NM 87106",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 35.1048,
+    "lng": -106.6468
   },
   {
     "slug": "central-new-mexico-community-college",
@@ -42,7 +44,9 @@
     "notes": "CNM describes training for first responders, EMTs and paramedics, with Intermediate (AEMT) and Paramedic concentrations. Students need a New Mexico EMT-Basic license before starting paramedic classes.",
     "address": "",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 35.1048,
+    "lng": -106.6468
   },
   {
     "slug": "san-juan-college",
@@ -65,7 +69,9 @@
     "notes": "Paramedic applicants must already hold a current New Mexico EMT license.",
     "address": "4601 College Blvd, Farmington, NM 87402",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 36.7538,
+    "lng": -108.1805
   },
   {
     "slug": "eastern-new-mexico-university-roswell",
@@ -87,7 +93,9 @@
     "notes": "Offers certificates of occupational education in EMT and AEMT.",
     "address": "",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 33.3734,
+    "lng": -104.5294
   },
   {
     "slug": "dona-ana-community-college",
@@ -110,7 +118,9 @@
     "notes": "DACC says it offers all levels of EMS education, plus an AAS at the paramedic level.",
     "address": "",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 32.3264,
+    "lng": -106.7897
   },
   {
     "slug": "santa-fe-community-college",
@@ -132,7 +142,9 @@
     "notes": "",
     "address": "6401 Richards Ave, Santa Fe, NM 87508",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 35.662,
+    "lng": -105.9818
   },
   {
     "slug": "new-mexico-junior-college",
@@ -153,7 +165,9 @@
     "notes": "NMJC partners with Eastern New Mexico University–Roswell to offer EMT-Basic (225 hours) and Advanced EMT (300 hours). Advanced EMT was listed for fall 2026.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 32.7291,
+    "lng": -103.1608
   },
   {
     "slug": "clovis-community-college",
@@ -175,7 +189,9 @@
     "notes": "Lists a Certificate of Achievement in First Responder and EMT-Intermediate coursework.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 34.4386,
+    "lng": -103.1942
   },
   {
     "slug": "unm-gallup",
@@ -197,7 +213,9 @@
     "notes": "Also offers an Associate of Science in EMS, which transfers to UNM Albuquerque for the BS in EMS.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 35.5138,
+    "lng": -108.7437
   },
   {
     "slug": "unm-taos",
@@ -219,7 +237,9 @@
     "notes": "Offers an associate of science in EMS. The Emergency Medical Responder course is 80 hours.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 36.3871,
+    "lng": -105.5804
   },
   {
     "slug": "nmsu-alamogordo",
@@ -240,7 +260,9 @@
     "notes": "The catalog describes EMT Basic coursework and an AAS in EMS Intermediate.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 32.8836,
+    "lng": -105.9636
   },
   {
     "slug": "luna-community-college",
@@ -260,6 +282,8 @@
     "notes": "The 2026-2027 catalog lists an Emergency Medical Technician–Basic certificate.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026"
+    "last_checked": "December 2026",
+    "lat": 35.6048,
+    "lng": -105.217
   }
 ]
