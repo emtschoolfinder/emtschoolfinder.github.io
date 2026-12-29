@@ -243,7 +243,7 @@
       ]
     ],
     "state": "oklahoma",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/oklahoma/programs/",
@@ -266,7 +266,33 @@
     ],
     "programs": "all",
     "state": "oklahoma",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-28"
+  },
+  {
+    "path": "/oklahoma/oklahoma-city/",
+    "title": "EMT & Paramedic Programs in Oklahoma City, OK | EMTSchoolFinder",
+    "description": "Compare EMT and paramedic training in Oklahoma City and Choctaw: OCCC, OSU-OKC, EOC Tech, RC Health Services and paid EMSA training, with schedules, published costs and admission steps.",
+    "content": "content/oklahoma-oklahoma-city.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/oklahoma/",
+        "Oklahoma EMS Guide"
+      ],
+      [
+        "/oklahoma/programs/",
+        "Oklahoma Programs"
+      ],
+      [
+        "/oklahoma/oklahoma-city/",
+        "Oklahoma City"
+      ]
+    ],
+    "state": "oklahoma",
+    "lastmod": "2026-12-28"
   },
   {
     "path": "/new-mexico/",
