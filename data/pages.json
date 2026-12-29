@@ -377,7 +377,7 @@
       ]
     ],
     "state": "arkansas",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/arkansas/programs/",
@@ -400,6 +400,32 @@
     ],
     "programs": "all",
     "state": "arkansas",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-29"
+  },
+  {
+    "path": "/arkansas/little-rock/",
+    "title": "EMT & Paramedic Programs in Little Rock & North Little Rock, AR | EMTSchoolFinder",
+    "description": "Compare EMT and paramedic training in Little Rock and North Little Rock: UA-Pulaski Tech and paid MEMS Rookie School, plus nearby options in Beebe, Morrilton and Pine Bluff, with schedules, published costs and licensing steps.",
+    "content": "content/arkansas-little-rock.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/arkansas/",
+        "Arkansas EMS Guide"
+      ],
+      [
+        "/arkansas/programs/",
+        "Arkansas Programs"
+      ],
+      [
+        "/arkansas/little-rock/",
+        "Little Rock & North Little Rock"
+      ]
+    ],
+    "state": "arkansas",
+    "lastmod": "2026-12-29"
   }
 ]

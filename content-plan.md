@@ -14,7 +14,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 2. [DONE 2026-12-27] [Louisiana] EMT and paramedic programs in New Orleans and Jefferson Parish (Delgado, Nunez, National EMS Academy New Orleans) — `/louisiana/new-orleans/`
 3. [DONE 2026-12-28] [Oklahoma] EMT and paramedic programs in Oklahoma City — `/oklahoma/oklahoma-city/`
 4. [DONE 2026-12-29] [New Mexico] EMT and paramedic programs in Albuquerque — `/new-mexico/albuquerque/`
-5. [Arkansas] EMT and paramedic programs in Little Rock and North Little Rock
+5. [DONE 2026-12-29] [Arkansas] EMT and paramedic programs in Little Rock and North Little Rock — `/arkansas/little-rock/`
 6. [Texas] EMT and paramedic programs in Bell County (Temple, Killeen)
 7. [Louisiana] EMT and paramedic programs in Baton Rouge
 8. [Oklahoma] EMT and paramedic programs in Tulsa
