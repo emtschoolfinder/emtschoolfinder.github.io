@@ -292,7 +292,7 @@
       ]
     ],
     "state": "oklahoma",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/new-mexico/",
@@ -310,7 +310,7 @@
       ]
     ],
     "state": "new-mexico",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/new-mexico/programs/",
@@ -333,7 +333,33 @@
     ],
     "programs": "all",
     "state": "new-mexico",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-29"
+  },
+  {
+    "path": "/new-mexico/albuquerque/",
+    "title": "EMT & Paramedic Programs in Albuquerque, NM | EMTSchoolFinder",
+    "description": "Compare EMT, EMT-Intermediate and paramedic training in Albuquerque: UNM EMS Academy and CNM, plus a weekend EMT class in Moriarty and Albuquerque EMS Corps, with schedules, published costs and licensing steps.",
+    "content": "content/new-mexico-albuquerque.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/new-mexico/",
+        "New Mexico EMS Guide"
+      ],
+      [
+        "/new-mexico/programs/",
+        "New Mexico Programs"
+      ],
+      [
+        "/new-mexico/albuquerque/",
+        "Albuquerque"
+      ]
+    ],
+    "state": "new-mexico",
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/arkansas/",
