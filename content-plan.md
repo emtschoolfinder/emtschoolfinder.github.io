@@ -40,7 +40,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 28. [Oklahoma] EMT classes in the Oklahoma Panhandle and Northwest Oklahoma
 29. [New Mexico] EMT classes in Gallup, Taos and northern New Mexico
 30. [Arkansas] EMT classes in Texarkana and Southwest Arkansas
-31. [Texas] EMT and paramedic programs in Austin (Travis and Williamson counties)
+31. [DONE 2026-12-29] [Texas] EMT and paramedic programs in Austin (Travis and Williamson counties) — `/texas/austin/`
 32. [Louisiana] EMT classes on the Northshore (Covington, Hammond, Walker)
 33. [Oklahoma] How to become an EMT in Oklahoma (course, NREMT, OSDH license)
 34. [New Mexico] How to become an EMT-Basic in New Mexico (course, state exam, NREMT, EMS Bureau license)

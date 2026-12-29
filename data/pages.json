@@ -23,7 +23,7 @@
         "Texas EMS Guide"
       ]
     ],
-    "lastmod": "2026-12-27",
+    "lastmod": "2026-12-29",
     "state": "texas"
   },
   {
@@ -46,7 +46,7 @@
       ]
     ],
     "programs": "all",
-    "lastmod": "2026-12-27",
+    "lastmod": "2026-12-29",
     "state": "texas"
   },
   {
@@ -74,6 +74,32 @@
     ],
     "state": "texas",
     "lastmod": "2026-12-27"
+  },
+  {
+    "path": "/texas/austin/",
+    "title": "EMT & Paramedic Programs in Austin & Central Texas | EMTSchoolFinder",
+    "description": "Compare EMT, AEMT and paramedic programs in Austin and nearby Round Rock, Hutto, Cedar Park, San Marcos and Bastrop, with formats, published costs, start dates and sources.",
+    "content": "content/texas-austin.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/texas/",
+        "Texas EMS Guide"
+      ],
+      [
+        "/texas/programs/",
+        "Texas Programs"
+      ],
+      [
+        "/texas/austin/",
+        "Austin & Central Texas"
+      ]
+    ],
+    "state": "texas",
+    "lastmod": "2026-12-29"
   },
   {
     "path": "/about/",

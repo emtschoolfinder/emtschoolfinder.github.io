@@ -69,7 +69,7 @@
     "website": "https://www.templecollege.edu/programs/health-professions/emergency-medical-services/index.html",
     "dshs_license": "100410",
     "dshs_rank": "Advanced",
-    "notes": "Monthly information sessions are held in Temple and Hutto (RSVP: emsinfo@templecollege.edu).",
+    "notes": "Monthly information sessions are held in Temple and Hutto (RSVP: emsinfo@templecollege.edu). Hutto classes are at the East Williamson County Higher Education Center, 1600 Innovation Blvd., Hutto, TX 78634 (512-759-5900). The spring application deadline is January 5, 2027.",
     "last_checked": "December 2026",
     "source_url": "https://www.templecollege.edu/programs/health-professions/emergency-medical-services/index.html",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
@@ -137,22 +137,23 @@
     "region": "Central Texas",
     "levels": [
       "EMT",
+      "AEMT",
       "Paramedic"
     ],
-    "schedule": "",
-    "cost": "",
+    "schedule": "EMT is a one-semester, 6-credit certificate offered every fall, spring and 11-week summer. Fall and spring EMT classes usually meet twice a week for 4.5 hours, currently Monday and Wednesday evenings (5:30-10 PM) at Eastview and Tuesday and Thursday evenings at Cypress Creek (Cedar Park); summer classes meet Monday-Wednesday evenings. Fall 2026 EMT enrollment was full, with new applications waitlisted for Spring 2027.",
+    "cost": "ACC lists tuition of $85 per credit hour, including general fees. The EMS FAQ notes insurance fees on EMT courses and estimates equipment at about $50-$75 beyond books.",
     "accreditation": "Accredited by CAAHEP on the recommendation of CoAEMSP.",
-    "phone": "",
-    "website": "https://programs.austincc.edu/school-of-health-sciences/emergency-medical-services-ems-professions/",
+    "phone": "512-223-5700",
+    "website": "https://sites.austincc.edu/health/emsp/",
     "dshs_license": "100265",
     "dshs_rank": "Advanced",
-    "notes": "Special-admissions program with limited availability.",
+    "notes": "Special-admissions program with limited availability. ACC says it offers all three levels: EMT, AEMT and Paramedic. See the Austin-area guide: /texas/austin/",
     "last_checked": "December 2026",
-    "source_url": "https://programs.austincc.edu/school-of-health-sciences/emergency-medical-services-ems-professions/",
+    "source_url": "https://sites.austincc.edu/health/emsp/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "address": "",
-    "lat": 30.2986,
-    "lng": -97.7541
+    "address": "Eastview Campus, 3401 Webberville Rd, Austin, TX 78702 (EMT classes also at Cypress Creek Campus, Cedar Park)",
+    "lat": 30.269437,
+    "lng": -97.706575
   },
   {
     "slug": "navarro-college",
@@ -979,8 +980,8 @@
       "AEMT",
       "Paramedic"
     ],
-    "schedule": "EMT is offered as day, night and online hybrid classes; the EMT page lists January 2027 starts, including a night class (Tue/Thu 6–10 PM, alternating Saturdays) and a day class (Mon/Wed/Fri 9:30 AM–4:30 PM). The FAQ says spring, summer and fall EMT courses are offered annually and paramedic courses have several start dates a year. Approximate lengths listed: EMT day 3.5 months, night about 4.75 months, online 4 months; AEMT 6–7 months; paramedic 12–17 months depending on format.",
-    "cost": "Course costs page lists EMT tuition of $3,250 payable to EMTS Academy, and paramedic tuition of $13,210 (in-person) or $9,722 (hybrid), plus a $75 application fee and separate costs such as books, uniform, parking and exam fees.",
+    "schedule": "EMT is offered as day, night, online hybrid and accelerated in-person classes. January 2027 EMT sections: night (Jan 16-June 30, Tue/Thu 6-10 PM and alternating Saturdays), online hybrid (Jan 16-May 21, in person the last 2 weeks), day (Jan 25-May 8, Mon/Wed/Fri 9:30 AM-4:30 PM) and accelerated (Jan 4-Feb 27, full). Upcoming paramedic courses are hybrid/shift formats starting Jan 23, 2027 (Round Rock) and Apr 10, 2027 (NB). No upcoming AEMT courses were listed.",
+    "cost": "Course costs page lists EMT tuition of $3,250 plus $958.47 in costs paid to others, and paramedic tuition of $13,210 (in person) or $9,722 (hybrid) plus $2,158.48 paid to others. Each course has a $75 application fee.",
     "accreditation": "EMTS Academy and St. David's Round Rock Medical Center Paramedic Program Consortium is accredited by CAAHEP on the recommendation of CoAEMSP.",
     "phone": "(512) 255-3687",
     "website": "https://emtsacademy.com/",
@@ -991,8 +992,8 @@
     "last_checked": "December 2026",
     "source_url": "https://emtsacademy.com/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "lat": 30.5268,
-    "lng": -97.6601
+    "lat": 30.569702,
+    "lng": -97.656228
   },
   {
     "slug": "national-ems-academy-austin",
@@ -1015,8 +1016,8 @@
     "last_checked": "December 2026",
     "source_url": "https://nationalemsacademy.com/programs/texas/emt-program/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "lat": 30.2986,
-    "lng": -97.7541
+    "lat": 30.280408,
+    "lng": -97.666952
   },
   {
     "slug": "lifestart-training",
@@ -1050,8 +1051,8 @@
     "levels": [
       "EMT"
     ],
-    "schedule": "The academy page describes the EMT-Basic course as about 15 weeks, meeting Mondays, Tuesdays and Thursdays about 5:30–9:30 PM, plus Saturdays as needed. The posted Class #30 ran September 9 – December 20, 2026; confirm the next class with the department.",
-    "cost": "Listed course cost $1,850, including tuition, textbook, uniform shirt use, CPR course, drug screen, TB testing and some equipment. NREMT, DSHS and fingerprint fees are extra.",
+    "schedule": "The academy page describes the EMT-Basic course as about 15 weeks, meeting Mondays, Tuesdays and Thursdays about 5:30-9:30 PM, plus Saturdays as needed. The posted Class #30 ran September 9 - December 20, 2026, and its July 31, 2026 application deadline has passed; next class dates: contact the department.",
+    "cost": "Class #30 course cost $1,850, including T-shirt, AHA CPR, drug screen and TB test, stethoscope, BP cuff, penlight and online testing software. NREMT, DSHS and criminal history check fees are extra.",
     "accreditation": "",
     "phone": "(512) 288-5576 ext. 104",
     "website": "https://www.oakhillfire.org/?page_id=325",
@@ -1062,8 +1063,8 @@
     "last_checked": "December 2026",
     "source_url": "https://www.oakhillfire.org/?page_id=325",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "lat": 30.2986,
-    "lng": -97.7541
+    "lat": 30.239418,
+    "lng": -97.919173
   },
   {
     "slug": "lamar-institute-of-technology",
@@ -1634,8 +1635,8 @@
       "EMT",
       "AEMT"
     ],
-    "schedule": "EMR: live/VILT and structured online. EMT: flex cohort and structured online. AEMT: hybrid and structured online.",
-    "cost": "Listed tuition: EMR online $1,000; EMT online $1,900; AEMT hybrid $3,500. The site says tuition is shown for each delivery option.",
+    "schedule": "EMT Flex Cohort: 10 weeks; next start January 25, 2027, then April 5, 2027. Options: evening in person (Tue/Thu 6-10 PM), live online (Tue/Thu 6-10 PM), or a Saturday hybrid meeting in person in San Marcos every Saturday for 10 weeks. Structured Online EMT: up to 6 months, monthly intake. EMR and AEMT are also offered; paramedic is interest-list only.",
+    "cost": "EMT tuition $1,900 for the Flex Cohort and structured online options, plus a $100 application fee; military discount tuition $1,710. Listed tuition: EMR online $1,000; AEMT hybrid $3,500.",
     "accreditation": "",
     "phone": "",
     "website": "https://texasrescuemed.com/",
@@ -1647,8 +1648,8 @@
     "source_url": "https://texasrescuemed.com/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
     "dshs_list": "December 2026",
-    "lat": 29.8724,
-    "lng": -97.936
+    "lat": 29.876729,
+    "lng": -97.935207
   },
   {
     "slug": "texas-public-safety-training-academy",
@@ -1661,20 +1662,20 @@
       "EMT",
       "AEMT"
     ],
-    "schedule": "The site says new cohorts are scheduled regularly and asks students to call for the next start date.",
+    "schedule": "Hybrid EMT: online coursework, 4 in-person skills days in Bastrop and 5 clinical days (140 class hours plus 60 clinical hours); a fully in-person class is also offered. AEMT and EMR/ECA are also offered. The site says new cohorts are scheduled regularly and asks students to call for the next start date.",
     "cost": "",
     "accreditation": "",
     "phone": "(737) 881-8045",
     "website": "https://tpsta.org/",
-    "address": "",
+    "address": "298 Industrial Blvd., Bastrop, TX 78602",
     "dshs_license": "600237",
     "dshs_rank": "Basic",
-    "notes": "A 501(c)(3) nonprofit that describes its focus as affordable training for rural and volunteer departments; the site says it is now enrolling and offers scholarships or tuition assistance to those who qualify.",
+    "notes": "A 501(c)(3) nonprofit that describes its focus as affordable training for rural and volunteer departments; the site says it is now enrolling and offers scholarships or tuition assistance to those who qualify. Contact page lists 298 Industrial Blvd., Bastrop.",
     "last_checked": "December 2026",
     "source_url": "https://tpsta.org/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
-    "lat": 30.1111,
-    "lng": -97.3182
+    "lat": 30.106535,
+    "lng": -97.289275
   },
   {
     "slug": "emsec",
@@ -1793,11 +1794,56 @@
     "address": "",
     "dshs_license": "600097",
     "dshs_rank": "Advanced",
-    "notes": "RC Health Services lists Texas locations in Pearland, Spring, Austin, Irving, Richardson, Fort Worth and San Antonio.",
+    "notes": "RC Health Services lists Texas locations in Pearland, Spring, Austin, Irving, Richardson, Fort Worth and San Antonio. Its Austin Training Center is at 223 W Anderson Ln, Suite A101, Austin, TX 78752; see the Austin listing.",
     "last_checked": "December 2026",
     "source_url": "https://rchealthservices.com/",
     "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
     "lat": 29.5557,
     "lng": -95.323
+  },
+  {
+    "slug": "texas-fire-academy-san-marcos",
+    "name": "Texas Fire Academy (Hays County ESD 3)",
+    "city": "San Marcos",
+    "county": "Hays",
+    "region": "Central Texas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "EMT-Basic in a standard evening classroom format (about 18 weeks; Tuesday, Wednesday and Thursday for 4 hours plus one 8-hour Saturday) or a hybrid format (about 4 months; in-person skills and tests only). 2027 standard dates: Jan 5-Apr 17, May 4-Aug 14 and Aug 17-Dec 11.",
+    "cost": "EMT-Basic tuition $1,800 (starting with Fall EMT252), with a $600 deposit. Hybrid tuition: contact program.",
+    "accreditation": "",
+    "phone": "512-749-1200",
+    "website": "https://www.texasfireacademy.com/index.php/courses/emergency-medical-technician-basic/",
+    "address": "3528 Hunter Road, San Marcos, TX 78666",
+    "dshs_license": "600098",
+    "dshs_rank": "Basic",
+    "notes": "Also runs a two-semester EMT-Basic class for San Marcos High School seniors, free for SMCISD students.",
+    "last_checked": "December 2026",
+    "source_url": "https://www.texasfireacademy.com/index.php/courses/emergency-medical-technician-basic/",
+    "dshs_source": "https://services3.arcgis.com/vljlarU2635mITsl/arcgis/rest/services/EMS_Initial_Education_Programs_August_2022/FeatureServer/14",
+    "lat": 29.831027,
+    "lng": -97.99775
+  },
+  {
+    "slug": "rc-health-services-austin",
+    "name": "RC Health Services - Austin Training Center",
+    "city": "Austin",
+    "county": "Travis",
+    "region": "Central Texas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Austin campus offers online and hybrid EMT courses year-round, with traditional classroom and weekend classes offered periodically. The traditional classroom course meets in person 2-3 times a week for a semester.",
+    "cost": "",
+    "accreditation": "",
+    "phone": "281-416-5939",
+    "website": "https://rchealthservices.com/rc/emt-basic-training-in-austin-tx/",
+    "address": "223 W Anderson Ln, Suite A101, Austin, TX 78752",
+    "notes": "Tuition includes the eBook and audiobook, clinical rotation fees, background check, drug screen, clinical ID badge and liability insurance. Tuition amount: contact program.",
+    "last_checked": "December 2026",
+    "source_url": "https://rchealthservices.com/rc/emt-basic-training-in-austin-tx/",
+    "lat": 30.344863,
+    "lng": -97.707672
   }
 ]
