@@ -15,7 +15,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 3. [DONE 2026-12-28] [Oklahoma] EMT and paramedic programs in Oklahoma City — `/oklahoma/oklahoma-city/`
 4. [DONE 2026-12-29] [New Mexico] EMT and paramedic programs in Albuquerque — `/new-mexico/albuquerque/`
 5. [DONE 2026-12-29] [Arkansas] EMT and paramedic programs in Little Rock and North Little Rock — `/arkansas/little-rock/`
-6. [Texas] EMT and paramedic programs in Bell County (Temple, Killeen)
+6. [DONE 2026-12-29] [Texas] EMT and paramedic programs in Bell County (Temple, Killeen) — /texas/bell-county/
 7. [Louisiana] EMT and paramedic programs in Baton Rouge
 8. [Oklahoma] EMT and paramedic programs in Tulsa
 9. [New Mexico] EMT and paramedic programs in Las Cruces
@@ -35,7 +35,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 23. [Oklahoma] EMT classes in Stillwater and Northeast Oklahoma
 24. [New Mexico] EMT classes in Roswell and Southeast New Mexico
 25. [Arkansas] EMT classes in Hot Springs
-26. [Texas] EMT classes in Temple and Killeen
+26. [SKIP - duplicate of Bell County] [Texas] EMT classes in Temple and Killeen — covered by /texas/bell-county/
 27. [Louisiana] EMT classes in Lake Charles and Southwest Louisiana
 28. [Oklahoma] EMT classes in the Oklahoma Panhandle and Northwest Oklahoma
 29. [New Mexico] EMT classes in Gallup, Taos and northern New Mexico
