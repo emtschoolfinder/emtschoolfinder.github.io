@@ -343,7 +343,7 @@
       ]
     ],
     "state": "oklahoma",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/oklahoma/programs/",
@@ -366,7 +366,7 @@
     ],
     "programs": "all",
     "state": "oklahoma",
-    "lastmod": "2026-12-28"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/oklahoma/oklahoma-city/",
@@ -393,6 +393,32 @@
     ],
     "state": "oklahoma",
     "lastmod": "2026-12-29"
+  },
+  {
+    "path": "/oklahoma/tulsa/",
+    "title": "EMT & Paramedic Programs in Tulsa, OK | EMTSchoolFinder",
+    "description": "Compare EMT and paramedic training in Tulsa and Owasso at Tulsa Tech, Tulsa Community College and paid EMSA Advantage, plus nearby Bartlesville, with schedules, published costs and admission steps.",
+    "content": "content/oklahoma-tulsa.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/oklahoma/",
+        "Oklahoma EMS Guide"
+      ],
+      [
+        "/oklahoma/programs/",
+        "Oklahoma Programs"
+      ],
+      [
+        "/oklahoma/tulsa/",
+        "Tulsa"
+      ]
+    ],
+    "state": "oklahoma",
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/new-mexico/",

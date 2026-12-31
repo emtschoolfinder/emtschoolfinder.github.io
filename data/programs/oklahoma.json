@@ -96,17 +96,18 @@
     "county": "Washington",
     "region": "Northeast Oklahoma",
     "levels": [
-      "EMT"
+      "EMT",
+      "Paramedic"
     ],
-    "schedule": "",
+    "schedule": "Adult EMT: 256 hours; posted class runs October 19, 2026–June 30, 2027, Monday and Tuesday 6–10 p.m. Adult paramedic: 1,250 hours; next class listed for July 2027, Tuesday, Thursday and Saturday.",
     "cost": "",
-    "accreditation": "",
-    "phone": "",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "918-331-3333",
     "website": "https://tricountytech.edu/program/emt/",
     "source_url": "https://tricountytech.edu/program/emt/",
     "notes": "Clinical training through Bartlesville Ambulance and Jane Phillips Medical Center Emergency Room is included.",
     "address": "6101 SE Nowata Rd, Bartlesville, OK 74006",
-    "last_checked": "December 2026",
+    "last_checked": "December 31, 2026",
     "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
     "lat": 36.7377,
     "lng": -95.9485
@@ -294,42 +295,44 @@
     "county": "Tulsa",
     "region": "Tulsa area",
     "levels": [
+      "EMT",
       "Paramedic"
     ],
-    "schedule": "The AAS is listed as 5 semesters full-time.",
-    "cost": "",
-    "accreditation": "",
-    "phone": "",
+    "schedule": "EMT course EMSP 1119 is offered in fall and spring. Paramedic AAS: 60 credit hours, 5 semesters full-time. Paramedic certificate also offered. Paramedic application deadline: June 1.",
+    "cost": "2026–27 tuition $116.55 per credit hour for Oklahoma residents and $341.55 for nonresidents, plus fees. TCC links a 2025–2026 cost sheet estimating about $11,246.20 total for the in-state paramedic degree.",
+    "accreditation": "Paramedic degree and certificate accredited by CAAHEP on the recommendation of CoAEMSP; TCC lists the status as initial accreditation.",
+    "phone": "918-595-4746",
     "website": "https://www.tulsacc.edu/academics/programs-courses/healthcare-specialist-paramedic",
     "source_url": "https://www.tulsacc.edu/academics/programs-courses/healthcare-specialist-paramedic",
-    "notes": "",
-    "address": "3727 E Apache St, Tulsa, OK 74147",
-    "last_checked": "December 2026",
+    "notes": "Paramedic applicants must hold current NREMT EMT certification. TCC also offers a Fire & Emergency Medical Services certificate and degree.",
+    "address": "Northeast Campus, 3727 East Apache Street, Tulsa, OK 74115",
+    "last_checked": "December 31, 2026",
     "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
-    "lat": 36.1279,
-    "lng": -95.9023
+    "lat": 36.193605,
+    "lng": -95.938206
   },
   {
     "slug": "tulsa-technology-center",
-    "name": "Tulsa Technology Center – EMT",
-    "city": "Tulsa",
+    "name": "Tulsa Technology Center – EMT and Paramedic",
+    "city": "Owasso",
     "county": "Tulsa",
     "region": "Tulsa area",
     "levels": [
-      "EMT"
+      "EMT",
+      "Paramedic"
     ],
-    "schedule": "Evening options are listed on the program page.",
-    "cost": "",
-    "accreditation": "",
-    "phone": "",
-    "website": "https://tulsatech.edu/full-time-programs/health-science/emergency-medical-technician/",
-    "source_url": "https://tulsatech.edu/full-time-programs/health-science/emergency-medical-technician/",
-    "notes": "",
-    "address": "3850 N Peoria Ave, Tulsa, OK 74106",
-    "last_checked": "December 2026",
+    "schedule": "Adult EMT: day and evening classes of 3–5 months starting in August, January or May. Paramedic: 12-month day class starting in August, or 15-month evening class starting in January.",
+    "cost": "2026–27: EMT tuition $1,024 plus $64 technology fee, about $378 for books and about $705 for tools, supplies and certifications. Paramedic tuition $5,120 plus $320 technology fee, about $1,038 for books and about $1,095.40 for tools, supplies and certifications.",
+    "accreditation": "Paramedic program lists CAAHEP and CoAEMSP. EMT program lists Oklahoma Department of Career and Technology Education and Oklahoma State Department of Health/EMS.",
+    "phone": "918-828-5000",
+    "website": "https://tulsatech.edu/full-time-programs-26-27/health-science/emergency-medical-technician/",
+    "source_url": "https://tulsatech.edu/full-time-programs-26-27/health-science/emergency-medical-technician/",
+    "notes": "Adult EMT and paramedic programs are at the Owasso Campus. Paramedic applicants must hold current NREMT-B certification. Tulsa Tech also offers a separate EMR/EMT program for high school seniors.",
+    "address": "Owasso Campus, 10800 North 137th East Avenue, Owasso, OK 74055",
+    "last_checked": "December 31, 2026",
     "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
-    "lat": 36.1279,
-    "lng": -95.9023
+    "lat": 36.3132,
+    "lng": -95.818408
   },
   {
     "slug": "eastern-oklahoma-county-technology-center",
@@ -443,5 +446,27 @@
     "state_list_note": "Confirmed on EMSA's own website.",
     "lat": 35.4671,
     "lng": -97.5137
+  },
+  {
+    "slug": "emsa-advantage-tulsa",
+    "name": "EMSA Advantage – Paid EMT Training (Tulsa)",
+    "city": "Tulsa",
+    "county": "Tulsa",
+    "region": "Tulsa area",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "Full-time, 16-week paid program in partnership with Oklahoma State University. Next class begins February 15, 2027; applications close January 23.",
+    "cost": "No tuition or school-related out-of-pocket expenses; exam costs are paid and uniforms are provided.",
+    "accreditation": "",
+    "phone": "918-596-3100",
+    "website": "https://joinemsa.com/emsa-advantage/",
+    "source_url": "https://joinemsa.com/emsa-advantage/",
+    "notes": "Employment pathway only. Trainees sign a contract to work full time for EMSA for 18 months after training. Applicants must be at least 18, have a high school diploma or GED equivalent, and have held a valid driver's license for at least two years. Address is EMSA's Tulsa office; confirm the training location with EMSA.",
+    "address": "1417 N. Lansing Ave., Tulsa, OK 74106",
+    "last_checked": "December 31, 2026",
+    "state_list_note": "Confirmed on EMSA's own website.",
+    "lat": 36.175477,
+    "lng": -95.980552
   }
 ]
