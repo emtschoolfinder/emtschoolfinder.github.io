@@ -23,7 +23,7 @@
         "Texas EMS Guide"
       ]
     ],
-    "lastmod": "2026-12-29",
+    "lastmod": "2026-12-31",
     "state": "texas"
   },
   {
@@ -46,8 +46,30 @@
       ]
     ],
     "programs": "all",
-    "lastmod": "2026-12-29",
+    "lastmod": "2026-12-31",
     "state": "texas"
+  },
+  {
+    "path": "/texas/how-to-get-emt-license/",
+    "title": "How to Get Your EMT License in Texas | EMTSchoolFinder",
+    "description": "A free, school-neutral guide to Texas EMT certification: eligibility, EMS levels, approved courses, NREMT exams, DSHS application, fees, renewal and reciprocity.",
+    "content": "content/texas-how-to-get-emt-license.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/texas/",
+        "Texas EMS Guide"
+      ],
+      [
+        "/texas/how-to-get-emt-license/",
+        "How to Get Your EMT License in Texas"
+      ]
+    ],
+    "state": "texas",
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/texas/mclennan-county/",
@@ -73,7 +95,7 @@
       ]
     ],
     "state": "texas",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/texas/austin/",
@@ -99,7 +121,7 @@
       ]
     ],
     "state": "texas",
-    "lastmod": "2026-12-29"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/texas/bell-county/",
@@ -125,7 +147,7 @@
       ]
     ],
     "state": "texas",
-    "lastmod": "2026-12-29"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/about/",
