@@ -16,7 +16,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 4. [DONE 2026-12-29] [New Mexico] EMT and paramedic programs in Albuquerque — `/new-mexico/albuquerque/`
 5. [DONE 2026-12-29] [Arkansas] EMT and paramedic programs in Little Rock and North Little Rock — `/arkansas/little-rock/`
 6. [DONE 2026-12-29] [Texas] EMT and paramedic programs in Bell County (Temple, Killeen) — /texas/bell-county/
-7. [Louisiana] EMT and paramedic programs in Baton Rouge
+7. [DONE 2026-12-30] [Louisiana] EMT and paramedic programs in Baton Rouge — `/louisiana/baton-rouge/`
 8. [Oklahoma] EMT and paramedic programs in Tulsa
 9. [New Mexico] EMT and paramedic programs in Las Cruces
 10. [Arkansas] EMT and paramedic programs in Northwest Arkansas (Bentonville, Rogers, Fayetteville, Siloam Springs)

@@ -228,7 +228,7 @@
       ]
     ],
     "state": "louisiana",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-30"
   },
   {
     "path": "/louisiana/programs/",
@@ -251,7 +251,7 @@
     ],
     "programs": "all",
     "state": "louisiana",
-    "lastmod": "2026-12-27"
+    "lastmod": "2026-12-30"
   },
   {
     "path": "/louisiana/new-orleans/",
@@ -278,6 +278,32 @@
     ],
     "state": "louisiana",
     "lastmod": "2026-12-27"
+  },
+  {
+    "path": "/louisiana/baton-rouge/",
+    "title": "EMT & Paramedic Programs in Baton Rouge, LA | EMTSchoolFinder",
+    "description": "Compare EMT, AEMT and paramedic training in Baton Rouge, Louisiana: National EMS Academy, South Louisiana Community College, FETA and Baton Rouge Fire Department, with formats and costs.",
+    "content": "content/louisiana-baton-rouge.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/louisiana/",
+        "Louisiana EMS Guide"
+      ],
+      [
+        "/louisiana/programs/",
+        "Louisiana Programs"
+      ],
+      [
+        "/louisiana/baton-rouge/",
+        "Baton Rouge"
+      ]
+    ],
+    "state": "louisiana",
+    "lastmod": "2026-12-30"
   },
   {
     "path": "/oklahoma/",
