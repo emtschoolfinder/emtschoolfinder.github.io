@@ -18,7 +18,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 6. [DONE 2026-12-29] [Texas] EMT and paramedic programs in Bell County (Temple, Killeen) — /texas/bell-county/
 7. [DONE 2026-12-30] [Louisiana] EMT and paramedic programs in Baton Rouge — `/louisiana/baton-rouge/`
 8. [DONE 2026-12-31] [Oklahoma] EMT and paramedic programs in Tulsa — `/oklahoma/tulsa/`
-9. [New Mexico] EMT and paramedic programs in Las Cruces
+9. [DONE 2026-12-31] [New Mexico] EMT and paramedic programs in Las Cruces — `/new-mexico/las-cruces/`
 10. [Arkansas] EMT and paramedic programs in Northwest Arkansas (Bentonville, Rogers, Fayetteville, Siloam Springs)
 11. [Texas] EMS training near Hill County and Bosque County (nearest verified programs: Hill College, McLennan Community College, Xtreme Education)
 12. [Louisiana] EMT and paramedic programs in Lafayette and Acadiana

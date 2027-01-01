@@ -436,7 +436,7 @@
       ]
     ],
     "state": "new-mexico",
-    "lastmod": "2026-12-29"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/new-mexico/programs/",
@@ -459,7 +459,7 @@
     ],
     "programs": "all",
     "state": "new-mexico",
-    "lastmod": "2026-12-29"
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/new-mexico/albuquerque/",
@@ -486,6 +486,32 @@
     ],
     "state": "new-mexico",
     "lastmod": "2026-12-29"
+  },
+  {
+    "path": "/new-mexico/las-cruces/",
+    "title": "EMT & Paramedic Programs in Las Cruces, NM | EMTSchoolFinder",
+    "description": "Compare Las Cruces EMT and paramedic training at Doña Ana Community College and the paid Las Cruces Fire Department academy, plus nearby Alamogordo and El Paso, with costs, requirements and next steps.",
+    "content": "content/new-mexico-las-cruces.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/new-mexico/",
+        "New Mexico EMS Guide"
+      ],
+      [
+        "/new-mexico/programs/",
+        "New Mexico Programs"
+      ],
+      [
+        "/new-mexico/las-cruces/",
+        "Las Cruces"
+      ]
+    ],
+    "state": "new-mexico",
+    "lastmod": "2026-12-31"
   },
   {
     "path": "/arkansas/",
