@@ -839,5 +839,31 @@
     ],
     "state": "arkansas",
     "lastmod": "2027-01-01"
+  },
+  {
+    "path": "/arkansas/fort-smith/",
+    "title": "EMT Classes in Fort Smith & the Arkansas River Valley | EMTSchoolFinder",
+    "description": "Compare EMT and paramedic training in Fort Smith and the Arkansas River Valley, including UAFS, ATU-Ozark and Morrilton, with formats, published costs and licensing steps.",
+    "content": "content/arkansas-fort-smith.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/arkansas/",
+        "Arkansas EMS Guide"
+      ],
+      [
+        "/arkansas/programs/",
+        "Arkansas Programs"
+      ],
+      [
+        "/arkansas/fort-smith/",
+        "Fort Smith & River Valley"
+      ]
+    ],
+    "state": "arkansas",
+    "lastmod": "2027-01-01"
   }
 ]

@@ -29,7 +29,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 17. [DONE 2027-01-01] [Louisiana] EMT and paramedic programs in Shreveport and Bossier City
 18. [DONE 2027-01-01] [Oklahoma] EMT classes in Lawton and Southwest Oklahoma
 19. [DONE 2027-01-01] [New Mexico] EMT classes in Farmington and Northwest New Mexico
-20. [Arkansas] EMT classes in Fort Smith and the River Valley
+20. [DONE 2027-01-01] [Arkansas] EMT classes in Fort Smith and the River Valley
 21. [Texas] EMT classes in Waco
 22. [Louisiana] EMT and paramedic programs in Monroe and West Monroe
 23. [Oklahoma] EMT classes in Stillwater and Northeast Oklahoma
@@ -108,7 +108,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 - Louisiana: the Bureau of EMS approved-program search is behind the BEMS IMS login. Ask the Bureau for a public list of approved education programs, then verify programs not yet listed, such as Baton Rouge Community College.
 - Oklahoma: the OSDH training program list we could find is from 2020. Ask the EMS Division for a current list, and verify the technology centers not yet listed (for example Central Tech, Meridian Tech, Northeast Tech, Autry Tech, Moore Norman Tech, Canadian Valley Tech).
 - New Mexico: check whether more colleges offer EMS courses approved through the EMS Bureau or the UNM EMS Academy.
-- Arkansas: verify the remaining training sites on the ADH 2026 list, such as UA Fort Smith, UA Community College at Morrilton, Pafford EMS Academy, LifeNet, ProMed TEC and Saline Memorial Hospital.
+- Arkansas: verify the remaining training sites on the ADH 2026 list, such as Pafford EMS Academy, LifeNet, ProMed TEC and Saline Memorial Hospital.
 
 ## Texas follow-ups from the EMT City comparison (checked December 26, 2026)
 

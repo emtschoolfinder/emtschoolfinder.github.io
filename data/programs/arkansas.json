@@ -126,13 +126,13 @@
       "EMT",
       "Paramedic"
     ],
-    "schedule": "",
-    "cost": "",
+    "schedule": "Paramedic program: traditional lecture with lab and preparation at home. Paramedic applications accepted June 1 through October 1. Class meeting times: Contact program.",
+    "cost": "2026-2027 general campus estimate: $4,849.44 per year for Ozark tuition and mandatory fees at 12 hours per term; not a program-specific total. Basic EMT course (EMTP 1007) lists an additional $66 malpractice insurance fee and $227.50 allied health fee.",
     "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
     "phone": "479-508-8500",
     "website": "https://www.atu.edu/ozark/degrees/paramedic-emergency-medical-services.php",
     "source_url": "https://www.atu.edu/ozark/degrees/paramedic-emergency-medical-services.php",
-    "notes": "Offers a Basic EMT Certificate of Proficiency, a Paramedic/EMS Technical Certificate and a Paramedic/EMS AAS.",
+    "notes": "Offers a Basic EMT Certificate of Proficiency (7 credit hours), a Paramedic/EMS Technical Certificate (45 credit hours) and a Paramedic/EMS AAS (60 credit hours).",
     "address": "1700 Helberg Lane, Ozark, AR 72949",
     "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
@@ -285,15 +285,15 @@
     "levels": [
       "EMT"
     ],
-    "schedule": "",
-    "cost": "",
+    "schedule": "128 hours of instruction and clinical experience; 8 technical college credit hours. Class meeting times: Contact program.",
+    "cost": "2026-2027 tuition per credit hour: $92 in-district, $106 in-state out-of-district, $116 out-of-state. Mandatory per-credit-hour fees listed total $80, plus a $90 EMT insurance fee and a $500 EMT program kit fee.",
     "accreditation": "",
-    "phone": "",
+    "phone": "479-394-7622",
     "website": "https://www.uarichmountain.edu/certificates/emt.html",
     "source_url": "https://www.uarichmountain.edu/certificates/emt.html",
-    "notes": "",
+    "notes": "The college identifies the EMT credit hours as technical, not college transfer credit.",
     "address": "1100 College Drive, Mena, AR 71953",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 34.5808,
     "lng": -94.2371
@@ -642,18 +642,19 @@
     "county": "Conway",
     "region": "Central Arkansas",
     "levels": [
+      "EMR",
       "EMT",
       "Paramedic"
     ],
-    "schedule": "",
+    "schedule": "EMT and paramedic courses combine classroom and ambulance clinical hours. Class meeting times: Contact program.",
     "cost": "",
     "accreditation": "",
     "phone": "",
     "website": "https://medtechems.com/emt-training/",
     "source_url": "https://medtechems.com/emt-training/",
-    "notes": "MedTech says its EMT classes are offered through a partnership with the University of Arkansas Community College at Morrilton, which is also on the state list.",
+    "notes": "MedTech says its EMT classes are offered through a partnership with the University of Arkansas Community College at Morrilton, which is also on the state list. MedTech's website also describes Medical First Responder and Emergency Medical Responder training. The ADH 2026 list shows AEMT as the highest level for MedTech's training site; confirm which courses are currently offered.",
     "address": "10 Medical Services Dr, Morrilton, AR 72110",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.1555,
     "lng": -92.7389
@@ -668,7 +669,7 @@
       "EMT"
     ],
     "schedule": "On-campus 8-credit-hour EMT-Basic certificate. Class meeting times: contact program.",
-    "cost": "2026-2027 in-state tuition and mandatory fees: $334.50 per credit hour, plus $73 per semester. Course fees: contact program.",
+    "cost": "2026-2027 in-state and border-state (including Oklahoma) tuition and mandatory fees: $334.50 per credit hour, plus $73 per semester. Other out-of-state: $506.50 per credit hour, plus $73 per semester. Course fees: Contact program.",
     "accreditation": "",
     "phone": "479-788-7864",
     "website": "https://uafs.edu/programs/certificates-of-proficiency/emergency-medical-technology.php",
@@ -679,5 +680,27 @@
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.3839,
     "lng": -94.3736
+  },
+  {
+    "slug": "ua-community-college-morrilton",
+    "name": "University of Arkansas Community College at Morrilton – Emergency Medical Technician",
+    "city": "Morrilton",
+    "county": "Conway",
+    "region": "Central Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "8-credit-hour course with a minimum of 120 contact hours of lecture and 48 hours of clinical practice. Class meeting times: Contact program.",
+    "cost": "2026-2027 tuition per credit hour: $130 Conway County residents, $140 other Arkansas residents, $190 out-of-state, plus $47 per credit hour in mandatory fees. EMT course fees: $100 lab fee and $42 malpractice insurance fee.",
+    "accreditation": "",
+    "phone": "800-264-1094",
+    "website": "https://www.uaccm.edu/academics/degree_prog/emt.html",
+    "source_url": "https://www.uaccm.edu/academics/degree_prog/emt.html",
+    "notes": "MedTech EMS says it offers EMT classes through a partnership with this college. The college's accreditation page shows an EMT approval end date of October 31, 2026; confirm current approval with the college.",
+    "address": "1537 University Blvd., Morrilton, AR 72110",
+    "last_checked": "2027-01-01",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.1723,
+    "lng": -92.7292
   }
 ]
