@@ -241,14 +241,14 @@
       "Paramedic"
     ],
     "schedule": "EMT is offered every semester. Day cohort meets Monday through Thursday, 9:30 to 11:30 a.m.; hybrid cohort meets Thursdays, 5:30 to 9:30 p.m.; Natchitoches cohort meets Mondays and Tuesdays, 5:30 to 9:30 p.m. Paramedic: one cohort a year, beginning in January; the next hybrid cohort begins January 2027.",
-    "cost": "",
+    "cost": "2026-2027: $138.95 tuition per credit hour, plus mandatory fees and BPCC Book Pass ($29.50 per credit hour unless you opt out). EMT certificate is 9 credit hours.",
     "accreditation": "",
     "phone": "",
     "website": "https://www.bpcc.edu/academics/nursing-and-allied-health/emergency-medical-technician/index",
     "source_url": "https://www.bpcc.edu/academics/nursing-and-allied-health/emergency-medical-technician/index",
     "notes": "The BPCC catalog lists an Advanced Emergency Medical Technician certificate. Paramedic clinical cohorts include day, evening, on-campus and off-campus options.",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
     "lat": 32.5237,
     "lng": -93.6554
@@ -297,5 +297,28 @@
     "address": "",
     "last_checked": "2027-01-01",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
+  },
+  {
+    "slug": "southern-university-shreveport",
+    "name": "Southern University at Shreveport – EMT Basic and Paramedic",
+    "city": "Shreveport",
+    "county": "Caddo",
+    "region": "Northwest Louisiana",
+    "levels": [
+      "EMT",
+      "Paramedic"
+    ],
+    "schedule": "EMT-Basic: one semester; day classes start every spring and fall, night classes start only in spring; no summer classes; classes meet two days a week plus a third lab day as needed. Paramedic: 16 months, evening classes 2-3 meetings per week, new classes every fall and spring.",
+    "cost": "",
+    "accreditation": "SUSLA's program page says the paramedic program is under a Letter of Review with CoAEMSP and CAAHEP; a July 2025 local news report said it had been initially accredited for 5 years. Confirm current status with SUSLA.",
+    "phone": "318-670-9567",
+    "website": "https://www.susla.edu/subhome/157",
+    "source_url": "https://www.susla.edu/page/emtbasic-program-information",
+    "notes": "EMT-Basic students must be 18 or older and have a Louisiana driver's license. Paramedic students must be an EMT-Basic in good standing with the State of Louisiana; SUSLA says paramedic tuition and fees include mandated books, school fees and lab fees.",
+    "address": "3050 Martin Luther King Jr. Dr., Shreveport, LA 71107",
+    "last_checked": "2027-01-01",
+    "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
+    "lat": 32.5356,
+    "lng": -93.7972
   }
 ]

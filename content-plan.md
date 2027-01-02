@@ -26,7 +26,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 14. [DONE 2027-01-01] [New Mexico] EMT and paramedic programs in Santa Fe
 15. [DONE 2027-01-01] [Arkansas] EMT and paramedic programs in Jonesboro and Northeast Arkansas
 16. [DONE 2027-01-01] [Texas] EMS training near Coryell County (nearest verified programs: Central Texas College, Temple College)
-17. [Louisiana] EMT and paramedic programs in Shreveport and Bossier City
+17. [DONE 2027-01-01] [Louisiana] EMT and paramedic programs in Shreveport and Bossier City
 18. [Oklahoma] EMT classes in Lawton and Southwest Oklahoma
 19. [New Mexico] EMT classes in Farmington and Northwest New Mexico
 20. [Arkansas] EMT classes in Fort Smith and the River Valley
