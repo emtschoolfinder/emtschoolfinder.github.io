@@ -529,7 +529,7 @@
       ]
     ],
     "state": "arkansas",
-    "lastmod": "2026-12-29"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/arkansas/programs/",
@@ -552,7 +552,7 @@
     ],
     "programs": "all",
     "state": "arkansas",
-    "lastmod": "2026-12-29"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/arkansas/little-rock/",
@@ -579,5 +579,31 @@
     ],
     "state": "arkansas",
     "lastmod": "2026-12-29"
+  },
+  {
+    "path": "/arkansas/northwest-arkansas/",
+    "title": "EMT & Paramedic Programs in Northwest Arkansas | EMTSchoolFinder",
+    "description": "Compare EMT and paramedic training in Northwest Arkansas: NWACC in Bentonville and John Brown University in Siloam Springs, plus nearby ATU-Ozark and UA Fort Smith, with schedules, published costs and licensing steps.",
+    "content": "content/arkansas-northwest-arkansas.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/arkansas/",
+        "Arkansas EMS Guide"
+      ],
+      [
+        "/arkansas/programs/",
+        "Arkansas Programs"
+      ],
+      [
+        "/arkansas/northwest-arkansas/",
+        "Northwest Arkansas"
+      ]
+    ],
+    "state": "arkansas",
+    "lastmod": "2027-01-01"
   }
 ]

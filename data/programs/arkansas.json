@@ -81,15 +81,15 @@
       "EMT",
       "Paramedic"
     ],
-    "schedule": "",
-    "cost": "",
-    "accreditation": "",
-    "phone": "479-619-4251",
+    "schedule": "EMR is two courses taken in the same semester. EMT-Basic is 8 credit hours, completed in one to two semesters, and requires the EMR course first. EMT application deadlines: fall, last Friday in July; spring, first Monday in January; summer, first Monday in May. Paramedic AAS is 63 credit hours; traditional cohort applications run January 1 to the first Monday in March, and WWW (hybrid) cohort applications run September 1 to the first Monday in November.",
+    "cost": "EMT extras listed by NWACC: $90 state and national board exam fee, $35 Department of Health background check, lab coat $5 rental or $35 purchase. Tuition: contact program.",
+    "accreditation": "NWACC says its paramedic science program is accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "479-619-4255",
     "website": "https://www.nwacc.edu/academicdivisions/healthprofessions/emergencymedicalservices/",
     "source_url": "https://www.nwacc.edu/academicdivisions/healthprofessions/emergencymedicalservices/",
-    "notes": "",
+    "notes": "NWACC also offers a free high school concurrent EMT course at Don Tyson School of Innovation in Springdale. Paramedic applicants generally need NWACC's EMT Internship course unless they have worked for an ambulance service for at least one year.",
     "address": "1 College Drive, Bentonville, AR 72712",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 36.3527,
     "lng": -94.2312
@@ -111,7 +111,7 @@
     "source_url": "https://www.jbu.edu/on-campus-undergraduate/community-education/",
     "notes": "JBU says its EMT program is accredited by the Arkansas Department of Health Section of EMS. Students must be 18.",
     "address": "2000 W University St, Siloam Springs, AR 72761",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 36.1846,
     "lng": -94.5315
@@ -134,7 +134,7 @@
     "source_url": "https://www.atu.edu/ozark/degrees/paramedic-emergency-medical-services.php",
     "notes": "Offers a Basic EMT Certificate of Proficiency, a Paramedic/EMS Technical Certificate and a Paramedic/EMS AAS.",
     "address": "1700 Helberg Lane, Ozark, AR 72949",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.5019,
     "lng": -93.8484
@@ -657,5 +657,27 @@
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.1555,
     "lng": -92.7389
+  },
+  {
+    "slug": "ua-fort-smith",
+    "name": "University of Arkansas – Fort Smith – Emergency Medical Technology (EMT)",
+    "city": "Fort Smith",
+    "county": "Sebastian",
+    "region": "Western Arkansas",
+    "levels": [
+      "EMT"
+    ],
+    "schedule": "On-campus 8-credit-hour EMT-Basic certificate. Class meeting times: contact program.",
+    "cost": "2026-2027 in-state tuition and mandatory fees: $334.50 per credit hour, plus $73 per semester. Course fees: contact program.",
+    "accreditation": "",
+    "phone": "479-788-7864",
+    "website": "https://uafs.edu/programs/certificates-of-proficiency/emergency-medical-technology.php",
+    "source_url": "https://uafs.edu/programs/certificates-of-proficiency/emergency-medical-technology.php",
+    "notes": "Admission requirements include a high school diploma or GED, being at least 18 at the time of National Registry/state testing, and current BLS certification. UAFS also offers a high school EMS program through its Western Arkansas Technical Center at Peak Innovation Center.",
+    "address": "5210 Grand Avenue, Fort Smith, AR 72904",
+    "last_checked": "2027-01-01",
+    "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
+    "lat": 35.3839,
+    "lng": -94.3736
   }
 ]
