@@ -141,18 +141,20 @@
     "county": "Comanche",
     "region": "Southwest Oklahoma",
     "levels": [
+      "EMR",
       "EMT",
-      "AEMT"
+      "AEMT",
+      "Paramedic"
     ],
-    "schedule": "The EMT course is blended, combining online coursework with in-person instruction, skills practice and clinical training.",
-    "cost": "AEMT: $1,599 listed on the program page. EMT: contact program.",
-    "accreditation": "",
-    "phone": "",
+    "schedule": "EMT is blended, combining online coursework with in-person instruction, skills practice and clinical training. Paramedic program begins in January. EMT start dates: contact program.",
+    "cost": "EMT cost sheet: $625 tuition plus $220 textbooks, about $200 clinical uniforms and $98 NREMT exam, $1,143 total. AEMT: $1,599. Paramedic: $3,503 tuition, $1,402 paramedic fees and $385 miscellaneous expenses. Out-of-district adults pay an extra $1,000.",
+    "accreditation": "Paramedic program accredited by CAAHEP on the recommendation of CoAEMSP.",
+    "phone": "580-250-5535",
     "website": "https://www.greatplains.edu/emergency-medical-services",
     "source_url": "https://www.greatplains.edu/emergency-medical-services",
-    "notes": "",
+    "notes": "Great Plains says training is provided there for all four certification levels. Paramedic applicants must show proof of EMT or AEMT licensure.",
     "address": "4500 SW Lee Blvd, Lawton, OK 73505",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
     "lat": 34.6192,
     "lng": -98.4211
@@ -174,7 +176,7 @@
     "source_url": "https://www.sotech.edu/workforce/trainings/short-term-health",
     "notes": "",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed on the Oklahoma State Department of Health list \"Oklahoma Licensed EMS Training Programs\" (PDF last modified October 2020).",
     "lat": 34.1965,
     "lng": -97.1318
