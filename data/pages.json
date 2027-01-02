@@ -514,7 +514,7 @@
       ]
     ],
     "state": "new-mexico",
-    "lastmod": "2026-12-31"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/new-mexico/programs/",
@@ -537,7 +537,7 @@
     ],
     "programs": "all",
     "state": "new-mexico",
-    "lastmod": "2026-12-31"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/new-mexico/albuquerque/",
@@ -590,6 +590,32 @@
     ],
     "state": "new-mexico",
     "lastmod": "2026-12-31"
+  },
+  {
+    "path": "/new-mexico/santa-fe/",
+    "title": "EMT & Paramedic Programs in Santa Fe, NM | EMTSchoolFinder",
+    "description": "Compare EMT, AEMT and paramedic training in Santa Fe at Santa Fe Community College's EMS Institute, plus nearby options at Luna Community College, CNM and the UNM EMS Academy, with tuition rates and licensing steps.",
+    "content": "content/new-mexico-santa-fe.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/new-mexico/",
+        "New Mexico EMS Guide"
+      ],
+      [
+        "/new-mexico/programs/",
+        "New Mexico Programs"
+      ],
+      [
+        "/new-mexico/santa-fe/",
+        "Santa Fe"
+      ]
+    ],
+    "state": "new-mexico",
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/arkansas/",
