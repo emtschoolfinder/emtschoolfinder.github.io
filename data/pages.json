@@ -46,7 +46,7 @@
       ]
     ],
     "programs": "all",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "state": "texas"
   },
   {
@@ -148,6 +148,32 @@
     ],
     "state": "texas",
     "lastmod": "2026-12-31"
+  },
+  {
+    "path": "/texas/hill-bosque-counties/",
+    "title": "EMS Training near Hill County & Bosque County, TX | EMTSchoolFinder",
+    "description": "Compare EMT, AEMT and paramedic training near Hill County and Bosque County, Texas: Hill College, Xtreme Education in West and McLennan Community College in Waco, with published costs, a Hill County EMT scholarship fund and next steps.",
+    "content": "content/texas-hill-bosque-counties.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/texas/",
+        "Texas EMS Guide"
+      ],
+      [
+        "/texas/programs/",
+        "Texas Programs"
+      ],
+      [
+        "/texas/hill-bosque-counties/",
+        "Hill & Bosque Counties"
+      ]
+    ],
+    "state": "texas",
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/about/",
