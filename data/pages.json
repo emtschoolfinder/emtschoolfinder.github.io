@@ -395,7 +395,7 @@
       ]
     ],
     "state": "oklahoma",
-    "lastmod": "2026-12-31"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/oklahoma/programs/",
@@ -418,7 +418,7 @@
     ],
     "programs": "all",
     "state": "oklahoma",
-    "lastmod": "2026-12-31"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/oklahoma/oklahoma-city/",
@@ -471,6 +471,32 @@
     ],
     "state": "oklahoma",
     "lastmod": "2026-12-31"
+  },
+  {
+    "path": "/oklahoma/norman-moore/",
+    "title": "EMT Classes near Norman & Moore, OK | EMTSchoolFinder",
+    "description": "Compare EMT training near Norman and Moore, Oklahoma: Mid-America Technology Center in Wayne, Gordon Cooper Technology Center in Shawnee, and Oklahoma City Community College, with schedules, published costs and licensing steps.",
+    "content": "content/oklahoma-norman-moore.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/oklahoma/",
+        "Oklahoma EMS Guide"
+      ],
+      [
+        "/oklahoma/programs/",
+        "Oklahoma Programs"
+      ],
+      [
+        "/oklahoma/norman-moore/",
+        "Norman & Moore"
+      ]
+    ],
+    "state": "oklahoma",
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/new-mexico/",
