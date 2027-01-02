@@ -381,7 +381,7 @@
     "source_url": "https://www.blackrivertech.edu/workforce-training/workforce-classes/regularly-scheduled-course-list/emt-noncredit",
     "notes": "Workforce EMT class; students can ask about converting it to college credit.",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 36.2634,
     "lng": -90.9712
@@ -404,7 +404,7 @@
     "source_url": "https://www.anc.edu/allied-health/emergency-medical",
     "notes": "",
     "address": "2501 S Division St, Blytheville, AR 72315",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.9341,
     "lng": -89.9051
@@ -427,7 +427,7 @@
     "source_url": "https://www.nyit.edu/medicine/college-of-osteopathic-medicine/arkansas/community-engagement/emergency-medical-services-program/",
     "notes": "NYIT took over the EMT and paramedic programs previously run by Arkansas State University in Jonesboro. The state list still names the site \"Arkansas State University - Jonesboro\".",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.8198,
     "lng": -90.679
@@ -449,7 +449,7 @@
     "source_url": "https://mediconeace.com/programs/",
     "notes": "",
     "address": "6007 Dalton Farmer Dr, Jonesboro, AR 72404",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.8198,
     "lng": -90.679
@@ -463,15 +463,15 @@
     "levels": [
       "EMT"
     ],
-    "schedule": "The EMT Certificate of Proficiency is one semester.",
+    "schedule": "The EMT Certificate of Proficiency is one semester, offered in summer at the Newport location.",
     "cost": "",
     "accreditation": "",
     "phone": "",
     "website": "https://www.asun.edu/programs/emergency_medical_technician.php",
     "source_url": "https://www.asun.edu/programs/emergency_medical_technician.php",
-    "notes": "",
+    "notes": "ASUN lists the EMT certificate as eligible for institutional and private scholarships but not eligible for Title IV federal aid.",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.6238,
     "lng": -91.2317
@@ -494,7 +494,7 @@
     "source_url": "https://www.uaccb.edu/ems/",
     "notes": "Offers a Certificate of Proficiency in EMT, a Technical Certificate in Paramedic and an AAS in Emergency Medical Technology, Paramedic.",
     "address": "2221 White Drive, Batesville, AR 72501",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Listed by the Arkansas Department of Health as an EMS training site in its 2026 Arkansas EMS Education Programs list.",
     "lat": 35.7686,
     "lng": -91.6227
