@@ -61,15 +61,15 @@
       "Paramedic"
     ],
     "schedule": "The EMT certificate is a two-course program that can be completed in one semester. The Advanced EMT certificate can be completed in less than one year, and the paramedic certificate in one year.",
-    "cost": "",
+    "cost": "New Mexico residents: $61 per credit hour, plus a flat general fee ($215.25 for more than 4 credit hours) and a $1.50 per credit hour student activity fee. Some certificate programs may have additional fees.",
     "accreditation": "",
     "phone": "",
     "website": "https://www.sanjuancollege.edu/education-training/programs/ems-certificates/",
     "source_url": "https://www.sanjuancollege.edu/education-training/programs/ems-certificates/",
-    "notes": "Paramedic applicants must already hold a current New Mexico EMT license.",
+    "notes": "Paramedic applicants must have current New Mexico licensure or National Registry certification at the minimum level of Advanced EMT, or be an EMT approved by the paramedic program director. San Juan College says students may qualify to get certificate tuition covered through the NM Opportunity and Lottery Scholarships.",
     "address": "4601 College Blvd, Farmington, NM 87402",
     "state_list_note": "Named as an approved EMS training program in New Mexico rule 7.27.11.9 NMAC.",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "lat": 36.7538,
     "lng": -108.1805
   },
@@ -235,7 +235,7 @@
     "notes": "Also offers an Associate of Science in EMS, which transfers to UNM Albuquerque for the BS in EMS.",
     "address": "",
     "state_list_note": "Confirmed on the college's own website; not one of the six programs named in 7.27.11.9 NMAC.",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "lat": 35.5138,
     "lng": -108.7437
   },
