@@ -149,14 +149,14 @@
       "Paramedic"
     ],
     "schedule": "EMT: 12-week hybrid course, with lecture online and two 4-hour hands-on skills sessions weekly at a Louisiana campus. Paramedic: classes run one day a week for 12 months, alternating Tuesdays and Thursdays, 8 a.m. to 5 p.m., with hybrid and distance options.",
-    "cost": "Louisiana EMT and paramedic tuition typically costs $1,900; may vary by program, location, discounts or agreements. The Baton Rouge EMT page advertises discounted tuition of $400 for the class starting January 11, 2027.",
+    "cost": "Louisiana EMT and paramedic tuition typically costs $1,900; may vary by program, location, discounts or agreements. The Lafayette EMT page advertises tuition discounted to $400 for the class starting January 11, 2027 (discount listed for Alexandria, Baton Rouge, Lafayette, Lake Charles and Monroe locations).",
     "accreditation": "The academy states that it is nationally accredited by CAAHEP.",
     "phone": "1-866-459-3500",
     "website": "https://nationalemsacademy.com/our-company/locations/louisiana/",
     "source_url": "https://nationalemsacademy.com/programs/louisiana/emt-program/",
     "notes": "Louisiana campuses: Lafayette (main), Alexandria, Baton Rouge, Covington, Thibodaux, Lake Charles, New Orleans (Elmwood) and Monroe. Paramedic applicants must be nationally registered EMTs and complete anatomy and physiology first. The academy trains in partnership with South Louisiana Community College. The New Orleans campus is at 5749 Susitna Drive, Suite B, Elmwood, LA 70123. The Baton Rouge campus is at 9213 Interline Ave, Baton Rouge, LA 70809.",
     "address": "2916 N. University Ave., Building B, Lafayette, LA 70507",
-    "last_checked": "December 30, 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
     "lat": 30.2056,
     "lng": -92.0281
@@ -179,7 +179,7 @@
     "source_url": "https://www.solacc.edu/continuing-education/emt",
     "notes": "EMT offered in Alexandria, Baton Rouge, Covington, Lafayette, Lake Charles, Monroe, New Orleans and Thibodaux. Offers an AAS in EMT-Paramedic; Baton Rouge is also listed among the paramedic program locations.",
     "address": "1101 Bertrand Drive, Lafayette, LA 70506",
-    "last_checked": "December 30, 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list.",
     "lat": 30.2056,
     "lng": -92.0281
@@ -295,7 +295,7 @@
     "source_url": "https://www.lraaresponse.org/education",
     "notes": "The Alliance Center of Education for EMS delivers EMR, EMT and AEMT courses in rural areas of Louisiana. Contact ACE4EMS for current course locations.",
     "address": "",
-    "last_checked": "December 2026",
+    "last_checked": "2027-01-01",
     "state_list_note": "Confirmed on the program's own website; the Louisiana Bureau of EMS approved-program search requires a login, so it could not be checked against a public state list."
   }
 ]

@@ -21,7 +21,7 @@ Nightly pages may include the gear snippet where relevant by adding `{{GEAR_SECT
 9. [DONE 2026-12-31] [New Mexico] EMT and paramedic programs in Las Cruces — `/new-mexico/las-cruces/`
 10. [DONE 2027-01-01] [Arkansas] EMT and paramedic programs in Northwest Arkansas (Bentonville, Rogers, Fayetteville, Siloam Springs)
 11. [DONE 2027-01-01] [Texas] EMS training near Hill County and Bosque County (nearest verified programs: Hill College, McLennan Community College, Xtreme Education)
-12. [Louisiana] EMT and paramedic programs in Lafayette and Acadiana
+12. [DONE 2027-01-01] [Louisiana] EMT and paramedic programs in Lafayette and Acadiana
 13. [Oklahoma] EMT classes in Norman and Moore
 14. [New Mexico] EMT and paramedic programs in Santa Fe
 15. [Arkansas] EMT and paramedic programs in Jonesboro and Northeast Arkansas

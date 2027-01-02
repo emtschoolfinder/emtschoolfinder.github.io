@@ -276,7 +276,7 @@
       ]
     ],
     "state": "louisiana",
-    "lastmod": "2026-12-30"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/louisiana/programs/",
@@ -299,7 +299,7 @@
     ],
     "programs": "all",
     "state": "louisiana",
-    "lastmod": "2026-12-30"
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/louisiana/new-orleans/",
@@ -352,6 +352,32 @@
     ],
     "state": "louisiana",
     "lastmod": "2026-12-30"
+  },
+  {
+    "path": "/louisiana/lafayette/",
+    "title": "EMT & Paramedic Programs in Lafayette & Acadiana, LA | EMTSchoolFinder",
+    "description": "Compare EMT and paramedic training in Lafayette and Acadiana: the National EMS Academy main campus and South Louisiana Community College, plus rural ACE4EMS courses, with schedules, published tuition, discounts and licensing steps.",
+    "content": "content/louisiana-lafayette.html",
+    "breadcrumb": [
+      [
+        "/",
+        "Home"
+      ],
+      [
+        "/louisiana/",
+        "Louisiana EMS Guide"
+      ],
+      [
+        "/louisiana/programs/",
+        "Louisiana Programs"
+      ],
+      [
+        "/louisiana/lafayette/",
+        "Lafayette & Acadiana"
+      ]
+    ],
+    "state": "louisiana",
+    "lastmod": "2027-01-01"
   },
   {
     "path": "/oklahoma/",
